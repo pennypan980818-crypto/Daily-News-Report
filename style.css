@@ -17,3 +17,4 @@ body{background-image:radial-gradient(rgba(90,65,35,.06) .6px,transparent .8px);
 .story h3{font-family:BriefingHead,var(--serif);font-size:clamp(26px,2.55vw,40px)}
 .story p,.core{font-family:BriefingText,var(--serif);font-size:18px;line-height:1.8}
 @media(max-width:760px){.story p,.core{font-size:17px}}
+.solar-nav{display:flex;gap:16px;padding-inline-start:12px;border-inline-start:1px solid var(--edge);align-items:center}.solar-topic{scroll-margin-top:18px;margin-top:22px}.solar-topic>h3{font:700 24px/1.45 BriefingHead,var(--serif);margin:0 0 12px}.solar-topic>h3 span{display:inline-block;margin-left:12px;font:400 14px/1.6 sans-serif;color:var(--muted)}

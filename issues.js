@@ -595,11 +595,13 @@ const issues = {
       "tags": [
         "地面光伏",
         "离子迁移",
-        "运行稳定性"
+        "运行稳定性",
+        "单结"
       ],
       "id": "solar-lithium",
       "section": "solar",
-      "rank": 1
+      "rank": 1,
+      "topic": "devices"
     },
     {
       "title": "柔性钙钛矿/CIGS 叠层电池弯折 5,000 次后保留 94.2% 初始效率",
@@ -615,7 +617,8 @@ const issues = {
       ],
       "id": "solar-flexible",
       "section": "solar",
-      "rank": 2
+      "rank": 2,
+      "topic": "devices"
     },
     {
       "title": "质子辐照后，宽带隙钙钛矿在低温下呈现更明显的局部发光差异",
@@ -632,7 +635,8 @@ const issues = {
       ],
       "id": "solar-proton",
       "section": "solar",
-      "rank": 3
+      "rank": 4,
+      "topic": "space"
     },
     {
       "title": "表面钝化抑制 α 粒子照射引起的钙钛矿缺陷",
@@ -648,7 +652,25 @@ const issues = {
       ],
       "id": "solar-alpha",
       "section": "solar",
-      "rank": 4
+      "rank": 5,
+      "topic": "space"
+    },
+    {
+      "title": "三块 2 m² 钙钛矿模组的九个月户外运行记录",
+      "fact": "研究团队在亚热带环境中跟踪三块工业尺寸模组，每块面积为 2 m²。电致发光成像显示，组件边缘、接线盒热点和激光刻划互连区出现局部退化。",
+      "analysis": "九个月的现场数据可以帮助定位优先改进的封装与互连位置。比较寿命时，还需区分观测期内的季节变化与跨年度的长期衰减。",
+      "source": "Solar RRL",
+      "url": "https://doi.org/10.1002/solr.70547",
+      "date": "2026-11-18",
+      "tags": [
+        "大面积模组",
+        "户外运行",
+        "失效分析"
+      ],
+      "id": "solar-outdoor-modules",
+      "section": "solar",
+      "topic": "devices",
+      "rank": 3
     }
   ],
   "2026-12-02": [

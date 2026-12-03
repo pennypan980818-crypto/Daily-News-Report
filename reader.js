@@ -4,6 +4,13 @@ const research = [
   {id:'peem', num:'05', name:'光发射电子显微镜 · PEEM', en:'PEEM'},
   {id:'solar', num:'06', name:'钙钛矿光伏', en:'PEROVSKITE PV'}
 ];
+const solarTopics = [
+  {id:'space',name:'太空光伏'},
+  {id:'devices',name:'器件与模组',scope:'单结、叠层、大面积模组等'}
+];
+function solarTopic(row) {
+  return row.topic||(row.tags.includes('太空光伏')?'space':'devices');
+}
 const researchNotes = {
   peem:'本期选读关注 PEEM 怎样分辨细胞器、金纳米阵列近场、反铁磁畴和工作态晶体管中的电荷分布。',
   solar:'本期选读关注锂离子迁移、柔性叠层，以及用地面质子和 α 粒子辐照检验空间环境对器件的影响。'
@@ -99,13 +106,13 @@ function render() {
   const rank=new Map(sections.map((s,i)=>[s.id,i]));
   const names=new Map(sections.map(s=>[s.id,s.name]));
   const q=$('query').value.trim().toLowerCase();
-  const matches=rows.filter(r=>[r.title,r.source,r.fact,r.analysis,...r.tags,names.get(r.section)].join(' ').toLowerCase().includes(q));
+  const matches=rows.filter(r=>[r.title,r.source,r.fact,r.analysis,...r.tags,names.get(r.section),r.section==='solar'?solarTopics.find(t=>t.id===solarTopic(r))?.name:''].join(' ').toLowerCase().includes(q));
   matches.sort((a,b)=>order==='time'?Date.parse(b.date)-Date.parse(a.date):a.rank-b.rank||rank.get(a.section)-rank.get(b.section));
   const position=new Map(matches.map((r,i)=>[r.id,ordinal(i+1,matches.length)]));
   const index=dates.indexOf(day);
   $('older').disabled=index===dates.length-1;$('newer').disabled=index===0;
   for(const key of ['importance','time']) $(key).setAttribute('aria-pressed',String(key===order));
-  const cover=covers[day]||['今天，什么值得关注？',''];
+  const cover=edition.cover||covers[day]||['今天，什么值得关注？',''];
   const stamp=$('edition-stamp');stamp.dateTime=day;
   stamp.textContent=new Intl.DateTimeFormat('en-GB',{day:'2-digit',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(day+'T12:00:00Z'));
   $('folio').textContent=day.replaceAll('-','.')+'  /  每日简报';
@@ -117,6 +124,7 @@ function render() {
   const papers=rows.filter(r=>research.some(s=>s.id===r.section)).length;
   $('results').textContent='截至'+edition.tzLabel+' '+edition.cutoff+' · '+(q?'找到 '+matches.length+' 条匹配内容':(rows.length-papers)+' 条新闻'+(papers?' · '+papers+' 篇研究选读':''));
   $('disclaimer').textContent=edition.disclaimer;
+  $('origin').hidden=Boolean(edition.cover);
   const articles=$('stories'),nav=$('sections');articles.replaceChildren();nav.replaceChildren();
   for(const s of sections){
     const subset=matches.filter(r=>r.section===s.id);
@@ -124,13 +132,26 @@ function render() {
     jump.append(node('em',String(subset.length)));nav.append(jump);
     const group=node('section',null,'group');group.id='section-'+s.id;
     const head=node('header');head.append(node('i',s.num),node('h2',s.name),node('small',s.en),node('span',subset.length+' 条','count'));group.append(head);
-    const core=s.core||(start?researchNotes[s.id]:'');
+    const core=s.core||edition.researchNotes?.[s.id]||(start?researchNotes[s.id]:'');
     if(core) group.append(node('p',core,'core'));
-    if(subset.length){
+    if(s.id==='solar' && day>='2026-12-03'){
+      const subnav=node('div',null,'solar-nav');nav.append(subnav);
+      for(const t of solarTopics){
+        const items=subset.filter(r=>solarTopic(r)===t.id);
+        const block=node('section',null,'solar-topic');block.id='section-solar-'+t.id;
+        const shortcut=link(t.name,'#'+block.id);shortcut.append(node('em',String(items.length)));subnav.append(shortcut);
+        const title=node('h3',t.name);title.append(node('span',(t.scope?t.scope+' · ':'')+items.length+' 篇'));block.append(title);
+        if(items.length){
+          const grid=node('div',null,'grid');grid.append(...items.map(r=>story(r,s,position.get(r.id))));block.append(grid);
+        }else block.append(node('p',q?'本子栏无匹配内容。':'本期暂无新收录。','empty'));
+        group.append(block);
+      }
+    }else if(subset.length){
       const grid=node('div',null,'grid');grid.append(...subset.map(r=>story(r,s,position.get(r.id))));group.append(grid);
     }else{
-      const msg=node('p',q?'本板块无匹配新闻。':'本栏目于 2026 年 12 月 3 日开设。','empty');
-      if(!q) msg.append(link('查看首期选读','?date=2026-12-03#section-'+s.id));
+      const preLaunch=day<'2026-12-03'&&research.some(r=>r.id===s.id);
+      const msg=node('p',q?'本板块无匹配新闻。':preLaunch?'本栏目于 2026 年 12 月 3 日开设。':'本期暂无新收录。','empty');
+      if(!q&&preLaunch) msg.append(link('查看首期选读','?date=2026-12-03#section-'+s.id));
       group.append(msg);
     }
     articles.append(group);
