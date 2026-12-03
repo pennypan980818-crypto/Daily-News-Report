@@ -5,9 +5,9 @@ const columns = [
 ];
 const covers = {
   '2026-12-03': {
-    title:'从纳米缺陷到太空光伏',deck:'本期研究选读从两种尺度观察材料。PEEM 追踪晶粒交界处的空穴俘获，低轨飞行实验记录钙钛矿电池的效率变化。',
-    leads:[['peem3','显微镜下的钙钛矿陷阱'],['solar1','低地球轨道上的电池表现'],['o2','芯片上的飞秒光源']],
-    watch:[['peem3','在同一片薄膜上，把陷阱位置与时间分辨信号逐一对应，有助于区分缺陷分布和载流子迁移。'],['solar2','比较太空光伏数据时，可将飞行时间、有效测量窗口、质子能量与注量并排列出。']]
+    title:'用 PEEM 看细胞，用低温发光看辐照损伤',deck:'本期选读 10 月和 11 月上线的研究。PEEM 在组织切片上分辨出细胞器；在模拟空间辐射的地面实验中，降温让钙钛矿不同区域的发光差异更加明显。',
+    leads:[['peem-tissue','PEEM 在组织切片上能分辨多小的结构？'],['solar-proton','质子辐照后，低温下出现了什么变化？'],['solar-lithium','固定锂离子后，器件能稳定运行多久？']],
+    watch:[['peem-tissue','比较显微技术时，可以选定同一种细胞器，分别查看它在两种图像中的轮廓，并核对分辨率与像素间距。'],['solar-proton','评价空间辐射耐受性时，除了记录能量和注量，还应注明样品温度。室温下较弱的局部差异，在低温下可能更加明显。']]
   },
   '2026-12-02': {
     title:'推理系统与集成光源',deck:'本期索引关注异构推理如何分配计算任务，以及片上光源与频率梳怎样扩展光谱测量。',
@@ -45,7 +45,7 @@ function story(row,day) {
   const meta=element('div','','meta');
   const source=anchor(row.source,row.url); source.target='_blank'; source.rel='noopener';
   const paper=Boolean(row.fact);
-  meta.append(source,element('span',(paper?'论文发表 · ':'报道 · ')+row.date.slice(0,10)));
+  meta.append(source,element('span',(paper?'期刊在线发表 · ':'报道 · ')+row.date.slice(0,10)));
   article.append(meta,element('h3',row.title));
   const summary=row.fact || (day==='2026-12-03'?notes[row.id]:'');
   if(summary) article.append(element('p',summary));
