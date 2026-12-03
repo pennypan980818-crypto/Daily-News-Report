@@ -8,3 +8,12 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .wordmark{font-size:clamp(28px,5.8vw,72px);letter-spacing:-.055em}
 @media(max-width:580px){.mast{display:block}.mast>div{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-top:10px;text-align:left}}
+.tools{gap:8px 12px}.tools button,.tools select{border:1px solid var(--edge);background:transparent;color:var(--ink);font:inherit;font-size:14px;padding:7px 13px;border-radius:24px;cursor:pointer}.tools button:disabled{opacity:.4;cursor:default}.tools button[aria-pressed=true]{color:var(--paper);background:var(--ink);border-color:var(--ink)}.sort{display:flex;gap:6px}
+.group header{flex-wrap:wrap}.group header i{font:italic 23px Georgia;color:var(--red)}.count{margin-left:auto;font-size:14px;color:var(--muted)}.core{margin:0 0 16px;color:var(--muted)}.meta b{color:var(--ink)}.field-name{display:block;font:600 14px/1.5 "Microsoft YaHei",sans-serif;color:var(--red);margin-top:16px}.story .fact{margin:14px 0 18px}.source-line,.refs{border-top:1px solid var(--edge);padding-top:12px}.source-line{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap;color:var(--muted);font-size:14px}.source-line a,.refs a{display:inline-block;border:1px solid #b68c7c;border-radius:18px;padding:5px 12px;text-decoration:none;overflow-wrap:anywhere;max-width:100%}.source-line a:hover,.refs a:hover{background:var(--red);color:var(--paper)}.refs{display:flex;flex-direction:column;align-items:flex-start;gap:7px;margin-top:16px;font-size:14px}.refs .field-name{margin:0}.story summary{padding:3px}.story details p{overflow-wrap:anywhere}#outlook .group{margin:0}#outlook{padding-block:20px 32px}
+body{background-image:radial-gradient(rgba(90,65,35,.06) .6px,transparent .8px);background-size:6px 7px}
+@media(max-width:760px){.tools .search{flex-basis:100%}.group header{column-gap:7px}.field-name{margin-top:12px}}
+@font-face{font-family:BriefingHead;src:url("fonts/head.woff") format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:BriefingText;src:url("fonts/body.woff") format("woff");font-weight:400;font-display:swap}
+.story h3{font-family:BriefingHead,var(--serif);font-size:clamp(26px,2.55vw,40px)}
+.story p,.core{font-family:BriefingText,var(--serif);font-size:18px;line-height:1.8}
+@media(max-width:760px){.story p,.core{font-size:17px}}

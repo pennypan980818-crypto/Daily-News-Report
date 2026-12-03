@@ -12,7 +12,25 @@ const issues = {
         "轨道计算",
         "数据中心"
       ],
-      "rank": 1
+      "rank": 1,
+      "fact": "Nvidia 与 SpaceX 公布 Kyber Galaxy 轨道数据中心参考架构，连接 72 颗 Rubin GPU 与 36 颗 Vera CPU，目标是在约三分之一体积内提供与地面系统相当的算力密度。官方将其定位为前向路线图，产品可用性仍取决于研发、监管和部署条件，不能视为已经发射或投入运营。",
+      "analysis": "编者判断：战略意义大于近期收入意义。轨道数据中心更适合作为长期选项观察，关键不是单颗 GPU 性能，而是发射成本、散热、维护和空间碎片治理能否同时成立。",
+      "opinions": [
+        {
+          "who": "Elon Musk（SpaceX）",
+          "when": "2026-12-01 官方公告",
+          "quote": "最具经济吸引力的计算部署地点将是太空。",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+        },
+        {
+          "who": "Ian Buck（NVIDIA 超大规模与高性能计算副总裁）",
+          "when": "2026-12-01 官方公告",
+          "quote": "太空是加速计算的下一个前沿，为计算基础设施的构建方式带来新可能。",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+        }
+      ],
+      "moreSources": [],
+      "reported": "2026-12-02（美东 12 月 1 日发布，日期级）"
     },
     {
       "id": "ai2",
@@ -26,7 +44,12 @@ const issues = {
         "多语言",
         "Google"
       ],
-      "rank": 2
+      "rank": 2,
+      "fact": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate。官方称，Gemini 4 Live 相比 Gemini 3.8 Live 将首次音频时间缩短超过 3 倍至 0.39 秒；Translate 将实时翻译启动时间近乎减半，覆盖 70 多种语言。开发者可在 Google AI Studio 与 Gemini Live API 使用 2,000 多种预设声音，Gemini 4 Live 已进入 Gemini 应用并逐步上线 Search，Translate 正在 Google Translate 与 Google Meet 推出。",
+      "analysis": "编者判断：竞争已从静态问答转向“对话不中断”。0.39 秒是官方实验条件下的首音频指标，真正决定体验的是弱网、打断、噪声和多轮工具调用中的一致性。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-03 01:00"
     },
     {
       "id": "ai3",
@@ -40,7 +63,12 @@ const issues = {
         "CRM",
         "OpenAI"
       ],
-      "rank": 3
+      "rank": 3,
+      "fact": "OpenAI 与 Salesforce 扩大合作：增强后的 Salesforce 插件在 ChatGPT 中进入 beta，新增 Sales Cloud、Marketing Cloud 与 Revenue Cloud 工作流，可支持持续跟进、资料准备和任务执行。Salesforce 将向全部开发者和知识工作者提供 ChatGPT Enterprise 与 Codex，既有权限、业务规则和审批继续适用，相关更新需经用户批准。",
+      "analysis": "编者判断：这是分发与流程绑定的进展，不是自主执行能力已经成熟。企业采购应重点验证操作留痕、权限边界、错误回滚和人工复核，而非只看演示任务是否连贯。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-03（美东 12 月 2 日发布，日期级）"
     },
     {
       "id": "ai4",
@@ -54,7 +82,19 @@ const issues = {
         "出口管制",
         "公司治理"
       ],
-      "rank": 4
+      "rank": 4,
+      "fact": "据 CNBC 获得的信件，参议员 Elizabeth Warren 与 Ron Wyden 质疑 Nvidia 是否改变会计做法以掩盖与可疑芯片走私有关的交易，并要求提供联邦税务文件、说明高管是否获知自己成为刑事调查对象。信中提到 Nvidia 后来改用客户总部而非账单所在地报告收入；CNBC 发稿时 Nvidia 未立即回应。这里记录的是议员质疑与调查诉求，不代表违规事实已经成立。",
+      "analysis": "编者判断：需要区分三个层次：会计口径变更、客户流向调查、具体违法认定。目前可确认的是国会审查升级，不能把议员疑问写成公司违规结论。",
+      "opinions": [
+        {
+          "who": "Elizabeth Warren 与 Ron Wyden（美国参议员）",
+          "when": "2026-12-02 CNBC 获得信件",
+          "quote": "这一变更的时点让人质疑，其动机是否可能是为了向投资者隐瞒公司与 Megaspeed 关系的范围。",
+          "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html"
+        }
+      ],
+      "moreSources": [],
+      "reported": "2026-12-03 02:57:56"
     },
     {
       "id": "s1",
@@ -68,7 +108,19 @@ const issues = {
         "先进制程",
         "IBM"
       ],
-      "rank": 1
+      "rank": 1,
+      "fact": "IBM 宣布，NY Creates Albany NanoTech 的 ASML High NA EUV 系统已完成首次光束和首次晶圆曝光，数值孔径由 0.33 提升至 0.55。团队仍需持续校准并验证分辨率、保真度和套刻精度；更大的光学系统也带来更小视场、更浅焦深和更多随机效应。",
+      "analysis": "编者判断：真正的里程碑是后续稳定曝光、缺陷控制和工艺窗口。High NA 的经济性最终取决于是否减少多重图形化步骤，而不是单次分辨率数字。",
+      "opinions": [
+        {
+          "who": "Luciana Meli（IBM Research）",
+          "when": "2026-12-02 IBM 公告",
+          "quote": "整个系统首次在本地完整经历光束穿过不同模块，证明等离子光源、光学系统、掩模台与晶圆台正在协同工作。",
+          "url": "https://research.ibm.com/blog/first-light-brings-high-na-euv-research-to-albany"
+        }
+      ],
+      "moreSources": [],
+      "reported": "2026-12-02 21:00"
     },
     {
       "id": "s2",
@@ -82,7 +134,12 @@ const issues = {
         "A14",
         "先进制程"
       ],
-      "rank": 2
+      "rank": 2,
+      "fact": "据 ETNews 报道，台积电将在 IEDM 2026 首次公开 A14 CMOS NanoFlex Pro 细节：SRAM 单元面积低于 0.017 平方微米，相比 N2 速度提升 10%–15%、功耗降低 25%–30%、密度约提高 20%，量产目标为 2028 年。这是会议预告，尚不是已完成发布或独立良率验证。",
+      "analysis": "编者判断：应把会议披露、风险试产和量产分开跟踪。相比参数提升，更值得看的是设计规则成熟度、IP 生态和首批客户流片时间。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-02 08:17:50"
     },
     {
       "id": "s3",
@@ -96,7 +153,24 @@ const issues = {
         "AI 基础设施",
         "人才"
       ],
-      "rank": 3
+      "rank": 3,
+      "fact": "据 Manufacturing Dive 与 Nvidia 官方公告，双方将与社区学院、大学和工会合作，培训覆盖供电、冷却、机架安装与布线的人才，并在六所高校开展试点。Nvidia 提出在美国生产至多 5,000 亿美元先进计算基础设施的计划；富士康休斯顿工厂预计 2027 年初制造 DSX POD。相关投资、岗位和未来收益属于前瞻性目标，并非已经完成。",
+      "analysis": "编者判断：培训计划比单纯宣布建厂更接近真实瓶颈，但“最高 5,000 亿美元”是规模上限而非确定资本开支。应跟踪实际招生、毕业、用工和设备交付。",
+      "opinions": [
+        {
+          "who": "Nick Parker（NVIDIA 全球制造与供应链高级副总裁）",
+          "when": "2026-12-01 官方公告",
+          "quote": "从为新工厂供电的电工，到组装首套系统的技术员，美国工人正在推动新的工业革命。",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers"
+        }
+      ],
+      "moreSources": [
+        {
+          "name": "NVIDIA 官方公告",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers"
+        }
+      ],
+      "reported": "2026-12-02 00:11"
     },
     {
       "id": "s4",
@@ -110,7 +184,19 @@ const issues = {
         "AI × 金融",
         "供应链合规"
       ],
-      "rank": 4
+      "rank": 4,
+      "fact": "据 CBS News 报道，美国国务卿鲁比奥表示，Nvidia 向前一天到访的美国官员表示将全面配合任何调查，核心问题是芯片是否以伤害美国国家利益的方式被转移。联邦当局正调查涉及 Megaspeed 与 Super Micro Computer 的两起潜在出口管制违法案件；黄仁勋当日在国会山闭门作证。",
+      "analysis": "编者判断：配合调查不等于违规事实成立，也不等于风险解除。接下来要看执法机关是否形成正式指控、企业是否调整客户准入与流向追踪。",
+      "opinions": [
+        {
+          "who": "Marco Rubio（美国国务卿）",
+          "when": "2026-12-01 CBS News 报道",
+          "quote": "芯片是否以伤害美国国家利益的方式被转移，我有信心我们会得到答案。",
+          "url": "https://www.cbsnews.com/news/marco-rubio-jensen-huang-nvidia-ceo/"
+        }
+      ],
+      "moreSources": [],
+      "reported": "2026-12-02 04:11"
     },
     {
       "id": "f1",
@@ -125,7 +211,28 @@ const issues = {
         "英伟达",
         "板块轮动"
       ],
-      "rank": 1
+      "rank": 1,
+      "fact": "美股 12 月 2 日收盘涨跌分化：标普 500 收 7,401.26 点，跌 0.04%；道指涨 0.63%，收 51,257.32 点；纳斯达克综合指数跌 0.45%，收 24,689.01 点。英伟达跌约 3%，市场等待黄仁勋出席参议院银行委员会听证；医疗保健板块走强。",
+      "analysis": "编者判断：当前更像利率约束下的风格轮动，而非全面 risk-off。后续重点观察听证会是否形成新的监管约束，以及就业数据会否改变加息路径。",
+      "opinions": [
+        {
+          "who": "Jed Elrabluck（Argent Capital 投资组合经理）",
+          "when": "2026-12-02 路透报道",
+          "quote": "投资者基本上选择不追究黄仁勋，但议员和监管机构并非如此；市场难以定价议员及监管机构对英伟达及其 CEO 的愤怒程度。",
+          "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261203022"
+        }
+      ],
+      "moreSources": [
+        {
+          "name": "Reuters：道指、纳指收盘数据",
+          "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261203022?page=2"
+        },
+        {
+          "name": "Reuters：标普 500 等指数收盘表",
+          "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261203022?page=3"
+        }
+      ],
+      "reported": "2026-12-03 05:24:05"
     },
     {
       "id": "f2",
@@ -140,7 +247,28 @@ const issues = {
         "美联储",
         "实际收益率"
       ],
-      "rank": 2
+      "rank": 2,
+      "fact": "纽约市场 12 月 2 日尾盘，10 年期美债实际收益率涨 2.2 个基点至 5.076%，2 年期涨 3.5 个基点至 4.868%，30 年期涨 1.1 个基点至 5.425%。美元指数收涨 0.12% 至 104.85；美国财政部当日 CMT 数据显示，2 年期升至 4.86%，10 年期升至 5.07%。",
+      "analysis": "编者判断：美元与美债收益率同步走强，说明当前主线仍是美国利率预期和相对增长差，而非单纯避险。若后续就业明显转弱，这一组合才有逆转基础。",
+      "opinions": [
+        {
+          "who": "David Renta（Convera 高级董事总经理兼全球套保主管）",
+          "when": "2026-12-02 路透报道",
+          "quote": "市场几乎计入未来数次会议合计加息 0.75 个百分点，关注点已转向加息实施速度。",
+          "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261203025"
+        }
+      ],
+      "moreSources": [
+        {
+          "name": "Reuters：美债收益率数据",
+          "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261203025?page=2"
+        },
+        {
+          "name": "美国财政部：2026 年每日国债收益率官方 CSV",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rate-archives/par-yield-curve-rates-2026.csv"
+        }
+      ],
+      "reported": "2026-12-03 05:53:46"
     },
     {
       "id": "f3",
@@ -155,7 +283,28 @@ const issues = {
         "日本央行",
         "美元"
       ],
-      "rank": 3
+      "rank": 3,
+      "fact": "美元兑日元 12 月 2 日纽约尾盘涨 0.01% 至 160.83，盘中升至 161.47，创 7 月以来新高。日本财务相片山皋月表示，必要时采取坚决措施的态度不变；此前路透报道指出，若汇率接近 7 月高点 163.99，市场对实际干预的预期可能上升。",
+      "analysis": "编者判断：口头警告不等于必然干预，汇率仍受美日政策预期主导。接近前高时波动可能放大，应把官方行动、日本央行措辞和美元走势作为联动观察项。",
+      "opinions": [
+        {
+          "who": "Ko Moroga（青空银行首席市场策略师）",
+          "when": "2026-12-01 路透报道",
+          "quote": "此前积累的日元买盘出现平仓，并伴随部分走势逆转。",
+          "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261202101"
+        }
+      ],
+      "moreSources": [
+        {
+          "name": "Reuters：日元干预风险分析",
+          "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261202101"
+        },
+        {
+          "name": "Reuters：美元与 AI 行情的关联",
+          "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261202100"
+        }
+      ],
+      "reported": "2026-12-03 05:53:46"
     },
     {
       "id": "f4",
@@ -171,7 +320,24 @@ const issues = {
         "霍尔木兹海峡",
         "地缘风险"
       ],
-      "rank": 4
+      "rank": 4,
+      "fact": "受伊朗重启对通过霍尔木兹海峡船舶的攻击影响，12 月 2 日纽约市场布伦特原油结算价报每桶 95.33 美元，涨 0.6%；WTI 报 86.99 美元，涨 0.7%。两种基准前一交易日均上涨超过 4 美元。",
+      "analysis": "编者判断：当前油价包含明显的地缘风险溢价，但袭击是否造成持续、可量化的供应损失仍待验证。若航运和出口实际受扰，溢价可能延长；若紧张降温，回吐风险同样存在。",
+      "opinions": [
+        {
+          "who": "Rania Gule（XS.com 高级分析师）",
+          "when": "2026-12-02 路透报道",
+          "quote": "中东局势快速变化，重新引发能源安全担忧，尤其是霍尔木兹海峡紧张升级。",
+          "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261203021"
+        }
+      ],
+      "moreSources": [
+        {
+          "name": "Reuters：纽约市场原油结算数据",
+          "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261203025?page=4"
+        }
+      ],
+      "reported": "2026-12-03 05:08:51"
     },
     {
       "id": "f5",
@@ -187,7 +353,30 @@ const issues = {
         "贵金属",
         "空头回补"
       ],
-      "rank": 5
+      "rank": 5,
+      "fact": "美国 12 月 2 日现货金在美东 14:09（北京时间 12 月 3 日 03:09）涨 1.5% 至每盎司 3,659.41 美元；2 月期金结算价涨 1.43%，报 3,679.50 美元。美国 11 月 ADP 私人就业增加 7.6 万人，低于路透调查预期的 8 万人。",
+      "analysis": "编者判断：黄金这次反弹主要由利率预期变化和空头回补驱动，尚不能等同于趋势反转。非农数据若强于预期，反弹基础可能受挫；若就业进一步降温，黄金与实际收益率的负相关性才会更明显。",
+      "opinions": [
+        {
+          "who": "Bob Haberkorn（StoneX 高级市场策略师）",
+          "when": "2026-12-02 CNBC 报道",
+          "quote": "就业数据低于预期，让人们再次质疑美联储能否按讨论幅度加息，以及是否愿意牺牲劳动力市场。",
+          "url": "https://www.cnbc.com/2026/12/02/gold-dollar-us-jobs-federal-reserve.html"
+        },
+        {
+          "who": "Chris Gaffney（EverBank World Markets 总裁）",
+          "when": "2026-12-02 CNBC 报道",
+          "quote": "工业贵金属也受益于弱于预期的就业报告；白银、铂金和钯金对全球增长及利率预期更敏感，空头回补也在推动短期反弹。",
+          "url": "https://www.cnbc.com/2026/12/02/gold-dollar-us-jobs-federal-reserve.html"
+        }
+      ],
+      "moreSources": [
+        {
+          "name": "CNBC：黄金、ADP 数据及市场观点",
+          "url": "https://www.cnbc.com/2026/12/02/gold-dollar-us-jobs-federal-reserve.html"
+        }
+      ],
+      "reported": "2026-12-03 05:53:46"
     },
     {
       "id": "f6",
@@ -204,7 +393,32 @@ const issues = {
         "澳大利亚",
         "半导体"
       ],
-      "rank": 6
+      "rank": 6,
+      "fact": "12 月 2 日亚洲主要市场收盘分化：上证综指收 3,667.76 点，涨 0.40%；香港恒生指数跌 0.6%，恒生科技指数跌 1.3%；韩国 KOSPI 涨超过 1%，创三周高位；澳大利亚 S&P/ASX 200 收 9,066.10 点，涨 0.8%，连续五个交易日上涨。",
+      "analysis": "编者判断：亚洲市场应拆成中国科技国产化、韩国芯片周期和澳大利亚资源金融三条线观察，不能用单一“风险偏好回升”概括。政策支持能否转化为盈利改善，是后续分化的关键。",
+      "opinions": [
+        {
+          "who": "Larry Hu（麦格理中国首席经济学家）",
+          "when": "2026-12-02 路透报道",
+          "quote": "虽未看到广泛经济刺激的迹象，但中国股市的政策环境正在改善；国家队由净卖出转为净买入，财政支出由减速转向加速。",
+          "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261202097?page=2"
+        }
+      ],
+      "moreSources": [
+        {
+          "name": "Reuters：香港、韩国及中国政策背景",
+          "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261202097?page=2"
+        },
+        {
+          "name": "Reuters：韩国、澳大利亚收盘及观点",
+          "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261202097?page=3"
+        },
+        {
+          "name": "Reuters：上证综指精确收盘数据",
+          "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261202097?page=4"
+        }
+      ],
+      "reported": "2026-12-02 15:12:47"
     },
     {
       "id": "o1",
@@ -218,7 +432,17 @@ const issues = {
         "软 X 射线",
         "高次谐波"
       ],
-      "rank": 1
+      "rank": 1,
+      "fact": "中科院物理所团队依托综合极端条件实验装置 SECUF，用中心波长 2.15 μm、约 30 fs、1 kHz 的中红外飞秒激光驱动氖气，得到中心光子约 150 eV、脉宽 48 as 的软 X 射线孤立阿秒脉冲。团队采用偏振选通减少啁啾，并以弱扰动光结合 PANDA 算法完成全光表征；论文发表于 Ultrafast Science。",
+      "analysis": "编者判断：48 as 是实验成果，30.5 as 只是光谱支持的傅里叶变换极限，两者不能混写。下一步应看脉冲能量、重复频率、长期CEP稳定性和真实材料实验采用。",
+      "opinions": [],
+      "moreSources": [
+        {
+          "name": "论文 DOI：Ultrafast Science 6, 0207 (2026)",
+          "url": "https://doi.org/10.34133/ultrafastscience.0207"
+        }
+      ],
+      "reported": "2026-12-02（发布日，日期级）"
     },
     {
       "id": "o2",
@@ -232,7 +456,12 @@ const issues = {
         "飞秒激光",
         "太赫兹"
       ],
-      "rank": 2
+      "rank": 2,
+      "fact": "据 Optics & Photonics News 介绍，EPFL 等团队在掺铒氮化硅波导中实现光子集成 Mamyshev 振荡器：1480 nm 泵浦下产生 1.05 nJ、175.5 MHz 脉冲列，可压缩至 147 fs。色散补偿后峰值功率达千瓦级，无需额外放大即可产生 1.5 个倍频程超连续谱，并直接驱动带宽 5 THz、动态范围 90 dB 的太赫兹时域光谱系统。",
+      "analysis": "编者判断：核心价值是把增益、非线性和滤波放到同一晶圆平台。能否成为通用仪器还取决于封装耦合损耗、噪声、温控和量产良率，而不是单次脉宽。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-02 00:08:19"
     },
     {
       "id": "o3",
@@ -247,7 +476,24 @@ const issues = {
         "脉冲计量",
         "XFEL"
       ],
-      "rank": 3
+      "rank": 3,
+      "fact": "SLAC 团队在 LCLS 用掠入射镜把硬 X 射线脉冲分成两份，通过成对旋转反射镜实现阿秒精度延迟，再以锆样品中的非顺序双光子吸收测量强度自相关，得到平均脉宽 170 as。该装置还首次在时域表征脉冲相干时间，并可用于 X 射线 pump–probe 光谱与衍射。",
+      "analysis": "编者判断：170 as 是本次测量的平均脉宽，不是所有硬 X 射线装置的通用值。更广泛的意义是提供可复用的计量工具，推动 XFEL 从“能产生”走向“可精确控制”。",
+      "opinions": [
+        {
+          "who": "Diling Zhu（SLAC 高级科学家）",
+          "when": "2026-11-30 SLAC 公告",
+          "quote": "以前拥有这些硬 X 射线阿秒脉冲，就像有一把锋利的手术刀，却不知道它究竟有多锋利。现在我们知道了，而且一旦能测量，就能让它更锋利。",
+          "url": "https://www6.slac.stanford.edu/news/2026-11-30-slac-team-reports-first-direct-measurement-shortest-ever-high-energy-x-ray-pulses"
+        }
+      ],
+      "moreSources": [
+        {
+          "name": "Nature 论文摘要",
+          "url": "https://www.nature.com/articles/s41586-026-11245-5"
+        }
+      ],
+      "reported": "2026-11-30 16:00"
     },
     {
       "id": "o4",
@@ -261,7 +507,19 @@ const issues = {
         "石墨烯",
         "光波电子学"
       ],
-      "rank": 4
+      "rank": 4,
+      "fact": "据中佛罗里达大学报道，Christian Heide 与国际团队用圆偏振超快脉冲临时改变石墨烯电子能带，形成 Floquet 拓扑态，再用第二个激光场驱动电子流。通过调节两束光的偏振和相对相位，可控制光电流方向与大小，并观察飞秒至阿秒时间尺度的电子动力学。相关研究发表于 Nature Physics。",
+      "analysis": "编者判断：这是基础物理控制能力，不是已经做出实用光波芯片。耗散、材料特异性和器件集成仍是长期挑战，观察点应是可重复电流响应和实际器件结构。",
+      "opinions": [
+        {
+          "who": "Christian Heide（UCF 物理助理教授）",
+          "when": "2026-12-02 UCF 报道",
+          "quote": "关键进展是我们不仅创造光诱导拓扑态，还完全用光控制其中的电子运动；电流方向和大小对两束光的相对相位极其敏感。",
+          "url": "https://www.ucf.edu/news/quantum-control-ucf-researcher-helps-advance-light-based-approach-to-ultrafast-electronics/"
+        }
+      ],
+      "moreSources": [],
+      "reported": "2026-12-02 22:00:24"
     },
     {
       "title": "PEEM 在小鼠组织切片上分辨出细胞器",
@@ -404,7 +662,19 @@ const issues = {
       "tags": [
         "AI × 金融"
       ],
-      "rank": 1
+      "rank": 1,
+      "fact": "OpenAI CEO Sam Altman 在 re:Invent 2026 宣布，未来安全模型将在 OpenAI 与 AWS Bedrock 同日发布；GPT-6 Cyber 当日上架 Bedrock，GPT-6.2 Cyber 计划随后同步推出。双方还将提供最高 2,500 万美元 AWS 额度，并首次组成联合工程师团队服务客户。",
+      "analysis": "编者判断：这是分发控制权的转移，不只是多一个渠道。联合驻场与安全服务捆绑后，AWS 对客户工作流的可见度提高；但 OpenAI 也要防止对单一云伙伴的依赖重新变成排他关系。",
+      "opinions": [
+        {
+          "who": "Sam Altman（OpenAI CEO）",
+          "when": "美西 12-01 主题演讲",
+          "quote": "我们的目标是，今后所有安全模型都在 OpenAI 和 AWS Bedrock 上同步发布。",
+          "url": "https://www.chosun.com/english/industry-en/2026/12/02/IVRDDUGO2JHWFLYIBPRPDDTJMA/"
+        }
+      ],
+      "moreSources": [],
+      "reported": "2026-12-02 04:54"
     },
     {
       "id": "ai2",
@@ -416,7 +686,28 @@ const issues = {
       "tags": [
         "AI × 半导体"
       ],
-      "rank": 2
+      "rank": 2,
+      "fact": "Nvidia 与 Cerebras 宣布多年战略合作：GB300 NVL72 处理提示词预填充，Cerebras CS-3 生成词元，Nvidia Dynamo 负责协调；联合方案预计年内通过 Cerebras Cloud 提供，客户数据中心部署已启动，2027 年路线图扩展至 Vera Rubin NVL72 与 CS-4/CS-5。",
+      "analysis": "编者判断：这是“竞争性互补”而非简单和解。Nvidia 用合作扩大系统选项，Cerebras 获得主流软件入口；在独立吞吐、延迟和能耗数据出现前，性能提升仍主要是厂商主张。",
+      "opinions": [
+        {
+          "who": "Gil Luria（DA Davidson 分析师）",
+          "when": "12-01 合作报道",
+          "quote": "严格说双方在部分推理应用上存在竞争，但合作让 Nvidia 能提供更多配置选择，把自己的 GPU 与 Cerebras 芯片组合使用。",
+          "url": "https://wallstreetcn.com/articles/3787132"
+        }
+      ],
+      "moreSources": [
+        {
+          "name": "智通财经",
+          "url": "https://www.zhitongcaijing.com/content/detail/1531980.html"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://news.qq.com/rain/a/20261201A0DK5C00"
+        }
+      ],
+      "reported": "2026-12-02 06:38"
     },
     {
       "id": "ai3",
@@ -428,7 +719,12 @@ const issues = {
       "tags": [
         "AI × 科研"
       ],
-      "rank": 3
+      "rank": 3,
+      "fact": "据财联社报道，Google 推出基于 Gemma 4 的开放模型 CellGemma，可预测人体细胞对药物的反应，帮助科学家在进入湿实验前虚拟筛选数千种候选治疗方案。报道未提供独立验证结果。",
+      "analysis": "编者判断：模型的价值不在替代实验，而在决定哪些实验值得做。真正需要验证的是跨细胞系、跨扰动条件的泛化，以及筛选命中率是否优于现有方法。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-02 01:17"
     },
     {
       "id": "s1",
@@ -440,7 +736,17 @@ const issues = {
       "tags": [
         "AI × 半导体"
       ],
-      "rank": 1
+      "rank": 1,
+      "fact": "双方将以 Nvidia GB300 NVL72 与 Cerebras CS-3 为首套组合，由 Dynamo 协调预填充与解码，并探索 NVLink Fusion 和 MGX 机架连接；合作覆盖推理软件与机架级系统。",
+      "analysis": "编者判断：对供应链的意义是软件互操作性成为新壁垒。若两类芯片能在同一请求链路中高效搬运 KV 缓存，分工才成立；否则跨系统通信开销可能吞掉理论收益。",
+      "opinions": [],
+      "moreSources": [
+        {
+          "name": "智通财经",
+          "url": "https://www.zhitongcaijing.com/content/detail/1531980.html"
+        }
+      ],
+      "reported": "2026-12-02 06:38"
     },
     {
       "id": "s2",
@@ -453,7 +759,17 @@ const issues = {
         "AI × 半导体",
         "AI × 金融"
       ],
-      "rank": 2
+      "rank": 2,
+      "fact": "据 DataForge 汇总，Nvidia 于 11 月 30 日宣布要求非美国新兴云服务商运行 Fleet Intelligence，以记录 GPU 活动、核验身份与位置并支持出口审计；该工具不直接向 Nvidia 发送数据。Nvidia 还新设首席合规官与首席安全官。",
+      "analysis": "编者判断：位置核验能增加转运难度，但不能单独解决最终用户与远程调用问题。关键观察点是豁免范围、客户数据访问程序，以及境外云厂商是否把合规投入转嫁到价格。",
+      "opinions": [],
+      "moreSources": [
+        {
+          "name": "Nvidia Fleet Intelligence 技术说明",
+          "url": "https://developer.nvidia.cn/blog/introducing-nvidia-fleet-intelligence-for-real-time-gpu-fleet-visibility-and-optimization/"
+        }
+      ],
+      "reported": "2026-12-01 23:08"
     },
     {
       "id": "s3",
@@ -465,7 +781,19 @@ const issues = {
       "tags": [
         "AI × 半导体"
       ],
-      "rank": 3
+      "rank": 3,
+      "fact": "Nvidia 在 GTC 发布 Vera RTX PRO Server，面向智能体工具调用；Anthropic、CrowdStrike、Palantir 等正基于 OpenShell 构建或集成智能体访问控制。Nemotron 4 Super 计划 2027 年初推出，Nemotron 3.5 Decision 计划 12 月中旬推出。",
+      "analysis": "编者判断：智能体服务器的卖点不是单纯算力，而是受控执行。OpenShell 若成为跨云通用权限层，价值可能超过单次硬件性能提升；但外部治理与模型内部安全仍需分开验证。",
+      "opinions": [
+        {
+          "who": "Katelyn Lesse（Anthropic 平台工程负责人）",
+          "when": "12-01 GTC 报道",
+          "quote": "通过自托管 Claude Managed Agents 与 OpenShell，企业可获得 Claude 的前沿智能，同时控制它能访问的系统、数据与外部服务。",
+          "url": "https://thenextweb.com/news/nvidia-vera-rtx-pro-server-openshell-ai-agents"
+        }
+      ],
+      "moreSources": [],
+      "reported": "2026-12-01 21:52"
     },
     {
       "id": "f1",
@@ -477,7 +805,24 @@ const issues = {
       "tags": [
         "AI × 金融"
       ],
-      "rank": 1
+      "rank": 1,
+      "fact": "据 Reuters 行情报道，美东 12 月 1 日标普 500 涨 0.82%、纳斯达克综合指数涨 1.31%，Nvidia 涨 2.8%，费城半导体指数涨 4.3%；欧洲 STOXX 600 涨 0.75%。此前十一月因循环融资、Nvidia 领导层风波与政治因素出现的抛售连续三日回补。",
+      "analysis": "编者判断：三连涨更像风险偏好修复，尚不能确认趋势反转。若随后财报中的资本开支、自由现金流和订单能接棒，反弹才有盈利基础；否则高权重 AI 股仍会放大指数波动。",
+      "opinions": [
+        {
+          "who": "Thomas Martin（GLOBALT Investments 高级投资组合经理）",
+          "when": "12-01 接受 Reuters 采访",
+          "quote": "这像电梯下去又上来；人们仍想持有这些资产，基本面消息依然良好。",
+          "url": "https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496"
+        }
+      ],
+      "moreSources": [
+        {
+          "name": "Reuters（经 Devdiscourse 转载）",
+          "url": "https://www.devdiscourse.com/article/international/4014881-global-markets-ai-stocks-rebound-yields-rise"
+        }
+      ],
+      "reported": "2026-12-02 06:19"
     },
     {
       "id": "f2",
@@ -487,7 +832,17 @@ const issues = {
       "date": "2026-12-02T06:20+08:00",
       "url": "https://www.traderswebfx.jp/market_comment/daily_summary/article/1233761",
       "tags": [],
-      "rank": 2
+      "rank": 2,
+      "fact": "美国 11 月 ISM 制造业指数为 55.4，10 月 JOLTS 职位空缺升至 773.9 万；10 年期美债收益率收于 5.06%，美元兑日元收于 160.82，盘中一度触及 160.90。市场关注日本当局干预与投机空头拥挤的相互作用。",
+      "analysis": "编者判断：160 不是机械触发线，而是政策信誉与头寸拥挤度的测试位。若干预打乱利差交易，日元急速回补可能反向冲击全球股票风险预算。",
+      "opinions": [],
+      "moreSources": [
+        {
+          "name": "Reuters（经 Business Recorder 转载）",
+          "url": "https://www.brecorder.com/news/40451634"
+        }
+      ],
+      "reported": "2026-12-02 06:20"
     },
     {
       "id": "f3",
@@ -497,7 +852,17 @@ const issues = {
       "date": "2026-12-02T06:19+08:00",
       "url": "https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496",
       "tags": [],
-      "rank": 3
+      "rank": 3,
+      "fact": "据 Reuters 行情，布伦特原油收涨约 4.8% 至 94.79 美元/桶，WTI 收涨约 4.9% 至 86.41 美元/桶；霍尔木兹海峡航运再度遇袭与需求改善迹象共同推升价格。",
+      "analysis": "编者判断：若航运风险持续，油价会从“需求故事”转为“供给溢价”，压缩央行降息空间。反之，风险消退后涨幅可能快速回吐，不宜把单日冲高外推为长期均衡价。",
+      "opinions": [],
+      "moreSources": [
+        {
+          "name": "Trader's Web FX",
+          "url": "https://www.traderswebfx.jp/market_comment/daily_summary/article/1233761"
+        }
+      ],
+      "reported": "2026-12-02 06:19"
     },
     {
       "id": "f4",
@@ -507,7 +872,19 @@ const issues = {
       "date": "2026-12-02T06:19+08:00",
       "url": "https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496",
       "tags": [],
-      "rank": 4
+      "rank": 4,
+      "fact": "澳洲联储行长 Michele Bullock 在悉尼经济学家晚宴上表示通胀仍“高得令人不安”，强调政策具有限制性，并称没有无痛的通胀回落方式；市场仍定价 2027 年 8 月前降息 25 个基点。",
+      "analysis": "编者判断：行长并未承诺继续加息，但明确否定了快速宽松叙事。若三季度 GDP 强劲，市场需要重新评估降息时点；反之，增长疲弱才可能打开政策转向窗口。",
+      "opinions": [
+        {
+          "who": "Michele Bullock（澳洲联储行长）",
+          "when": "澳东 12-01 晚宴",
+          "quote": "没有无痛的方式让通胀下降，但联储有决心完成任务。",
+          "url": "https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496"
+        }
+      ],
+      "moreSources": [],
+      "reported": "2026-12-02 06:19"
     },
     {
       "id": "o1",
@@ -517,7 +894,12 @@ const issues = {
       "date": "2026-12-02T00:08+08:00",
       "url": "https://www.optica-opn.org/home/articles/volume_37/december_2026/extras/a_nanojoule_femtosecond_laser_on_a_photonic_chip/",
       "tags": [],
-      "rank": 1
+      "rank": 1,
+      "fact": "EPFL 等团队在 Optica OPN 的作者摘要中报告，采用铒离子注入氮化硅波导的集成 Mamyshev 振荡器，可产生 1.05 nJ、175.5 MHz 脉冲并压缩至 147 fs；脉冲直接驱动 5 THz 带宽、90 dB 动态范围的太赫兹时域光谱系统，无需额外放大。",
+      "analysis": "编者判断：真正的里程碑是无需额外放大即可驱动非线性应用。仍需检验泵浦效率、寿命、封装应力和批量一致性；这些工程指标决定它能否从实验室演示变成可复购模块。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-02 00:08"
     },
     {
       "id": "o2",
@@ -527,7 +909,12 @@ const issues = {
       "date": "2026-12-01T23:38+08:00",
       "url": "https://www.optica-opn.org/home/articles/volume_37/december_2026/extras/line-by-line_control_of_10_000_frequency_comb_modes/",
       "tags": [],
-      "rank": 2
+      "rank": 2,
+      "fact": "Heriot-Watt 大学团队借鉴天文光谱仪的二维交叉色散结构，以空间光调制器对 580–950 nm 内 10,000 个梳齿进行精确振幅控制，带宽分辨率比超过 20,000；还演示了动态平坦化及按 20 GHz 整数倍改变梳齿间隔。",
+      "analysis": "编者判断：这项进展主要提升光谱仪校准与波形合成的自由度，不等于天文望远镜已获得对应精度。下一步应看实际系外行星光谱中的系统误差抑制，以及高功率下的热与衍射极限。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-01 23:38"
     },
     {
       "id": "o3",
@@ -537,7 +924,12 @@ const issues = {
       "date": "2026-12-02T04:34+08:00",
       "url": "https://pubs.aip.org/aip/app/article-split/11/12/121301/3409412/Cavity-enhanced-dual-comb-spectroscopy-based-on",
       "tags": [],
-      "rank": 3
+      "rank": 3,
+      "fact": "华东师范大学团队用共同连续波种子驱动光—光调制频率梳，使两梳天然相干；腔增强系统仅需三个反馈环，连续闭环运行至少 30 分钟无失锁，测得 5,130 倍吸收增强，并在环境空气中以 14 秒平均达到约 1.59 ppm 的 CO₂ 测量精度。",
+      "analysis": "编者判断：三个环仍是主动系统，价值在于把复杂度降到可维护范围。半小时证明短期稳定，不能替代现场数天至数月的漂移测试；长光纤损耗与低频 CW 激光漂移是明显短板。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-02 04:34"
     },
     {
       "id": "o4",
@@ -547,7 +939,19 @@ const issues = {
       "date": "2026-12-01T06:54+08:00",
       "url": "https://www.nature.com/articles/s41566-026-02056-1",
       "tags": [],
-      "rank": 4
+      "rank": 4,
+      "fact": "Nature Photonics 的 News & Views 介绍了一项 Kerr 光学分频研究：以多太赫兹参考生成 300 GHz 载波，计时噪声底达到 18 zs/√Hz。该文是评论摘要，底层研究并非本刊 12 月 2 日的新论文。",
+      "analysis": "编者判断：噪声底是频谱纯度指标，不等于系统整体性能；必须结合傅里叶频率、锁定带宽和近端杂散判断。对科研用户而言，可复现的光路与稳定性比单个最低点更重要。",
+      "opinions": [
+        {
+          "who": "Jungwon Kim（Nature Photonics 评论作者）",
+          "when": "11-30 News & Views",
+          "quote": "Kerr 光学分频产生 300 GHz 载波，计时噪声底达 18 zs/√Hz，把光子学毫米波生成推进到极低噪声区间。",
+          "url": "https://www.nature.com/articles/s41566-026-02056-1"
+        }
+      ],
+      "moreSources": [],
+      "reported": "2026-12-01 06:54"
     }
   ],
   "2026-12-01": [
@@ -561,7 +965,34 @@ const issues = {
       "tags": [
         "AI × 半导体"
       ],
-      "rank": 1
+      "rank": 1,
+      "fact": "Anthropic 将下一代前沿模型预训练从 11 月推迟至少 6 周至明年 1 月，100 余名员工转向安全项目，并试行“前沿模型训练后 14 天内不得用于改进下一代模型”的自我改进限速。CEO Dario Amodei 同日发表长文，提出风险评估、强制测试审计、嵌入式评估员、递归自我改进限速、前沿节奏管理五项立法原则。",
+      "analysis": "减速是真实成本（人力、算力、发布节奏），但短期不改变算力采购总量；真正变量是立法是否落地——一旦“驻场评估+强制审计”成为门槛，在位巨头相对初创的优势会被制度放大。值得观察：1 月是否如期恢复预训练、国会是否有人接住五项原则。",
+      "opinions": [
+        {
+          "who": "Dario Amodei（Anthropic CEO）",
+          "when": "11-30 长文",
+          "quote": "AI 的风险很大程度上取决于构建者和治理者的选择……无法把风险降到零，但正确选择可以让它非常小。",
+          "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        },
+        {
+          "who": "Mustafa Suleyman（Microsoft AI CEO）",
+          "when": "11-30 接受 Axios 采访",
+          "quote": "无法保证模型安全就应该完全停止开发，因为目标是增进人类福祉。",
+          "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        }
+      ],
+      "moreSources": [
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        },
+        {
+          "name": "AI Frontier Daily",
+          "url": "https://sflood.com/en/daily/ai-2026-12-01"
+        }
+      ],
+      "reported": "2026-12-01 19:54"
     },
     {
       "id": "ai2",
@@ -571,7 +1002,24 @@ const issues = {
       "date": "2026-12-01T08:39+08:00",
       "url": "https://www.zaobao.com.sg/en/news/world/anthropic-delays-ai-model-release-openai-warns-risk-losing-control-superintelligence",
       "tags": [],
-      "rank": 2
+      "rank": 2,
+      "fact": "Altman 与 Brockman 发表《People must remain in control of the future》，提议对超智能相对人类的智力水平设演进式限制，并要求实验室在跨越每个能力阈值前证明安全措施有效（以 perplexity 作为“模型 IQ”近似标尺）。",
+      "analysis": "两家头部实验室同日提出相似框架，协调程度罕见；但“能力上限”缺乏可执行度量，perplexity 作为 IQ 代理在学术上争议大。观察信号：是否出现第三方对阈值度量的共识，以及中国实验室的对应表态。",
+      "opinions": [
+        {
+          "who": "Sam Altman / Greg Brockman（OpenAI）",
+          "when": "11-30 署名文章",
+          "quote": "我们宁愿永远不造超智能，也不愿以交出人类对未来控制权的方式造它。",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+        }
+      ],
+      "moreSources": [
+        {
+          "name": "OpenAI 原文",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+        }
+      ],
+      "reported": "2026-12-01 08:39"
     },
     {
       "id": "ai3",
@@ -583,7 +1031,28 @@ const issues = {
       "tags": [
         "AI × 金融"
       ],
-      "rank": 3
+      "rank": 3,
+      "fact": "investingLive 首席分析师 Adam Button 发表评论，指出本轮减速叙事下限的是能力节奏而非资本开支，并观察到 Anthropic 股价在延期宣布当天自 IPO 以来首次站上 100 美元。Business Insider 同日报道减速的真实成本：人力算力转向安全、推迟高收入模型发布。",
+      "analysis": "Button 的三层读法（护城河、反垄断隐患、以对华管制为前提）是可检验假设而非结论：若后续立法草案出现“驻场评估员”等条款，护城河判断增强；若两家绕过立法直接协调产品上限，反垄断风险上升。9/14 Nvidia 下跌被买回是历史佐证，不构成未来保证。",
+      "opinions": [
+        {
+          "who": "Adam Button（investingLive 首席分析师）",
+          "when": "12-01 04:18（北京时间）",
+          "quote": "限的是能力节奏，不是 capex……安全话语是真实的，但商业模式正在演化为监管俘获。",
+          "url": "https://investinglive.com/stocks/altman-and-amodei-both-want-a-speed-limit-on-ai-a-look-at-who-it-protects/"
+        }
+      ],
+      "moreSources": [
+        {
+          "name": "Business Insider",
+          "url": "https://www.businessinsider.com/openai-anthropic-slow-ai-race-safety-costs-mount-2026-12"
+        },
+        {
+          "name": "Business Insider 二篇",
+          "url": "https://www.businessinsider.com/anthropic-openai-ai-slowdown-costs-amodei-altman-2026-12"
+        }
+      ],
+      "reported": "2026-12-01 04:18"
     },
     {
       "id": "ai4",
@@ -595,7 +1064,24 @@ const issues = {
       "tags": [
         "AI × 半导体"
       ],
-      "rank": 4
+      "rank": 4,
+      "fact": "Nvidia 发布 Nemotron 4 开放权重模型家族（Ultra/Super/Lightning 三档，Super 2027 年初上线，主打编码与智能体），首发任务路由“决策模型”Nemotron Decision；太空 AI 服务器由富士康休斯顿制造；另发布聚变模拟库 cuPlasma 与安全评测套件 Model Risk Bench。",
+      "analysis": "开放权重与封闭前沿的路线之争同时是监管博弈的代理战场：美国立法者担忧中国开放模型（Kimi/DeepSeek）的安全外溢，Nvidia 以美国开放生态对冲。观察信号：黄仁勋周四国会作证后开放模型监管口径是否变化。",
+      "opinions": [
+        {
+          "who": "Kari Briski（Nvidia 生成式 AI 软件 VP）",
+          "when": "12-01 记者会",
+          "quote": "开放模型是 Nvidia 的长期承诺。",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+        }
+      ],
+      "moreSources": [
+        {
+          "name": "Digest AI 汇总",
+          "url": "https://digestai.news/daily/2026-12-01"
+        }
+      ],
+      "reported": "2026-12-01 18:00"
     },
     {
       "id": "ai5",
@@ -605,7 +1091,17 @@ const issues = {
       "date": "2026-12-01T19:54+08:00",
       "url": "https://www.theguardian.com/us-news/2026/dec/01/first-thing-anthropic-delays-ai-development-for-six-weeks-after-encryption-breakthrough",
       "tags": [],
-      "rank": 5
+      "rank": 5,
+      "fact": "Anthropic 澄清其研究挑战了 ML-KEM/ML-DSA 后量子加密标准的数学假设，但密码学专家独立评估认定对现行加密无即时威胁；Guardian 指出云厂商、VPN、Signal 乃至 NSA 的中长期迁移成本已被摆上桌面。",
+      "analysis": "“无即时威胁”是当前专家共识，但数学假设被挑战意味着标准演进压力真实存在；对依赖长期保密的数据（科研、金融、政务）是提前规划迁移的信号，而非恐慌理由。观察信号：NIST 是否启动标准修订讨论。",
+      "opinions": [],
+      "moreSources": [
+        {
+          "name": "The Neuron",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/"
+        }
+      ],
+      "reported": "2026-12-01 19:54"
     },
     {
       "id": "ai6",
@@ -617,7 +1113,17 @@ const issues = {
       "tags": [
         "AI × 金融"
       ],
-      "rank": 6
+      "rank": 6,
+      "fact": "FT 援引消息人士报道，OpenAI 在下调估值与募资目标后仍难完成最新一轮约 200 亿美元融资；Anthropic IPO 估值低于预期形成连锁压力。",
+      "analysis": "单一信源（FT 消息人士），未经公司确认，按“据报道”处理。若属实，说明私募市场对纯叙事资产的定价纪律在恢复；与 Anthropic 公开股价创新高并不矛盾——分层而非整体退潮。观察信号：本轮最终关闭规模与估值。",
+      "opinions": [],
+      "moreSources": [
+        {
+          "name": "Digest AI 转引 FT",
+          "url": "https://digestai.news/daily/2026-12-01"
+        }
+      ],
+      "reported": "2026-12-01 20:25"
     },
     {
       "id": "ai7",
@@ -627,7 +1133,19 @@ const issues = {
       "date": "2026-12-01T11:48+08:00",
       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/",
       "tags": [],
-      "rank": 7
+      "rank": 7,
+      "fact": "OpenAI 就 Apple 此前诉讼提起反诉，指控其窃取商业机密并干预硬件供应商；Apple 回应称反诉是“转移视线”。",
+      "analysis": "诉讼细节未公开，胜负难判；但供应商干预指控若进入证据开示，可能暴露 AI 硬件供应链的排他性安排。观察信号：法院是否受理反诉核心主张。",
+      "opinions": [
+        {
+          "who": "Apple（公司回应）",
+          "when": "12-01 汇总报道所载",
+          "quote": "反诉是转移视线。",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/"
+        }
+      ],
+      "moreSources": [],
+      "reported": "2026-12-01 11:48"
     },
     {
       "id": "ai8",
@@ -639,7 +1157,12 @@ const issues = {
       "tags": [
         "AI × 半导体"
       ],
-      "rank": 8
+      "rank": 8,
+      "fact": "小鹏 12-01 宣布全系车型搭载自研 Turing AI 芯片，全面替换 Nvidia 半导体，十年自研硬件布局落地，下一步瞄准机器人。",
+      "analysis": "自研芯片的制造端仍受代工管制约束（见半导体第 1 条），设计自主≠制造自主；替换 Nvidia 的规模与性能代价尚待第三方评测。观察信号：图灵芯片代工厂与制程节点披露。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-01 21:02"
     },
     {
       "id": "ai9",
@@ -649,7 +1172,17 @@ const issues = {
       "date": "2026-12-01T11:48+08:00",
       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/",
       "tags": [],
-      "rank": 9
+      "rank": 9,
+      "fact": "Google 新增独立开关，用户可保留搜索历史但拒绝其用于生成式 AI 训练，数月内全球推送；此前“全关或全开”政策曾引发消费者组织调查。",
+      "analysis": "让步幅度有限（默认仍可能 opt-in），但确立了“分离同意”先例；其他司法辖区可能跟进类似要求。观察信号：欧盟监管机构是否将其作为合规参照。",
+      "opinions": [],
+      "moreSources": [
+        {
+          "name": "AI Frontier Daily",
+          "url": "https://sflood.com/en/daily/ai-2026-12-01"
+        }
+      ],
+      "reported": "2026-12-01 11:48"
     },
     {
       "id": "ai10",
@@ -659,7 +1192,12 @@ const issues = {
       "date": "2026-12-01T12:00+08:00",
       "url": "https://aiweekly.co/ai-news-today",
       "tags": [],
-      "rank": 10
+      "rank": 10,
+      "fact": "Google DeepMind 的 Gemini 4 Argon 与 Molecule.one 自动化平台配对，31 天内验证一种新碳-碳成键反应：96 次自动实验成功 37 次，生成 52 个化合物中约 75% 不在主流商业目录。",
+      "analysis": "成功率与新颖度数据来自合作方披露，缺独立复现；但“AI 提案+机器人验证”的闭环周期（31 天）本身是可迁移的方法论信号。观察信号：独立实验室复现与论文同行评审。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-01（当日汇总）"
     },
     {
       "id": "s1",
@@ -671,7 +1209,34 @@ const issues = {
       "tags": [
         "AI × 半导体"
       ],
-      "rank": 1
+      "rank": 1,
+      "fact": "美 BIS 11/19 新规取消“非 AI 消费芯片”豁免，16nm 以下逻辑代工一律需出口许可；台积电暂停相关中国客户投片与出货，客户被限回 28/40nm，三星代工同步跟进。中国占台积电 Q3 营收已降至 5%（约 23 亿美元）；百度昆仑芯、字节、阿里平头哥、小米自研芯片受波及。",
+      "analysis": "短期营收冲击有限（中国占比已降至 5%），但中长期加速中国设计端向国产代工迁移，良率与光刻设备是瓶颈。反向情景：许可通道实际放行部分非 AI 订单，冻结范围收窄。观察信号：12/10 台积电 11 月营收、BIS 许可审批案例。",
+      "opinions": [
+        {
+          "who": "SemiAnalysis（半导体研究机构）",
+          "when": "11-30 04:02（北京时间）",
+          "quote": "我们的中国判断不变……已看到供应链订单取消与冻结，黄仁勋回归也解决不了这个问题。",
+          "url": "https://www.threads.com/@semianalysis/post/DgVpERjo6FT/"
+        },
+        {
+          "who": "台积电（公司回应）",
+          "when": "11-19 对 Reuters",
+          "quote": "台积电知悉并将遵守适用的 BIS 新规。",
+          "url": "https://www.investing.com/news/stock-market-news/tsmc-tightens-china-ai-chip-curbs-as-new-us-rules-close-manufacturing-loophole-sources-say-5038806"
+        }
+      ],
+      "moreSources": [
+        {
+          "name": "Reuters（11-19 背景）",
+          "url": "https://www.investing.com/news/stock-market-news/tsmc-tightens-china-ai-chip-curbs-as-new-us-rules-close-manufacturing-loophole-sources-say-5038806"
+        },
+        {
+          "name": "Bits & Bites 简报",
+          "url": "https://bits-and-bites.com/en/semiconductor-briefing-en-2026-12-01/"
+        }
+      ],
+      "reported": "2026-12-01 14:00"
     },
     {
       "id": "s2",
@@ -683,7 +1248,30 @@ const issues = {
       "tags": [
         "半导体 × 金融"
       ],
-      "rank": 2
+      "rank": 2,
+      "fact": "荷兰政府公开反对美国国会 MATCH Act：法案拟将 ASML 管制从 EUV 扩至 DUV 及维护/软件服务，并要求盟国 150 天内对齐否则美方直接执法；已过委员会未过全院。ASML 约 1/3 营收来自中国。",
+      "analysis": "-10% 是“法案通过”的条件情景而非基准预测；荷兰反对+未过全院意味着概率仍偏低，但委员会已过说明立法动能真实。观察信号：全院表决日程、荷兰是否提出替代许可框架。",
+      "opinions": [
+        {
+          "who": "JPMorgan（分析师团队）",
+          "when": "11-30 19:01（北京时间）",
+          "quote": "若 MATCH Act 落地，ASML 2028 年营收或较现有预期低约 10%。",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/asml-s-2028-sales-face-10-cut-under-match-act-jpmorgan-says"
+        },
+        {
+          "who": "荷兰政府（立场声明）",
+          "when": "12-01 简报所载",
+          "quote": "出口管制决定必须保留为国家主权，域外条款不可接受。",
+          "url": "https://bits-and-bites.com/en/semiconductor-briefing-en-2026-12-01/"
+        }
+      ],
+      "moreSources": [
+        {
+          "name": "Bloomberg（JPMorgan 测算）",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/asml-s-2028-sales-face-10-cut-under-match-act-jpmorgan-says"
+        }
+      ],
+      "reported": "2026-12-01 03:00"
     },
     {
       "id": "s3",
@@ -695,7 +1283,12 @@ const issues = {
       "tags": [
         "AI × 半导体"
       ],
-      "rank": 3
+      "rank": 3,
+      "fact": "据报道三星代工成为 Amazon Graviton 6 与 Google Axion 3 服务器 CPU 的 2nm 候选供应源，两颗芯片预计 2027 下半年发布、三星 2028 量产；未获任何公司确认。",
+      "analysis": "传闻级别，良率是核心门槛；背景逻辑（台积电先进产能紧张）成立使传闻可信度中等。观察信号：三星 2nm 良率披露、Amazon/Google 供应链表态。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-01 03:00"
     },
     {
       "id": "s4",
@@ -707,7 +1300,12 @@ const issues = {
       "tags": [
         "AI × 半导体"
       ],
-      "rank": 4
+      "rank": 4,
+      "fact": "美商务部 interim final rule 要求向马来西亚、新加坡等国出口/再出口/转移先进 AI 芯片须许可，旨在封堵中国借第三国数据中心远程使用算力；美企运营数据中心据报豁免；柔佛-新加坡数据中心概念股下跌。",
+      "analysis": "豁免边界（美企运营）决定实际冲击面；依赖中国需求的柔佛项目风险最高。观察信号：规则最终稿的豁免定义、马来西亚政府回应。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-01 03:00"
     },
     {
       "id": "s5",
@@ -719,7 +1317,19 @@ const issues = {
       "tags": [
         "AI × 半导体"
       ],
-      "rank": 5
+      "rank": 5,
+      "fact": "全球电子协会警告 PCB 供应链短缺：高多层板交期 16–20 周以上，短缺预计持续至 2027 上半年；AI 服务器板层数升至 40–60 层。上游玻纤布织机约 90% 由丰田自动织机供应，交期从约 3 年拉长到 5 年（野村）。",
+      "analysis": "单一设备商垄断+长交期=典型瓶颈资产；但 PCB 短缺警告来自行业协会，存在夸大以争取政策关注的动机。观察信号：高多层板报价与交期季度变化、丰田自动织机订单披露。",
+      "opinions": [
+        {
+          "who": "野村（Nomura，报告转引）",
+          "when": "12-01 简报所载",
+          "quote": "织机交期已从约三年增至五年，Nittobo 扩产受织机供给约束。",
+          "url": "https://bits-and-bites.com/en/semiconductor-briefing-en-2026-12-01/"
+        }
+      ],
+      "moreSources": [],
+      "reported": "2026-12-01 03:00"
     },
     {
       "id": "s6",
@@ -731,7 +1341,19 @@ const issues = {
       "tags": [
         "AI × 半导体"
       ],
-      "rank": 6
+      "rank": 6,
+      "fact": "TrendForce 预计 2026 年前十大 8 英寸代工厂平均利用率接近 90%、2027 上半年仍高于 80%；AI 服务器与边缘 AI 拉动电源管理/功率器件需求，叠加台积电/三星削减 8 英寸产能，部分厂今年涨价 5–20%。",
+      "analysis": "涨价持续性取决于 AI 电源需求斜率与厂商扩产纪律；汽车/工业客户可能成为被挤出方。观察信号：2027 上半年长约价格谈判结果。",
+      "opinions": [
+        {
+          "who": "TrendForce（研究机构预测）",
+          "when": "12-01 简报所载",
+          "quote": "2027 年成熟节点进一步涨价难以避免。",
+          "url": "https://bits-and-bites.com/en/semiconductor-briefing-en-2026-12-01/"
+        }
+      ],
+      "moreSources": [],
+      "reported": "2026-12-01 03:00"
     },
     {
       "id": "s7",
@@ -741,7 +1363,12 @@ const issues = {
       "date": "2026-12-01T03:00+08:00",
       "url": "https://bits-and-bites.com/en/semiconductor-briefing-en-2026-12-01/",
       "tags": [],
-      "rank": 7
+      "rank": 7,
+      "fact": "佳能发布 FPA-6300AS6 ArF 干式光刻机（0.93 NA），12 月初开放订购，瞄准存储/功率/传感器成熟制程，12/9–11 SEMICON Japan 展出。",
+      "analysis": "干式 ArF 面向成熟节点，不触碰 EUV 管制红线，政治风险低；能否起量取决于性价比与稼动率验证。观察信号：SEMICON Japan 后首批订单客户名单。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-01 03:00"
     },
     {
       "id": "s8",
@@ -751,7 +1378,12 @@ const issues = {
       "date": "2026-12-01T03:00+08:00",
       "url": "https://bits-and-bites.com/en/semiconductor-briefing-en-2026-12-01/",
       "tags": [],
-      "rank": 8
+      "rank": 8,
+      "fact": "Cadence 数字全流程/签核与自定义/模拟流程、Synopsys 数字+模拟流程已获台积电 A14 认证，客户可启动 A14 设计；Siemens EDA 部分工具仍在认证中。",
+      "analysis": "认证进度符合节点迭代节奏，无超预期信息；价值在于确认 A14 未因管制或产能问题推迟。观察信号：首批 A14 流片客户披露。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-01 03:00"
     },
     {
       "id": "s9",
@@ -763,7 +1395,12 @@ const issues = {
       "tags": [
         "AI × 半导体"
       ],
-      "rank": 9
+      "rank": 9,
+      "fact": "三星 PM1763 PCIe 6.0 企业级 SSD 已量产（7 月起），顺序读取约 28.4 GB/s，面向 Nvidia 下一代 Vera Rubin 平台；另展示 V9 QLC NAND 的 BM1773，容量 16TB–256TB（E3.S）。",
+      "analysis": "PCIe 6.0 SSD 与 CXL 内存池（同日三星另项实验）共同指向“推理内存层级化”趋势；对 NAND 厂商是结构性利好但需验证服务器厂采纳节奏。观察信号：Vera Rubin 平台存储配置披露。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-01 03:00"
     },
     {
       "id": "s10",
@@ -776,7 +1413,12 @@ const issues = {
         "AI × 半导体",
         "半导体 × 金融"
       ],
-      "rank": 10
+      "rank": 10,
+      "fact": "据 FT 报道，韩国 11 月出口同比翻倍至 1216 亿美元，半导体占比 51.8%，AI 芯片需求为主引擎。",
+      "analysis": "翻倍增速含基数与价格因素，需看量价拆分；但方向上确认 AI 硬件需求未因安全叙事降温。观察信号：12 月出口是否维持斜率、HBM 合约价。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-01（当日汇总）"
     },
     {
       "id": "f1",
@@ -786,7 +1428,24 @@ const issues = {
       "date": "2026-12-01T11:00+08:00",
       "url": "https://www.business-standard.com/markets/news/asian-stocks-pause-dollar-supported-as-ai-and-us-fed-risks-in-focus-126120100098_1.html",
       "tags": [],
-      "rank": 1
+      "rank": 1,
+      "fact": "市场定价 12/9 加息为确定事件，加息 50bp 概率约 6–8%；本周美国劳动力数据密集，周五 11 月非农为焦点；AI 繁荣正加剧通胀压力。",
+      "analysis": "争论已转向 1 月/3 月是否连续加息与终端利率位置；强数据→连续加息→纳指二次探底是主要尾部风险（上月 VIX 曾到 40）。观察信号：非农薪资分项、12/9 点阵图。",
+      "opinions": [
+        {
+          "who": "Chris Weston（Pepperstone 研究主管）",
+          "when": "12-01 客户笔记",
+          "quote": "本周最有意思的辩论是：好经济数据究竟引发风险资产抛售，还是“好消息再次成为好消息”。",
+          "url": "https://www.business-standard.com/markets/news/asian-stocks-pause-dollar-supported-as-ai-and-us-fed-risks-in-focus-126120100098_1.html"
+        }
+      ],
+      "moreSources": [
+        {
+          "name": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/world-stocks-kick-december-gains-dollar-eases"
+        }
+      ],
+      "reported": "2026-12-01 11:00"
     },
     {
       "id": "f2",
@@ -798,7 +1457,19 @@ const issues = {
       "tags": [
         "AI × 金融"
       ],
-      "rank": 2
+      "rank": 2,
+      "fact": "全球股市周二上涨开启 12 月；纳斯达克上月录得 2008 年以来最弱 11 月（AI 循环融资担忧+中期选举民主党横扫+黄仁勋罢免复职风波）；VIX 从峰值 40 回落至 20.55；欧洲 STOXX 600 +0.4% 创两周新高。",
+      "analysis": "反弹由科技股月末修复驱动，广度有限；“开门红”不等于趋势反转。观察信号：反弹是否扩散至非 AI 板块、VIX 能否稳在 20 以下。",
+      "opinions": [
+        {
+          "who": "Kiran Ganesh（UBS 财富管理多资产策略师）",
+          "when": "12-01 对 Reuters",
+          "quote": "仓位已大幅减轻，但 AI 公司仍是指数权重核心，货币化或投资一旦令人失望，波动潜力仍大。",
+          "url": "https://live.euronext.com/en/financial-news/world-stocks-kick-december-gains-dollar-eases"
+        }
+      ],
+      "moreSources": [],
+      "reported": "2026-12-01 20:25"
     },
     {
       "id": "f3",
@@ -808,7 +1479,24 @@ const issues = {
       "date": "2026-12-01T20:25+08:00",
       "url": "https://live.euronext.com/en/financial-news/world-stocks-kick-december-gains-dollar-eases",
       "tags": [],
-      "rank": 3
+      "rank": 3,
+      "fact": "10 年期美债收益率盘中升约 7.4bp 至 5%，2 年期升约 4bp 至 4.78%；欧元区相反，德国通胀低于预期带动欧债收益率下行。",
+      "analysis": "美欧利率分化扩大利好美元短期支撑，但 Carrell 的“美元见顶”情景若成立，非美债与本币资产有配置窗口。观察信号：12/9 会议语气、欧元区通胀终值。",
+      "opinions": [
+        {
+          "who": "Dorian Carrell（Schroders 多资产收益主管）",
+          "when": "12-01 对 Reuters",
+          "quote": "一切取决于下周美联储。若会议平静无意外信号，美元可能接近峰值，本币债与新兴市场机会将打开。",
+          "url": "https://live.euronext.com/en/financial-news/world-stocks-kick-december-gains-dollar-eases"
+        }
+      ],
+      "moreSources": [
+        {
+          "name": "CaixaBank 日报",
+          "url": "https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/01-december-2026"
+        }
+      ],
+      "reported": "2026-12-01 20:25"
     },
     {
       "id": "f4",
@@ -820,7 +1508,24 @@ const issues = {
       "tags": [
         "AI × 金融"
       ],
-      "rank": 4
+      "rank": 4,
+      "fact": "FT 报道 OpenAI 融资困难（见 AI 第 6 条）；Saxo 策略师指出 Anthropic IPO 挑战了“公开市场自动认可私募高估值”的假设；而 Button 观察到 Anthropic 股价在延期宣布当天创 IPO 后新高 100 美元。",
+      "analysis": "分层的可能结果：有监管护城河+真实收入的寡头溢价，纯叙事资产折价。不确定性：护城河定价依赖立法预期，若监管转向反垄断则逻辑反转。观察信号：OpenAI 轮最终条款、Anthropic 成交量持续性。",
+      "opinions": [
+        {
+          "who": "Charu Chanana（Saxo 首席投资策略师）",
+          "when": "12-01 对 Reuters",
+          "quote": "Anthropic IPO 没有关上未来上市的大门，但它挑战了“公开市场会自动认可私募高估值”这一假设。",
+          "url": "https://live.euronext.com/en/financial-news/world-stocks-kick-december-gains-dollar-eases"
+        }
+      ],
+      "moreSources": [
+        {
+          "name": "investingLive",
+          "url": "https://investinglive.com/stocks/altman-and-amodei-both-want-a-speed-limit-on-ai-a-look-at-who-it-protects/"
+        }
+      ],
+      "reported": "2026-12-01 20:25"
     },
     {
       "id": "f5",
@@ -833,7 +1538,12 @@ const issues = {
         "AI × 金融",
         "AI × 半导体"
       ],
-      "rank": 5
+      "rank": 5,
+      "fact": "Nvidia 盘前涨 4.5%，标普期货指向高开；GTC 开发者大会周一开幕，黄仁勋周二闭门会见议员、周四赴参议院银行委员会公开作证。",
+      "analysis": "盘前涨幅反映 GTC 产品周期预期，与基本面订单无关的部分需警惕回吐；作证若释放对华销售软化信号则与 Amodei“管制前提”叙事冲突。观察信号：12/4 作证实录、对华许可口径。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-01 20:25"
     },
     {
       "id": "f6",
@@ -843,7 +1553,12 @@ const issues = {
       "date": "2026-12-01T20:25+08:00",
       "url": "https://live.euronext.com/en/financial-news/world-stocks-kick-december-gains-dollar-eases",
       "tags": [],
-      "rank": 6
+      "rank": 6,
+      "fact": "美元指数 104.18（-0.23%），低于周一 20 个月高点 104.59；11 月美元涨 2.4% 为 2025 年 7 月以来最强月份；美元/日元 159.78，160 被部分交易员视为日本干预触发线；欧元 1.0918、英镑 1.307。",
+      "analysis": "160 是心理与政策双重关口，干预与否取决于美日利差预期而非点位本身；若 Fed 加息落地而 BOJ 按兵不动，压力续增。观察信号：日本财务省口头干预频率、BOJ 12 月会议口径。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-01 20:25"
     },
     {
       "id": "f7",
@@ -855,7 +1570,12 @@ const issues = {
       "tags": [
         "半导体 × 金融"
       ],
-      "rank": 7
+      "rank": 7,
+      "fact": "费城半导体指数隔夜 +2.7% 背景下：KOSPI +1.5%、台股 +0.3%、日经 -0.2%、恒指 -1.1%、A 股蓝筹 -1%；MSCI 亚太除日本 +0.4%。",
+      "analysis": "韩台受益于存储/代工纯敞口，港 A 受管制与内需双重压制；分化延续意味着“AI 贝塔”策略失效、需个股/环节选择。观察信号：北向资金与韩国半导体出口同步性。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-01 11:00"
     },
     {
       "id": "f8",
@@ -865,7 +1585,12 @@ const issues = {
       "date": "2026-12-01T20:25+08:00",
       "url": "https://live.euronext.com/en/financial-news/world-stocks-kick-december-gains-dollar-eases",
       "tags": [],
-      "rank": 8
+      "rank": 8,
+      "fact": "加息预期下黄金仍涨 0.85% 至约 3656 美元/盎司；比特币涨 3.8% 至 61,180 美元。",
+      "analysis": "黄金强势若持续，说明定价主线从“利率”转向“信用/地缘对冲”；比特币反弹则更像风险偏好修复而非独立叙事。观察信号：黄金与美债实际利率的背离是否扩大。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-01 20:25"
     },
     {
       "id": "f9",
@@ -875,7 +1600,12 @@ const issues = {
       "date": "2026-12-01T20:25+08:00",
       "url": "https://live.euronext.com/en/financial-news/world-stocks-kick-december-gains-dollar-eases",
       "tags": [],
-      "rank": 9
+      "rank": 9,
+      "fact": "Brent +1.8% 至 92.06 美元、WTI +1.58% 至 83.69 美元；此前油价刚录得 6 月以来首个单月下跌，霍尔木兹海峡航运袭击重新主导定价。",
+      "analysis": "袭击若升级至实质断供，油价上行将强化连续加息情景；反之供应改善信号回归则油价回落。观察信号：海峡通行量与保险费率、OPEC+ 表态。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-01 20:25"
     },
     {
       "id": "f10",
@@ -887,7 +1617,12 @@ const issues = {
       "tags": [
         "AI × 金融"
       ],
-      "rank": 10
+      "rank": 10,
+      "fact": "据 FT 报道，MSCI 金属矿业指数自 8 月高点跌约 25%，蒸发约 5000 亿美元市值，反映市场对数据中心相关金属需求前景的担忧。",
+      "analysis": "与韩国出口翻倍并存说明市场在区分“已落地订单”与“远期叙事”；金属下跌更多是远期需求折价而非当期短缺逆转。观察信号：铜/铝数据中心用途订单披露。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-01（当日汇总）"
     },
     {
       "id": "o1",
@@ -899,7 +1634,19 @@ const issues = {
       "tags": [
         "超快光学 × 半导体"
       ],
-      "rank": 1
+      "rank": 1,
+      "fact": "Kippenberg 组在铒离子注入氮化硅平台上实现集成 Mamyshev 振荡器：1.05 nJ 脉冲、压缩后 147 fs、175.5 MHz 重频，千瓦级峰值功率直接在片上产生 1.5 倍频程超连续谱，并可直驱 5 THz 带宽太赫兹时域光谱系统；脉冲能量超以往集成超快源两个数量级。",
+      "analysis": "关键不在单点参数而在“系统级可用性”：直驱太赫兹光谱证明可作光纤激光器 drop-in 替代。不确定性：长期可靠性、封装与成本未披露。观察信号：独立实验室复现、产业界授权/合作动向。对科研：Mamyshev 集成架构值得跟进布局。",
+      "opinions": [
+        {
+          "who": "EPFL Kippenberg 团队（OPN 研究概述）",
+          "when": "12-01 OPN 刊出",
+          "quote": "此类光源有望变得紧凑、低成本、抗振动，显著扩展超快光子学的科学与工业应用。",
+          "url": "https://www.optica-opn.org/home/articles/volume_37/december_2026/extras/a_nanojoule_femtosecond_laser_on_a_photonic_chip/"
+        }
+      ],
+      "moreSources": [],
+      "reported": "2026-12-01（Optica OPN 12 月刊发布日）"
     },
     {
       "id": "o2",
@@ -909,7 +1656,19 @@ const issues = {
       "date": "2026-11-30",
       "url": "https://www6.slac.stanford.edu/news/2026-11-30-slac-team-reports-first-direct-measurement-shortest-ever-high-energy-x-ray-pulses",
       "tags": [],
-      "rank": 2
+      "rank": 2,
+      "fact": "SLAC 团队用分光-延迟-合束的镜面“秒表”方案，首次直接标定硬 X 射线自由电子激光脉宽为 170 阿秒，成果发表于 Nature，可拍摄芯片材料内部电子运动。",
+      "analysis": "计量能力先于应用爆发是超快领域的典型路径；170 as 标定后，脉宽压缩与泵浦-探针实验设计才有基准。观察信号：LCLS 用户实验提案中阿秒硬 X 射线占比。",
+      "opinions": [
+        {
+          "who": "Diling Zhu（SLAC 高级科学家，项目负责人）",
+          "when": "11-30 SLAC 新闻",
+          "quote": "以前有阿秒硬 X 射线就像有把锋利的手术刀却不知道它多锋利。现在知道了，就能磨得更锋利。",
+          "url": "https://www6.slac.stanford.edu/news/2026-11-30-slac-team-reports-first-direct-measurement-shortest-ever-high-energy-x-ray-pulses"
+        }
+      ],
+      "moreSources": [],
+      "reported": "2026-11-30（SLAC 官网发布日，当地时间）"
     },
     {
       "id": "o3",
@@ -921,7 +1680,12 @@ const issues = {
       "tags": [
         "超快光学 × 半导体"
       ],
-      "rank": 3
+      "rank": 3,
+      "fact": "清华精仪系鲍成英组在 eLight 发表全光定时工程微梳（OTEM）：注入辅助激光实现动态孤子俘获，响应带宽 >100 MHz、孤子斜率 31.3 ps/μs；单梳分臂做双梳测距，10 ms 内绝对精度收敛至 20 pm，并演示火焰扰动下测距与 >50 dB 反射损耗的 3D 成像。",
+      "analysis": "20 pm@10 ms 的纪录意义在于“单器件+全光控制”的系统简化，而非精度数字本身；火焰/散射实验显示鲁棒性意识。不确定性：集成化后的注入锁定稳定性。观察信号：芯片级 OTEM 演示、产业测距模组合作。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-01 05:40"
     },
     {
       "id": "o4",
@@ -931,7 +1695,19 @@ const issues = {
       "date": "2026-12-01",
       "url": "https://www.optica-opn.org/home/articles/volume_37/december_2026/extras/line-by-line_control_of_10_000_frequency_comb_modes/",
       "tags": [],
-      "rank": 4
+      "rank": 4,
+      "fact": "Reid 组借鉴天文光谱仪交叉色散格式+空间光调制器，在 580–950 nm（200 THz）内对 10,000 条梳齿做灰度级幅度调制，带宽分辨率比 >20,000（比以往高 1–2 个数量级），可动态平坦化 astrocomb 并按需倍增梳齿间隔。",
+      "analysis": "方法创新（1D 光谱→2D 像素匹配）比指标更值得借鉴；astrocomb 落地还需与光谱仪长期稳定性联调。观察信号：望远镜台站实测标定精度报告。",
+      "opinions": [
+        {
+          "who": "Heriot-Watt Reid 组（OPN 研究概述）",
+          "when": "12-01 OPN 刊出",
+          "quote": "受大型望远镜天文光谱仪启发，用空间光调制器替代相机，可在全带宽上比以往更精确地控制光谱。",
+          "url": "https://www.optica-opn.org/home/articles/volume_37/december_2026/extras/line-by-line_control_of_10_000_frequency_comb_modes/"
+        }
+      ],
+      "moreSources": [],
+      "reported": "2026-12-01（Optica OPN 12 月刊发布日）"
     },
     {
       "id": "o5",
@@ -941,7 +1717,12 @@ const issues = {
       "date": "2026-12-01T08:20+08:00",
       "url": "https://researchportal.ip-paris.fr/en/publications/single-shot-focal-region-pulse-duration-measurement-using-plasma-/",
       "tags": [],
-      "rank": 5
+      "rank": 5,
+      "fact": "IP Paris 团队在气体中干涉写入等离子体光栅，把脉宽编码进光栅轴向长度并经 Bragg 衍射读出，Ti:sapphire 系统上单发反演 35–130 fs，35 fs 时耐受约 10¹⁶ W/cm² 峰值强度，系统误差仅数飞秒（Optics & Laser Technology，12-01 出版）。",
+      "analysis": "气体介质天然抗损伤是核心优势；向更高强度（10¹⁷–10¹⁸ W/cm²）外推的可行性待验证。观察信号：其他 PW 装置采用该诊断的报导。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-01 08:20"
     },
     {
       "id": "o6",
@@ -951,7 +1732,19 @@ const issues = {
       "date": "2026-11-24T02:50+08:00",
       "url": "https://phys.org/news/2026-11-fiber-laser-combines-ultrashort-pulses.html",
       "tags": [],
-      "rank": 6
+      "rank": 6,
+      "fact": "上大特种光纤与先进通信国际联合实验室实现 >100 nm 带宽+压缩后 72 fs 的全光纤锁模激光器，相对强度噪声 <−143 dBc/Hz（100 Hz–1 MHz）、积分抖动 16 fs，均为锁模光纤激光器报道最低水平；无自由空间元件（Advanced Photonics Nexus）。",
+      "analysis": "与 EPFL 片上路线互补：全光纤解决稳定性与封装，集成片上解决体积与成本；两者共同压缩传统台式飞秒激光器的市场空间。观察信号：噪声指标独立复测、OCT 厂商采纳。",
+      "opinions": [
+        {
+          "who": "牟成博（上海大学，团队负责人）",
+          "when": "11-23 phys.org 报道",
+          "quote": "宽带、短脉冲、低噪声的组合可支撑高分辨 OCT、超快成像、光采样与光子 ADC；全光纤结构让光源更容易走出实验室。",
+          "url": "https://phys.org/news/2026-11-fiber-laser-combines-ultrashort-pulses.html"
+        }
+      ],
+      "moreSources": [],
+      "reported": "2026-11-24 02:50"
     },
     {
       "id": "o7",
@@ -961,7 +1754,371 @@ const issues = {
       "date": "2026-12-01T12:27+08:00",
       "url": "https://www.gophotonics.com/news/details/9553-menlo-systems-rolls-out-in-line-photonic-components-for-versatile-optical-applications",
       "tags": [],
-      "rank": 7
+      "rank": 7,
+      "fact": "频率梳厂商 Menlo Systems 发布 in-line 光子组件系列，面向光路集成应用（GoPhotonics 12-01 报道）。",
+      "analysis": "产品细节有限，按产业动态收录；组件化降低频率梳系统搭建门槛，利好应用端扩散。观察信号：组件规格与定价披露。",
+      "opinions": [],
+      "moreSources": [],
+      "reported": "2026-12-01 12:27"
     }
   ]
+};
+
+const editions = {
+  "2026-12-03": {
+    "cutoff": "09:35",
+    "tzLabel": "北京时间（UTC+8）",
+    "sectors": [
+      {
+        "id": "ai",
+        "num": "01",
+        "en": "AI DEVELOPMENT",
+        "name": "AI 发展",
+        "core": "AI 基础设施向轨道和企业工作流扩张，实时语音模型继续压低交互延迟；与此同时，芯片流向与会计披露进入美国国会审查焦点。"
+      },
+      {
+        "id": "semi",
+        "num": "02",
+        "en": "SEMICONDUCTORS",
+        "name": "半导体",
+        "core": "先进制程竞争同时转向本地化产能、High NA 量产准备和合规审查；公告性投资与岗位数字必须和真实量产、良率及交付进度分开判断。"
+      },
+      {
+        "id": "fin",
+        "num": "03",
+        "en": "GLOBAL MARKETS",
+        "name": "世界金融市场",
+        "core": "美股在利率上行中出现防御与 AI 板块分化，美元和美债收益率走强；日元接近干预敏感区，霍尔木兹航运风险推升油价，黄金则受弱于预期的就业数据支撑。"
+      },
+      {
+        "id": "opt",
+        "num": "04",
+        "en": "ULTRAFAST OPTICS",
+        "name": "超快光学",
+        "core": "超快光学的进展集中在更短脉冲、更准测量和更高可用性：软 X 射线阿秒脉冲、硬 X 射线秒表、芯片飞秒激光与全光电子控制正在补齐不同环节。"
+      }
+    ],
+    "signals": [
+      {
+        "title": "算力边界与治理边界同时外扩",
+        "text": "Nvidia 与 SpaceX 把加速计算推向轨道，OpenAI 把代理接入 Salesforce 工作流；但芯片流向和会计披露正受到更严格的国会质询，扩张速度与合规成本需要一起评估。",
+        "refs": [
+          "ai1",
+          "ai3",
+          "ai4"
+        ]
+      },
+      {
+        "title": "利率仍是跨资产定价核心",
+        "text": "美债收益率与美元同步走强，美股内部转向防御，黄金仅因就业数据弱于预期反弹；日元和原油则同时进入政策敏感区。",
+        "refs": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5"
+        ]
+      },
+      {
+        "title": "超快仪器开始比“测量与可用性”",
+        "text": "48 as 软 X 射线脉冲、170 as 硬 X 射线直接测量和芯片飞秒激光分别解决产生、诊断和集成问题；下一步应看长期稳定性、复现性和真实实验采用。",
+        "refs": [
+          "o1",
+          "o2",
+          "o3"
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "title": "AI 基础设施向轨道与企业流程双向扩张",
+        "basis": "Nvidia 与 SpaceX 公布轨道计算参考架构，OpenAI 将代理接入 Salesforce 的销售、营销和收入工作流，实时语音模型则进一步降低交互等待。",
+        "counter": "轨道项目可能受发射、散热和监管约束而延后；企业代理也可能因权限、错误率和审计要求停留在有限场景。",
+        "watch": "关注轨道系统是否进入在轨验证、企业代理的付费采用与人工复核比例，以及实时语音在复杂工具调用中的稳定性。",
+        "refs": [
+          "ai1",
+          "ai2",
+          "ai3"
+        ]
+      },
+      {
+        "title": "先进制程进入量产准备与合规审查并行期",
+        "basis": "High NA EUV 完成首次晶圆曝光，台积电预告 A14 细节；与此同时，Nvidia 的芯片流向和会计披露受到美国国会质询。",
+        "counter": "设备曝光和会议参数不等于量产良率；国会质疑也不等于违规认定，两者都可能停留在流程层面。",
+        "watch": "关注 High NA 的稳定曝光与缺陷数据、A14 客户流片、美国出口管制执法进展和企业客户流向披露。",
+        "refs": [
+          "s1",
+          "s2",
+          "s4",
+          "ai4"
+        ]
+      },
+      {
+        "title": "美国高利率与强美元的约束仍在",
+        "basis": "10 年期美债实际收益率升至 5.076%，美元指数收于 104.85，市场持续计入美联储加息；美股内部转向防御。",
+        "counter": "若非农、就业和消费数据明显转弱，加息预期可能回落，美元与收益率同步走强的局面也会松动。",
+        "watch": "关注 CME FedWatch 概率、10 年期实际收益率、美元指数及 2 年期与 10 年期利差。",
+        "refs": [
+          "f1",
+          "f2",
+          "f5"
+        ]
+      },
+      {
+        "title": "能源地缘风险向通胀和利率传导",
+        "basis": "霍尔木兹海峡航运袭击推升布伦特和 WTI 结算价，油价上涨同时支撑美元并挑战降息叙事；日元也进入干预敏感区。",
+        "counter": "若袭击未影响实际出口和运输、地区紧张降温，风险溢价可能快速回吐；口头警告也不必然触发日本干预。",
+        "watch": "关注霍尔木兹通行、伊朗能源设施安全、布伦特与 WTI 价差、美国通胀预期及日本央行措辞。",
+        "refs": [
+          "f2",
+          "f3",
+          "f4"
+        ]
+      },
+      {
+        "title": "超快光学从单项纪录转向计量与系统可用性",
+        "basis": "48 as 软 X 射线脉冲、170 as 硬 X 射线直接测量、芯片飞秒激光和石墨烯全光控制，分别补齐产生、诊断、集成与操控环节。",
+        "counter": "实验室纪录可能依赖特定条件和较低重复频率，距离稳定仪器、量产器件或实际材料实验仍有差距。",
+        "watch": "关注长期 CEP 稳定性、脉冲能量与重复频率、封装耦合损耗、跨实验室复现和真实 pump–probe 实验采用。",
+        "refs": [
+          "o1",
+          "o2",
+          "o3",
+          "o4"
+        ]
+      }
+    ],
+    "disclaimer": "本页“分析”栏为编者综合判断，不构成投资建议；市场有风险，决策需独立核实。"
+  },
+  "2026-12-02": {
+    "cutoff": "08:05",
+    "tzLabel": "北京时间（UTC+8）",
+    "sectors": [
+      {
+        "id": "ai",
+        "num": "01",
+        "en": "AI DEVELOPMENT",
+        "name": "AI 发展",
+        "core": "竞争焦点从模型榜单转向分发与科研工作流：OpenAI 更贴近 AWS，Google 把开放模型送进细胞实验室，Nvidia 则用系统级合作绑定推理需求。"
+      },
+      {
+        "id": "semi",
+        "num": "02",
+        "en": "SEMICONDUCTORS",
+        "name": "半导体",
+        "core": "芯片出口治理从销售许可延伸到部署位置与远程访问，同时异构推理和智能体服务器成为算力供给的新接口。"
+      },
+      {
+        "id": "fin",
+        "num": "03",
+        "en": "GLOBAL MARKETS",
+        "name": "世界金融市场",
+        "core": "风险偏好回升撞上强经济数据与油价冲击：美股反弹，但收益率、美元和日元干预预期同时收紧。"
+      },
+      {
+        "id": "opt",
+        "num": "04",
+        "en": "ULTRAFAST OPTICS",
+        "name": "超快光学",
+        "core": "超快光子学的共同方向是降低系统边界成本：片上高能量飞秒光源、万齿光梳整形与少环腔增强双梳，都在压缩稳定性和集成复杂度。"
+      }
+    ],
+    "signals": [
+      {
+        "title": "AI 分发权正在重新分配",
+        "text": "OpenAI 的安全模型改为与 AWS 同日发布，说明云渠道不再只是转售入口，而是产品交付与客户服务的组成部分。",
+        "refs": [
+          "ai1"
+        ]
+      },
+      {
+        "title": "芯片合规成为全球云服务成本",
+        "text": "Nvidia 将境外新兴云服务的 GPU 身份与位置核验纳入强制要求，出口管制由此进入客户运维与审计流程。",
+        "refs": [
+          "s2"
+        ]
+      },
+      {
+        "title": "超快仪器开始比“系统可用性”",
+        "text": "本期三条集成化工作分别展示直接驱动太赫兹、万齿宽带整形和半小时无失锁；下一步应看长期漂移、良率与复现，而非单项纪录。",
+        "refs": [
+          "o1",
+          "o2",
+          "o3"
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "title": "AI 分发与基础设施相互锁定",
+        "basis": "OpenAI 将安全模型与 AWS 同日交付并联合驻场，Nvidia 同时把服务器、软件与异构推理纳入一个交付界面。",
+        "refs": [
+          "ai1",
+          "ai2",
+          "s3"
+        ],
+        "counter": "若客户要求多云可移植、监管限制独家捆绑，封闭式分发可能被迫退回开放接口。",
+        "watch": "观察后续模型跨云发布的时间差、联合服务收费方式，以及 Dynamo/OpenShell 是否出现事实标准。"
+      },
+      {
+        "title": "出口管制从许可走向持续审计",
+        "basis": "Nvidia 要求境外新兴云服务核验 GPU 身份与位置，并扩大远程访问规则执行。",
+        "refs": [
+          "s2"
+        ],
+        "counter": "若豁免与定义模糊、客户数据保护阻力上升，强制范围可能收窄或延后。",
+        "watch": "关注生效日期、neocloud 定义、BIS 数据调取流程与境外云厂商的成本披露。"
+      },
+      {
+        "title": "风险资产修复受制于利率与油价",
+        "basis": "AI 股三连涨，但强就业数据推升收益率和美元，霍尔木兹海峡袭击又抬高油价。",
+        "refs": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "counter": "若增长数据转弱或航运风险快速降温，收益率与油价可同时回落，重新支持估值扩张。",
+        "watch": "重点看周五非农、12 月 9 日联储决议、美元兑日元 160–161 区间与油运保险成本。"
+      },
+      {
+        "title": "集成超快仪器进入工程验证期",
+        "basis": "片上飞秒光源可直接驱动太赫兹光谱，万齿光梳整形与三环双梳分别解决带宽和锁定复杂度。",
+        "refs": [
+          "o1",
+          "o2",
+          "o3"
+        ],
+        "counter": "若封装、泵浦效率或长期漂移改善有限，桌面系统仍可能在可靠性与总成本上占优。",
+        "watch": "跟踪第三方复现、连续运行时长、晶圆级良率、封装后噪声，以及真实用户场景中的停机时间。"
+      }
+    ],
+    "disclaimer": "本页“分析”栏为编者综合判断，不构成投资建议；市场有风险，决策需独立核实。"
+  },
+  "2026-12-01": {
+    "cutoff": "22:35",
+    "tzLabel": "北京时间（UTC+8）",
+    "sectors": [
+      {
+        "id": "ai",
+        "num": "01",
+        "en": "AI DEVELOPMENT",
+        "name": "AI 发展",
+        "core": "头条在踩刹车，资本开支在踩油门——安全减速与投入加速同日并存。"
+      },
+      {
+        "id": "semi",
+        "num": "02",
+        "en": "SEMICONDUCTORS",
+        "name": "半导体",
+        "core": "管制升级到制造与算力访问两端，成熟节点与第二供应源承接溢出。"
+      },
+      {
+        "id": "fin",
+        "num": "03",
+        "en": "GLOBAL MARKETS",
+        "name": "世界金融市场",
+        "core": "美联储加息预期与 AI 估值重估拉锯，美元接近峰值争论升温。"
+      },
+      {
+        "id": "opt",
+        "num": "04",
+        "en": "ULTRAFAST OPTICS",
+        "name": "超快光学",
+        "core": "集成化拐点信号密集：超快光源与精密测量走向芯片级系统。"
+      }
+    ],
+    "signals": [
+      {
+        "title": "AI 算力与产业投资的联动",
+        "text": "Anthropic/OpenAI 同日宣布自我限速，但韩国出口翻倍、台积电营收高增证明 capex 未减；限的是能力节奏，不是订单。",
+        "refs": [
+          "ai1",
+          "ai3",
+          "s10",
+          "f4"
+        ]
+      },
+      {
+        "title": "政策预期正在重塑市场定价",
+        "text": "美联储 12/9 加息被完全定价；监管合规成本作为护城河开始进入股价——Anthropic 延期日宣布当天股价创 IPO 后新高。",
+        "refs": [
+          "f1",
+          "ai3",
+          "f4"
+        ]
+      },
+      {
+        "title": "科研成果要看应用验证",
+        "text": "片上纳焦飞秒激光追平商用光纤激光器、单微梳皮米测距创纪录：集成超快光子学进入可用性验证阶段，而非仅参数刷新。",
+        "refs": [
+          "o1",
+          "o3",
+          "o2"
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "title": "AI“安全减速”与“资本开支加速”的对冲",
+        "basis": "Anthropic/OpenAI 同日自我限速（ai1、ai2），但韩国出口翻倍（s10）、台积电 10 月营收 +59.7%（s1）、Nvidia 千亿美元自建算力承诺（ai4 背景）证明订单未减；Button 指出限的是能力节奏而非 capex（ai3）。",
+        "refs": [
+          "ai1",
+          "ai3",
+          "s10",
+          "s1"
+        ],
+        "counter": "若“限速”演变为立法层面的算力上限（Amodei 提及但不偏好），capex 逻辑才会真正受损；或 AI 货币化连续不及预期触发资本开支下修。",
+        "watch": "1 月 Anthropic 是否如期恢复预训练；国会是否接住五项原则； hyperscaler 下一季 capex 指引。"
+      },
+      {
+        "title": "芯片管制升级到“制造+算力访问”，盟友体系出现裂缝",
+        "basis": "16nm 代工冻结（s1）、马新算力许可（s4）、MATCH Act（s2）三线并进；荷兰公开反对域外执法，JPMorgan 的 ASML -10% 仅是条件情景。",
+        "refs": [
+          "s1",
+          "s4",
+          "s2"
+        ],
+        "counter": "许可通道实际放行部分订单、MATCH Act 全院搁浅，则管制升级概率回落；中国国产代工良率突破快于预期则替代加速。",
+        "watch": "12/10 台积电 11 月营收；BIS 许可审批案例；MATCH Act 全院日程；荷兰替代框架。"
+      },
+      {
+        "title": "宏观处于“好消息=坏消息”临界点",
+        "basis": "12/9 加息完全定价（f1）、10 年期 5%（f3）、日元 160 干预线与霍尔木兹袭击（f6、f9）构成通胀路径的外生开关；策略师倾向美元接近峰值（f3）。",
+        "refs": [
+          "f1",
+          "f3",
+          "f6",
+          "f9"
+        ],
+        "counter": "非农走弱+油价回落→加息预期降温→风险资产与黄金同涨的“金发姑娘”窗口；反之强数据→连续加息→纳指二次探底。",
+        "watch": "12/5 非农薪资分项；12/9 点阵图；日本财务省干预动作；海峡通行量。"
+      },
+      {
+        "title": "AI 估值体系分层：护城河溢价与叙事折价并存",
+        "basis": "OpenAI 私募融资难（ai6）与 Anthropic 公开股价创新高（ai3、f4）分裂；金属矿业 -25%（f10）显示远期叙事退潮；Saxo 指出公开市场不再自动认可私募估值（f4）。",
+        "refs": [
+          "ai6",
+          "f4",
+          "f10",
+          "ai3"
+        ],
+        "counter": "若监管转向反垄断（两家寡头协调产品上限的隐患），护城河溢价逻辑反转；OpenAI 轮以超预期条款关闭则分层叙事弱化。",
+        "watch": "OpenAI 轮最终条款；Anthropic 放量持续性；12/4 黄仁勋作证后的开放模型监管口径（f5）。"
+      },
+      {
+        "title": "超快光学“集成化拐点”：从台式仪器到芯片级系统",
+        "basis": "EPFL 片上纳焦飞秒激光追平商用光纤激光器（o1）、清华单微梳皮米测距（o3）、Heriot-Watt 万齿梳整形（o4）、SLAC/巴黎理工计量与诊断突破（o2、o5）、Menlo 组件化（o7）同向。",
+        "refs": [
+          "o1",
+          "o3",
+          "o4",
+          "o2",
+          "o7"
+        ],
+        "counter": "集成源长期可靠性/成本验证失败，则替代推迟；传统光纤激光器厂商（含 Menlo 部分产品线）以降价与集成反击。",
+        "watch": "独立复现与产业授权动向；OCT/光子 ADC/芯片级 LiDAR/太赫兹光谱的采纳案例；国内团队（清华、上大）后续工程化进展。"
+      }
+    ],
+    "disclaimer": "本页“分析”栏为编者综合判断，不构成投资建议；具名观点均附原始出处。单源与传闻级信息已在条目内标注。"
+  }
 };
