@@ -1,3 +1,4 @@
+param([switch]$Supplement)
 $ErrorActionPreference = 'Stop'
 $repo = 'https://github.com/pennypan980818-crypto/Daily-News-Report.git'
 $base = 'https://pennypan980818-crypto.github.io/Daily-News-Report/'
@@ -16,16 +17,29 @@ Run-Git clone --quiet --depth 1 --branch main $repo $checkout
 Push-Location $checkout
 try {
     $exists = Select-String -LiteralPath issues.js -Pattern ('^  "' + $today + '": \[') -Quiet
-    if (!$exists) {
+    if (!$exists -or $Supplement) {
         $issue = Get-Content -Raw -LiteralPath $draft -Encoding utf8 | ConvertFrom-Json
         if ($issue.date -ne $today) { throw "Expected a draft for $today" }
-        & python -I scripts/add-edition.py $draft
+        $options = @()
+        $reference = Join-Path $checkout 'showinway-reference.md'
+        $source = "https://raw.githubusercontent.com/Showinway/Daily-News-Report/HEAD/daily/$today.README.md"
+        $response = Invoke-WebRequest $source -SkipHttpErrorCheck -TimeoutSec 30 -MaximumRetryCount 2
+        if ($response.StatusCode -eq 200) {
+            [IO.File]::WriteAllBytes($reference,$response.RawContentStream.ToArray())
+            $options += @('--reference', $reference)
+        } elseif ($response.StatusCode -ne 404) {
+            throw "Reference request failed: HTTP $($response.StatusCode)"
+        }
+        if ($Supplement) { $options += '--supplement' }
+        & python -I scripts/add-edition.py $draft @options
         if ($LASTEXITCODE -ne 0) { throw 'Issue validation failed' }
         & node --check issues.js
         if ($LASTEXITCODE -ne 0) { throw 'Issue syntax check failed' }
         Run-Git add -- issues.js index.html
-        Run-Git -c user.name=pennypan980818-crypto -c user.email=pennypan980818-crypto@users.noreply.github.com commit -qm "Publish verified daily briefing for $today"
-        Run-Git push origin HEAD:main
+        if (Run-Git diff --cached --name-only) {
+            Run-Git -c user.name=pennypan980818-crypto -c user.email=pennypan980818-crypto@users.noreply.github.com commit -qm "Publish verified daily briefing for $today"
+            Run-Git push origin HEAD:main
+        }
     }
     foreach ($file in 'index.html','issues.js') {
         $expected = (Run-Git rev-parse "HEAD:$file").Trim()

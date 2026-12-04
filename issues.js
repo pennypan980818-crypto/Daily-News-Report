@@ -1855,7 +1855,21 @@ const issues = {
       ],
       "analysis": "初领衡量新进入救济体系的人数，续领反映仍在领取救济的人数。两组数据相差一周，判断失业者重新找到工作的速度，还需要看接下来几周的续领走势。",
       "opinions": [],
-      "moreSources": []
+      "moreSources": [
+        {
+          "name": "Axios 就业报道",
+          "url": "https://www.axios.com/2026/12/03/jobless-claims-unemployment-benefits-ism"
+        },
+        {
+          "name": "美国劳工统计局发布日历",
+          "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+        },
+        {
+          "name": "美联社就业报道",
+          "url": "https://apnews.com/article/e4f86442b550736793527887f84f4cbb"
+        }
+      ],
+      "showinwayId": "f1"
     },
     {
       "id": "quartz-euv",
@@ -1873,7 +1887,13 @@ const issues = {
       ],
       "analysis": "6.5 飞秒指入射驱动脉冲。要由连续谱确定极紫外辐射的脉宽，还需要测量谱相位或直接做时域表征。",
       "opinions": [],
-      "moreSources": []
+      "moreSources": [
+        {
+          "name": "Optica 提前在线题录",
+          "url": "https://opg.optica.org/ol/upcoming.cfm/upcoming_pdf.cfm?id=618660"
+        }
+      ],
+      "showinwayId": "o1"
     },
     {
       "id": "bfo-xmcd",
@@ -1926,6 +1946,151 @@ const issues = {
       ],
       "analysis": "论文给出了从单结到叠层的两级验证。热稳定性和运行稳定性测试在惰性环境中完成。若要判断大面积模组能否获得相同收益，还需要比较放大后的涂膜均匀性和互连损失。",
       "topic": "devices"
+    },
+    {
+      "id": "pqc-statement",
+      "showinwayId": "ai1",
+      "section": "ai",
+      "title": "八家科技企业联署，支持加快切换到后量子密码标准",
+      "fact": "12 月 2 日，亚马逊、苹果、微软等八家企业联合支持美国政府提出的迁移建议。声明指向美国国家标准与技术研究院（NIST）已经发布的标准，承诺协助企业和公共机构实施。",
+      "source": "八家企业联合声明",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "date": "2026-12-02",
+      "reported": "联合声明日期 12 月 2 日",
+      "rank": 1,
+      "tags": [
+        "后量子密码",
+        "技术标准"
+      ],
+      "analysis": "联署说明企业对迁移方向达成共识。要判断用户何时能受益，还得看产品给出的支持版本、兼容范围和部署日期。",
+      "moreSources": [
+        {
+          "name": "TIME 后续报道",
+          "url": "https://time.com/article/2026/12/03/encryption-ai-cybersecurity-concerns/"
+        },
+        {
+          "name": "美国政府联合声明",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+        }
+      ],
+      "opinions": []
+    },
+    {
+      "id": "molmoweb",
+      "showinwayId": "ai2",
+      "section": "ai",
+      "title": "Ai2 发布三种规模的网页操作模型，可用同一评测比较大小模型",
+      "fact": "Ai2 公开 MolmoWeb 2 的模型权重和训练数据。按团队在 Online-Mind2Web 上的评测，27B 模型完成了 75.3% 的任务，4B 模型完成了 60.3%。",
+      "source": "Ai2",
+      "url": "https://allenai.org/blog/molmoweb2",
+      "date": "2026-12-02",
+      "reported": "Ai2 公告日期 12 月 2 日",
+      "rank": 1,
+      "tags": [
+        "网页代理",
+        "开放权重"
+      ],
+      "analysis": "两项成绩出自同一套评测，便于比较规模带来的差异。复测时还需要记录网页版本和判分方法，网站改版就可能改变结果。",
+      "moreSources": [
+        {
+          "name": "27B 模型卡",
+          "url": "https://huggingface.co/allenai/molmoweb2_27B"
+        }
+      ],
+      "opinions": []
+    },
+    {
+      "id": "nv-hearing",
+      "showinwayId": "s1",
+      "section": "semi",
+      "title": "美国参议院银行委员会要求英伟达保全出口交易记录",
+      "fact": "12 月 3 日听证会后，委员会主席致函英伟达，要求保存与指定交易方相关的文件和通信。信中点名出口许可证、客户尽职调查，以及最终用途核验记录。",
+      "source": "美国参议院 · 记录保全函",
+      "url": "https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf",
+      "date": "2026-12-03",
+      "reported": "保全函落款 12 月 3 日",
+      "rank": 1,
+      "tags": [
+        "芯片出口",
+        "英伟达"
+      ],
+      "analysis": "这封信说明调查者需要哪些证据。判断某项交易是否违规，还要看具体许可范围、货物去向和监管结论。",
+      "moreSources": [
+        {
+          "name": "委员会听证会",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls?ftag=YHF4eb9d17"
+        }
+      ],
+      "opinions": [
+        {
+          "who": "黄仁勋（英伟达首席执行官，书面证词意译）",
+          "quote": "出口政策由美国政府决定，英伟达有责任遵守最终制定的政策。",
+          "url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "us-close",
+      "showinwayId": "f2",
+      "section": "fin",
+      "title": "纳指收涨、道指收跌，比特币回落至约两年前水平",
+      "fact": "据美联社，美国 12 月 3 日收盘，纳斯达克综合指数上涨约 0.3%，标普 500 指数上涨约 0.1%，道琼斯工业平均指数下跌约 0.2%。当日比特币价格也回落至约两年前的水平。",
+      "source": "美联社 · 收盘统计",
+      "url": "https://apnews.com/article/0db2db40f8cd6c091c4a099bd5dea407",
+      "date": "2026-12-03",
+      "reported": "美国 12 月 3 日交易日",
+      "rank": 1,
+      "tags": [
+        "美股",
+        "比特币"
+      ],
+      "analysis": "同一交易日三个指数方向并不一致。将指数变动与个股和比特币分开看，能避免把当天的价格变化都归因于同一则消息。",
+      "moreSources": [
+        {
+          "name": "原站所引美联社收盘统计",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-0db2db40f8cd6c091c4a099bd5dea407"
+        },
+        {
+          "name": "美联社市场综述",
+          "url": "https://apnews.com/article/17c2269d42045d58402e51f85057f3de"
+        }
+      ],
+      "opinions": []
+    },
+    {
+      "id": "space-qualification",
+      "topic": "space",
+      "section": "solar",
+      "title": "同样通过质子辐照，为什么还需要按轨道分别评估？",
+      "fact": "Kang 等在综述中比较了空间电源面临的粒子辐照、真空、紫外、原子氧和温度循环。作者指出，多种环境作用于完整器件堆栈，单一应力试验留下的效率数据不足以预测在轨耐久性。",
+      "source": "Journal of Energy Chemistry · 综述",
+      "url": "https://doi.org/10.1016/j.jechem.2026.10.071",
+      "date": "2026-11-11",
+      "tags": [
+        "太空光伏",
+        "综述",
+        "环境鉴定"
+      ],
+      "analysis": "可与本期三结电池实验配合阅读。那篇实验用无质子对照估计辐照的额外影响，这篇综述解释了从该结果外推到具体轨道，还缺哪些环境条件。",
+      "rank": 3
+    },
+    {
+      "id": "module-industry",
+      "topic": "devices",
+      "section": "solar",
+      "title": "大面积模组走上产线以后，除了最高效率还应记录什么？",
+      "fact": "宫俊波和程一兵在 Nature Photonics 讨论中国钙钛矿光伏的放大生产和现场部署。文章把模组稳定性、制造良率、成本和系统可靠性列为衡量产业进展的指标，并列举产线、模组和电站案例。",
+      "source": "Nature Photonics · 产业评论",
+      "url": "https://doi.org/10.1038/s41566-026-02047-2",
+      "date": "2026-11-30",
+      "tags": [
+        "大面积模组",
+        "生产良率",
+        "现场运行",
+        "评论"
+      ],
+      "analysis": "阅读模组运行报告时，可以把单块冠军效率、整批合格率和电站随时间的发电量分开记录。这些量分别回答器件上限、制造一致性和实际发电表现。",
+      "rank": 3
     }
   ]
 };
@@ -2288,7 +2453,7 @@ const editions = {
     "disclaimer": "本页“分析”栏为编者综合判断，不构成投资建议；具名观点均附原始出处。单源与传闻级信息已在条目内标注。"
   },
   "2026-12-04": {
-    "cutoff": "10:28",
+    "cutoff": "11:10",
     "tzLabel": "北京时间（UTC+8）",
     "sectors": [
       {
@@ -2296,21 +2461,21 @@ const editions = {
         "num": "01",
         "name": "AI 发展",
         "en": "AI DEVELOPMENT",
-        "core": "Insta360 公布了用户再次打开自动剪辑功能以及保存成片的比例。"
+        "core": "本期看三类不同的 AI 消息：八家企业的密码迁移承诺、Ai2 网页代理的评测结果，以及运动相机用户对自动剪辑的实际使用。"
       },
       {
         "id": "semi",
         "num": "02",
         "name": "半导体",
         "en": "SEMICONDUCTORS",
-        "core": "两则产业消息分别涉及硅光子的封装验证，以及用扫描电镜量化光刻波动。"
+        "core": "从英伟达出口交易的文件保全，到硅光子收购和光刻测量合作，三则消息分别聚焦监管、设计服务和制造。"
       },
       {
         "id": "fin",
         "num": "03",
         "name": "世界金融市场",
         "en": "GLOBAL MARKETS",
-        "core": "美国初领与续领失业救济人数方向相反，两项数据的统计周相差一周。"
+        "core": "美国初领和续领失业救济人数走势有别。另一张卡片列出同日美股三大指数的收盘表现。"
       },
       {
         "id": "opt",
@@ -2322,17 +2487,39 @@ const editions = {
     ],
     "researchNotes": {
       "peem": "本期从铁 L 吸收边的能量扫描入手，看同一磁畴怎样产生正、负或接近零的 PEEM 对比。",
-      "solar": "太空光伏选读比较地面质子辐照与光照对照。器件与模组选读追踪同一种界面处理从锡铅单结到全钙钛矿叠层的效率变化。"
+      "solar": "太空光伏收录地面质子辐照实验和空间环境鉴定综述。器件与模组并读单结与叠层的认证效率，以及大面积模组的产线和现场指标。"
     },
     "cover": [
       "太空用三结电池怎样耐辐照？地面叠层怎样提高效率？",
-      "两篇论文分别给出地面质子试验的对照结果和叠层电池的认证效率。本期同时关注铁酸铋磁畴成像与意法半导体的硅光子收购。",
+      "四栏新闻覆盖原站同日全部选题，并保留本站的硅光子、光刻测量和自动剪辑报道。研究选读比较太空辐照、叠层效率和大面积模组的现场评价。",
       "space-three",
       "tandem-redox",
       "bfo-xmcd",
       "st-pic"
     ],
     "signals": [
+      {
+        "title": "谁在承诺迁移，谁在制定标准？",
+        "text": "八家企业的联署支持采用 NIST 已发布的标准。追踪具体进展时，可以从供应商公布的产品支持日期入手。",
+        "refs": [
+          "pqc-statement"
+        ]
+      },
+      {
+        "title": "出口审查从芯片型号追到交易文件",
+        "text": "英伟达收到的保全函列出了许可、客户审查和最终用途三类记录。它们分别对应授权范围、交易对象和实际使用。",
+        "refs": [
+          "nv-hearing"
+        ]
+      },
+      {
+        "title": "低初领与收盘分化同时出现",
+        "text": "首次申领人数下降，道指与纳指当日涨跌不同。就业数据衡量的是申领行为，收盘统计记录的是资产价格，两者需要各自的后续数据来解释。",
+        "refs": [
+          "us-claims",
+          "us-close"
+        ]
+      },
       {
         "title": "AM0 光照下，辐照组和对照组同时衰减",
         "text": "两组最终效率保持率都在 87% 左右。无质子对照提供了判断额外辐照损伤所需的基准。",
@@ -2357,8 +2544,46 @@ const editions = {
         "refs": [
           "tandem-redox"
         ]
+      },
+      {
+        "title": "密码迁移何时对终端用户可见？",
+        "basis": "联合声明覆盖操作系统、云基础设施和互联网服务提供商。",
+        "counter": "一部分旧系统升级依赖第三方，发布时间可能相差很大。",
+        "watch": "比较各家正式发布的支持版本和迁移日程。",
+        "refs": [
+          "pqc-statement"
+        ]
+      },
+      {
+        "title": "芯片分销商将需要保留哪些证明？",
+        "basis": "此次保全函要求英伟达保存客户身份、许可和最终用途资料。",
+        "counter": "特定交易的调查范围未必会扩展到其他交易方。",
+        "watch": "跟踪委员会的书面回应和后续正式规则。",
+        "refs": [
+          "nv-hearing"
+        ]
+      },
+      {
+        "title": "观察招聘能否印证初领回落",
+        "basis": "初领数据描述新发生的救济申领，同周公布的续领数据对应更早的统计周。",
+        "counter": "新申领减少也可能与续领增加并存。",
+        "watch": "结合美国劳工统计局的就业增长、失业率和前值修订阅读。",
+        "refs": [
+          "us-claims",
+          "us-close"
+        ]
+      },
+      {
+        "title": "石英极紫外源离泵浦探测还有多远？",
+        "basis": "石英中的 6.5 飞秒驱动脉冲产生连续极紫外光谱。",
+        "counter": "即便谱宽足够，光子通量或长期稳定性仍可能限制实验。",
+        "watch": "关注目标能区的通量、长期输出变化与脉冲时域测量。",
+        "refs": [
+          "quartz-euv"
+        ]
       }
     ],
-    "disclaimer": "原始报道和论文可通过各条目的来源链接查阅。分析为编者判断，市场数据供资讯阅读。"
+    "disclaimer": "原始报道和论文可通过各条目的来源链接查阅。分析为编者判断，市场数据供资讯阅读。",
+    "showinway": true
   }
 };

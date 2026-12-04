@@ -125,6 +125,11 @@ function render() {
   $('results').textContent='截至'+edition.tzLabel+' '+edition.cutoff+' · '+(q?'找到 '+matches.length+' 条匹配内容':(rows.length-papers)+' 条新闻'+(papers?' · '+papers+' 篇研究选读':''));
   $('disclaimer').textContent=edition.disclaimer;
   $('origin').hidden=Boolean(edition.cover);
+  let reference=$('reference-edition');
+  if(!reference){reference=node('p');reference.id='reference-edition';$('origin').after(reference);}
+  reference.replaceChildren();
+  reference.hidden=!edition.showinway;
+  if(edition.showinway) reference.append('四栏新闻参考 ',link('Showinway 同期来源清单','https://github.com/Showinway/Daily-News-Report/blob/HEAD/daily/'+day+'.README.md',true),'。PEEM 与钙钛矿光伏由本站独立选编。');
   const articles=$('stories'),nav=$('sections');articles.replaceChildren();nav.replaceChildren();
   for(const s of sections){
     const subset=matches.filter(r=>r.section===s.id);
