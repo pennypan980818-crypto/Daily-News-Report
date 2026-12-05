@@ -2092,6 +2092,210 @@ const issues = {
       "analysis": "阅读模组运行报告时，可以把单块冠军效率、整批合格率和电站随时间的发电量分开记录。这些量分别回答器件上限、制造一致性和实际发电表现。",
       "rank": 3
     }
+  ],
+  "2026-12-05": [
+    {
+      "id": "ai1",
+      "showinwayId": "ai1",
+      "section": "ai",
+      "title": "谁为 AI 系统负责？Ditchley 公布 Dumfries House 原则",
+      "fact": "Ditchley 基金会于英国当地 12 月 4 日公布 AI 原则。参与讨论的有技术企业、工程界等代表。原则要求开发与使用 AI 的人承担责任，审慎对待前沿研发，并关注风险与收益如何分配。",
+      "analysis": "从开发到部署，谁可以批准上线，谁能在事故后暂停系统？参与机构公开这些职责后，读者就能检验原则怎样落到具体产品。",
+      "tags": [
+        "AI 治理",
+        "问责"
+      ],
+      "rank": 1,
+      "date": "2026-12-04",
+      "reported": "2026-12-04（英国公告发布日，未标钟点）",
+      "source": "Ditchley Foundation",
+      "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+      "moreSources": [],
+      "opinions": [
+        {
+          "who": "John Lazar（英国皇家工程院院长）（意译）",
+          "quote": "开发者和使用者需要在系统生命周期的每个环节明确由谁承担责任，才能把原则付诸实践。",
+          "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai"
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "showinwayId": "s1",
+      "section": "semi",
+      "title": "台积电在凤凰城为第五座先进晶圆厂举行动土仪式",
+      "fact": "台积电确认，12 月 4 日在亚利桑那州为当地第五座先进晶圆厂举行动土仪式，同时为凤凰城扩建的南园区举行启用仪式。两项活动分别对应新厂开工和园区扩建。",
+      "analysis": "要估计这座新厂何时能交付芯片，还需看到设备搬入、工艺验证、客户认证和量产进度。",
+      "tags": [
+        "晶圆制造",
+        "亚利桑那"
+      ],
+      "rank": 1,
+      "date": "2026-12-04T13:01+08:00",
+      "reported": "2026-12-04 13:01（原报道 05:01 UTC，页面持续更新）",
+      "source": "美联社",
+      "url": "https://apnews.com/article/trump-tsmc-arizona-jensen-huang-nvidia-66ca03be56e2b6c5606e1bb82b4d3b06",
+      "moreSources": [
+        {
+          "name": "台积电活动公告",
+          "url": "https://pr.tsmc.com/schinese/news/3358"
+        }
+      ],
+      "opinions": []
+    },
+    {
+      "id": "f1",
+      "showinwayId": "f1",
+      "section": "fin",
+      "title": "美国 11 月非农就业减少 6,000 人，9、10 月合计下修 7.8 万",
+      "fact": "美国劳工统计局公布，11 月非农就业人数减少 6,000 人，失业率由 4.1% 降至 4.0%。9 月和 10 月的非农数据修订后合计少了 7.8 万人。私营非农部门平均时薪环比增长 0.2%、同比增长 3.0%。",
+      "analysis": "就业岗位来自单位调查，失业率来自家庭调查。把岗位修订和劳动参与率一起看，更容易判断当月两个指标为何可以同向下行。",
+      "tags": [
+        "非农就业",
+        "美国经济"
+      ],
+      "rank": 1,
+      "date": "2026-12-04T21:30+08:00",
+      "reported": "2026-12-04 21:30（原发布 08:30 EST）",
+      "source": "美国劳工统计局",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "moreSources": [
+        {
+          "name": "Reuters（经 MarketScreener）",
+          "url": "https://uk.marketscreener.com/news/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-4-0-ce7851d2dd88f225"
+        },
+        {
+          "name": "劳工统计局 11 月报告永久归档",
+          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+        }
+      ],
+      "opinions": []
+    },
+    {
+      "id": "o1",
+      "showinwayId": "o1",
+      "section": "opt",
+      "title": "355 nm 紫外光源在 115.1 W 输出下连续测量八小时",
+      "fact": "Optics Letters 提前在线的实验报告显示，研究团队用 LBO 晶体进行倍频与和频，把 183.5 W 基频输入转为 115.1 W 的 355 nm 紫外光，转换效率为 62.7%。紫外脉宽为 11.8 ps，八小时内功率的均方根波动为 1.35%。",
+      "analysis": "效率、脉宽和八小时稳定性各回答一个问题。若用来加工材料，还要测样品面上的光斑、能量分布和实际加工质量。",
+      "tags": [
+        "皮秒激光",
+        "紫外",
+        "非线性频率转换"
+      ],
+      "rank": 1,
+      "date": "2026-12-04",
+      "reported": "2026-12-04（Optica 预发表日，未标时区与钟点）",
+      "source": "Optics Letters",
+      "url": "https://opg.optica.org/ol/upcoming.cfm",
+      "moreSources": [
+        {
+          "name": "论文永久链接",
+          "url": "https://doi.org/10.1364/OL.621969"
+        }
+      ],
+      "opinions": []
+    },
+    {
+      "id": "si-peem",
+      "section": "peem",
+      "title": "深紫外 PEEM 追踪硅纳米棒阵列中光电子能谱的变化",
+      "fact": "研究者改变硅纳米棒阵列周期，激发表面晶格共振，再用能量和时间分辨 PEEM 记录发射电子。共振激发下，原有双峰谱转向以谱边为主的分布，同时出现高能拖尾。正交激发对照保留了不同的展宽行为。",
+      "analysis": "论文把这种变化称为光发射谱的弱金属样特征。时间分辨拟合得到的弛豫时间短于积分信号 0.33 ps 的有效响应宽度，因此解读寿命时需要同时报告仪器响应。",
+      "source": "Nano Letters",
+      "url": "https://doi.org/10.1021/acs.nanolett.6c04982",
+      "date": "2026-12-03",
+      "tags": [
+        "深紫外 PEEM",
+        "时间分辨",
+        "硅超表面"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "water-peem",
+      "section": "peem",
+      "title": "隔着氮化硅窗口，PEEM 能读出液态水的氧吸收谱吗？",
+      "fact": "研究者用超薄氮化硅膜封住液态水，在氧 K 吸收边附近改变 X 射线能量，记录一组 PEEM 图像。由图像提取的吸收谱分辨出液态水的前峰和主峰。",
+      "analysis": "这里识别液态水的依据是随光子能量变化的谱形。对其他液体尝试同类测量时，膜窗本底与目标吸收边附近的谱特征都值得单独检查。",
+      "source": "Japanese Journal of Applied Physics",
+      "url": "https://doi.org/10.35848/1347-4065/aec4ab",
+      "date": "2026-12-01",
+      "tags": [
+        "XAS-PEEM",
+        "液体池",
+        "氧 K 边"
+      ],
+      "rank": 2
+    },
+    {
+      "id": "proton-recovery",
+      "section": "solar",
+      "topic": "space",
+      "title": "质子辐照后再等一天，钙钛矿电池的效率读数会改变",
+      "fact": "地面实验在约相同位移损伤剂量下比较两档质子能量。0.075 MeV 和 1.0 MeV 辐照后，代表性钙钛矿器件首次测得的效率分别为初始值的 50% 和 77%。室温暗置 24 小时后，两者均回到约 90%。同项试验中的砷化镓器件未观察到相似的自发恢复。",
+      "analysis": "这项比较有两个时间点。将不同论文的辐照后保持率并列时，除能量和剂量，还要核对从辐照结束到测量的间隔，以及等待期间是否有光照。",
+      "source": "Advanced Functional Materials",
+      "url": "https://doi.org/10.1002/adfm.79805",
+      "date": "2026-11-23",
+      "tags": [
+        "地面质子辐照",
+        "暗态恢复",
+        "砷化镓对照"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "radiation-stack",
+      "section": "solar",
+      "topic": "space",
+      "title": "空间辐照综述逐层排查失效，从吸收层到金属接触与封装",
+      "fact": "作者梳理粒子辐照对钙钛矿太阳电池各层的影响，讨论晶格位移损伤、缺陷重组和恢复过程。综述汇总的实例还涉及传输层、埋底界面、电极及封装退化。",
+      "analysis": "若器件功率下降而吸收层表征变化很小，可沿载流子传输路径继续排查界面和接触。本文整理既有研究，可与本期地面质子对照实验对读。",
+      "source": "Advanced Materials · 综述",
+      "url": "https://doi.org/10.1002/adma.74974",
+      "date": "2026-09-15",
+      "tags": [
+        "空间辐照",
+        "综述",
+        "整器件可靠性"
+      ],
+      "rank": 3
+    },
+    {
+      "id": "drop-coating",
+      "section": "solar",
+      "topic": "devices",
+      "title": "从液滴铺展到刮刀涂布，54.8 cm² 钙钛矿小模组达到 22.81%",
+      "fact": "研究团队研究前驱液在基底上的铺展，并报告由刮刀涂布制备的小模组，在 54.8 cm² 孔径面积上实现 22.81% 光电转换效率。",
+      "analysis": "孔径面积界定了效率计算采用的受光范围。比较不同涂布路线时，应同时列出面积口径、模组效率和实际耗墨量，便于区分放大损失与材料利用率。",
+      "source": "Nature Sustainability",
+      "url": "https://doi.org/10.1038/s41893-026-01991-9",
+      "date": "2026-11-25",
+      "tags": [
+        "刮刀涂布",
+        "小模组",
+        "孔径面积"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "slot-die-sn-pb",
+      "section": "solar",
+      "topic": "devices",
+      "title": "用原位 X 射线散射追踪狭缝涂布锡铅薄膜结晶",
+      "fact": "团队在环境气氛中狭缝涂布窄带隙锡铅钙钛矿，引入 CsPbI₃ 纳米晶，并用时间分辨掠入射广角 X 射线散射跟踪结晶。经过九次 ISOS-T-3 热循环，晶种组器件在 25 °C 测得的效率保留初始值的 80%。",
+      "analysis": "热循环前后的器件效率可以和同一工艺下的晶格微应变、残余 PbI₂ 对照。这组数据回答的是温度循环对窄带隙器件的影响，长期户外发电还需要现场记录。",
+      "source": "Advanced Science",
+      "url": "https://doi.org/10.1002/advs.78178",
+      "date": "2026-10-06",
+      "tags": [
+        "狭缝涂布",
+        "窄带隙单结",
+        "热循环"
+      ],
+      "rank": 2
+    }
   ]
 };
 
@@ -2585,5 +2789,122 @@ const editions = {
     ],
     "disclaimer": "原始报道和论文可通过各条目的来源链接查阅。分析为编者判断，市场数据供资讯阅读。",
     "showinway": true
+  },
+  "2026-12-05": {
+    "cutoff": "09:00",
+    "tzLabel": "北京时间（UTC+8）",
+    "sectors": [
+      {
+        "id": "ai",
+        "num": "01",
+        "en": "AI DEVELOPMENT",
+        "name": "AI 发展",
+        "core": "从 AI 开发到部署，Ditchley 公布的原则把人的责任放在中心。"
+      },
+      {
+        "id": "semi",
+        "num": "02",
+        "en": "SEMICONDUCTORS",
+        "name": "半导体",
+        "core": "凤凰城园区第五座先进晶圆厂已动土，后续供给取决于设备与工艺进度。"
+      },
+      {
+        "id": "fin",
+        "num": "03",
+        "en": "GLOBAL MARKETS",
+        "name": "世界金融市场",
+        "core": "11 月岗位小幅减少。阅读本次报告，还要算入前两个月合计 7.8 万人的下修。"
+      },
+      {
+        "id": "opt",
+        "num": "04",
+        "en": "ULTRAFAST OPTICS",
+        "name": "超快光学",
+        "core": "一项紫外皮秒光源实验同时报告了脉冲宽度、转换效率与八小时输出波动。"
+      }
+    ],
+    "showinway": true,
+    "researchNotes": {
+      "peem": "两篇 12 月论文用不同方式读谱：一篇记录硅超表面的电子能量和弛豫，另一篇扫描入射光子能量识别膜窗下的液态水。",
+      "solar": "太空光伏关注辐照后的测量时点和器件各层的损伤。器件与模组并读刮刀涂布与狭缝涂布两条路线。"
+    },
+    "cover": [
+      "PEEM 读出液态水吸收谱，太空光伏实验追踪辐照后 24 小时",
+      "本期还收录美国 11 月就业数据、台积电凤凰城新厂动土和百瓦级紫外皮秒光源。",
+      "water-peem",
+      "proton-recovery",
+      "f1",
+      "o1"
+    ],
+    "signals": [
+      {
+        "title": "前值修订改变了就业增长的起点",
+        "text": "单看 11 月减少的 6,000 个岗位，会漏掉前两个月合计下修的 7.8 万个岗位。",
+        "refs": [
+          "f1"
+        ]
+      },
+      {
+        "title": "AI 原则的落实可以查到具体责任人",
+        "text": "产品审批、上线监测和事故处置是检验机构承诺的三个具体环节。",
+        "refs": [
+          "ai1"
+        ]
+      },
+      {
+        "title": "晶圆厂与光源的交付各有下一关",
+        "text": "晶圆厂从动土走到量产需要工艺认证，紫外光源从实验室走到加工现场还需应用测试。",
+        "refs": [
+          "s1",
+          "o1"
+        ]
+      },
+      {
+        "title": "辐照后多久读数，会改变保持率",
+        "text": "同一批质子实验区分首次测量与 24 小时暗置后的测量，提供了比较器件恢复的基准。",
+        "refs": [
+          "proton-recovery"
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "title": "岗位数与失业率为何可能一起下降？",
+        "basis": "两项数字由不同调查产生，前两个月的岗位数也被下修。",
+        "counter": "样本变化和后续修订都可能改变单月读数。",
+        "watch": "跟踪家庭调查的参与率和单位调查修订值，再结合短期利率表现。",
+        "refs": [
+          "f1"
+        ]
+      },
+      {
+        "title": "从共同原则到产品责任",
+        "basis": "Ditchley 公布了面向开发与使用环节的治理原则。",
+        "counter": "机构之间的流程和披露尺度可能不同。",
+        "watch": "看机构是否公开测试安排，以及负责人何时有权干预。",
+        "refs": [
+          "ai1"
+        ]
+      },
+      {
+        "title": "凤凰城新增晶圆厂何时贡献供给？",
+        "basis": "台积电确认第五座先进厂开始施工。",
+        "counter": "工具交期和客户认证可能拉长投产周期。",
+        "watch": "跟踪装机、试产、认证与量产公告。",
+        "refs": [
+          "s1"
+        ]
+      },
+      {
+        "title": "百瓦级紫外光源怎样进入实际加工？",
+        "basis": "实验已给出八小时稳定性和基频到紫外的转换效率。",
+        "counter": "材料上的光斑和热积累会随工况变化。",
+        "watch": "查看相同重复频率下的加工结果与更长时间的输出记录。",
+        "refs": [
+          "o1"
+        ]
+      }
+    ],
+    "disclaimer": "新闻与论文均附来源。重点信号及趋势为编者解读，市场数据供资讯阅读。"
   }
 };
