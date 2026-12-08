@@ -2626,6 +2626,432 @@ const issues = {
       ],
       "rank": 2
     }
+  ],
+  "2026-12-08": [
+    {
+      "id": "ai1",
+      "showinwayId": "ai1",
+      "section": "ai",
+      "title": "四家公司同意推进 AI 工作资料跨平台迁移",
+      "fact": "OpenAI、Notion、微软和英伟达在联署文件中支持让用户跨平台携带知识库、指令、技能和文档。对话记录、模型内部状态及记忆并未全部列入互通范围。",
+      "analysis": "对需要更换助手的团队，最值得检验的是一套知识库导出后，原来的访问权限和指令能否在另一款产品中继续生效。",
+      "rank": 1,
+      "tags": [
+        "智能体"
+      ],
+      "source": "Interoperable Context 联合声明",
+      "url": "https://interoperable-context.org/",
+      "date": "2026-12-07",
+      "reported": "2026-12-07（声明更新日；未标时区与钟点）",
+      "moreSources": [],
+      "opinions": []
+    },
+    {
+      "id": "ai2",
+      "showinwayId": "ai2",
+      "section": "ai",
+      "title": "Cohere 开放两款语音转文字模型，Nano 版为 4.5 亿参数",
+      "fact": "Cohere 的 Transcribe 2 标准版有 20 亿参数，Nano 版有 4.5 亿参数。两者按 Apache 2.0 发布权重，支持识别语言、给每个词标记时间，以及选择保留或清理口语填充词。",
+      "analysis": "制作采访字幕时，逐词时间戳方便回到原声核对。比较两款模型，还要在同一设备、同一段录音上同时记录错误率和处理耗时。",
+      "rank": 2,
+      "tags": [
+        "语音识别"
+      ],
+      "source": "Cohere",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "date": "2026-12-07",
+      "reported": "2026-12-07（公告发布日；未标时区与钟点）",
+      "moreSources": [
+        {
+          "name": "Cohere 模型参数与功能表",
+          "url": "https://docs.cohere.com/changelog/transcribe-2"
+        }
+      ],
+      "opinions": []
+    },
+    {
+      "id": "ai3",
+      "showinwayId": "ai3",
+      "section": "ai",
+      "title": "MiniMax 公开 MFlashKV，把部分推理数据移到 SSD",
+      "fact": "MiniMax 在创始人演讲及配套代码中介绍了 MFlashKV。它把后续计算层需要的键值缓存提前从 NVMe 存储读入，代码覆盖 CUDA 与昇腾后端。",
+      "analysis": "预取能否节省高带宽显存，取决于数据能否赶在计算前到达。长上下文请求还需对照负载记录尾部延迟和实际成本。",
+      "rank": 3,
+      "tags": [
+        "推理缓存",
+        "AI × 半导体"
+      ],
+      "source": "MiniMax",
+      "url": "https://www.minimax.io/news/dare-to-dream",
+      "date": "2026-12-07",
+      "reported": "2026-12-07（官方演讲全文发布日）",
+      "moreSources": [
+        {
+          "name": "MiniMax官方MFlashKV代码",
+          "url": "https://github.com/MiniMax-AI/MFlashKV"
+        }
+      ],
+      "opinions": [
+        {
+          "who": "闫俊杰（MiniMax联合创始人、CEO），2026-12-07发布的演讲全文（意译）",
+          "quote": "创始人模式的重点，是让不同团队都围绕同一个公司目标作决定。",
+          "url": "https://www.minimax.io/news/dare-to-dream"
+        }
+      ]
+    },
+    {
+      "id": "ai4",
+      "showinwayId": "ai4",
+      "section": "ai",
+      "title": "三星与 Google 合作的 AI 眼镜计划周四在韩国、美国开售",
+      "fact": "《韩国中央日报》英文版报道，两家公司计划本周四在韩美开售合作眼镜。韩国预售配额售完，双方尚未披露预售数量。报道也提到当地对考场使用智能眼镜的担忧。",
+      "analysis": "供货规模和补货后的销量才能说明首轮需求有多大。考场等场景的佩戴规则也会影响使用范围。",
+      "rank": 4,
+      "tags": [
+        "智能眼镜"
+      ],
+      "source": "Korea JoongAng Daily",
+      "url": "https://www.koreajoongangdaily.com/business/samsung-and-google-to-set-sights-on-meta-and-chinese-rivals-in-koreas-ai-glasses-market/12996806",
+      "date": "2026-12-07",
+      "reported": "2026-12-07（报道发布日；页面钟点未明确标时区）",
+      "moreSources": [],
+      "opinions": []
+    },
+    {
+      "id": "s1",
+      "showinwayId": "s1",
+      "section": "semi",
+      "title": "企业级 SSD 前五大品牌第三季度收入增长 48.2%",
+      "fact": "TrendForce 统计，全球前五大企业级 SSD 品牌第三季度合计收入 556.9 亿美元，较上季度增长 48.2%。机构列出的驱动因素包括北美 AI 需求、中国市场补库及合约价上升。",
+      "analysis": "要看数据中心实际多用了多少存储，需要把出货容量与单位容量价格分开。营收增幅同时包含这两种变化。",
+      "rank": 1,
+      "tags": [
+        "企业级 SSD",
+        "AI × 半导体"
+      ],
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261207-13341.html",
+      "date": "2026-12-07",
+      "reported": "2026-12-07（研究公告发布日）",
+      "moreSources": [],
+      "opinions": []
+    },
+    {
+      "id": "s2",
+      "showinwayId": "s2",
+      "section": "semi",
+      "title": "Intel 大尺寸封装进入初期生产，客户和供货量待披露",
+      "fact": "据 COMPSMAG 转述的 Intel 高管说法，约 120 × 120 毫米、相当于九倍光罩面积的封装进入初期生产，已完成涉及三家供应商的 HBM 验证。报道未给出逐家确认名单、具体代际或供货数量。",
+      "analysis": "封装验证表明集成工作向前推进。评估何时形成可交付算力，还需要看良率、客户采用和批量出货时间。",
+      "rank": 2,
+      "tags": [
+        "先进封装",
+        "AI × 半导体"
+      ],
+      "source": "COMPSMAG（引Intel及MoneyToday等）",
+      "url": "https://www.compsmag.com/news/intel-qualifies-three-hbm-suppliers-as-9x-reticle-packaging-enters-production/",
+      "date": "2026-12-07T20:47+08:00",
+      "reported": "2026-12-07 20:47（索引发布时间12:47 UTC）",
+      "moreSources": [],
+      "opinions": []
+    },
+    {
+      "id": "s3",
+      "showinwayId": "s3",
+      "section": "semi",
+      "title": "Penguin 用一张 CXL 扩展卡接入最多八条 DDR4",
+      "fact": "Penguin Solutions 公布一款内存扩展卡，最多可装八条 DDR4 RDIMM，供兼容 CXL 2.0 的服务器扩展系统内存。回收模块需先筛选、测试，再在主机上验证。",
+      "analysis": "复用内存条可缓解容量不足。适用的工作负载还取决于访问延迟、带宽以及服务器实际支持的配置。",
+      "rank": 3,
+      "tags": [
+        "服务器内存",
+        "AI × 半导体"
+      ],
+      "source": "Penguin Solutions（Business Wire公告）",
+      "url": "https://ir.penguinsolutions.com/files/doc_news/Penguin-Solutions-Introduces-CXL-Enabled-DDR4-Module-to-Help-Address-Memory-Shortages-in-AI-Data-Centers-e44bf446e-2026.pdf",
+      "date": "2026-12-07T22:00+08:00",
+      "reported": "2026-12-07 22:00（通讯稿09:00 EST）",
+      "moreSources": [],
+      "opinions": []
+    },
+    {
+      "id": "s4",
+      "showinwayId": "s4",
+      "section": "semi",
+      "title": "面板报价预计持平，笔记本品牌继续消化库存",
+      "fact": "TrendForce 预计 12 月电视、显示器和笔记本面板报价大致持平。该机构估计，主要笔记本品牌第四季度采购量较上季可能减少约四分之一或更多，需求疲弱可能延续至 2027 年初。",
+      "analysis": "价格暂稳和采购下滑可以同时发生。下一季度若恢复订货，还需对照终端销售，才能区分库存回补和需求增长。",
+      "rank": 4,
+      "tags": [
+        "显示面板"
+      ],
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com/news/2026/12/07/insights-early-december-panel-prices-tv-mnt-nb-prices-hold-steady-nb-demand-may-remain-weak-into-early-2027/",
+      "date": "2026-12-07",
+      "reported": "2026-12-07（分析发布日）",
+      "moreSources": [],
+      "opinions": []
+    },
+    {
+      "id": "f1",
+      "showinwayId": "f1",
+      "section": "fin",
+      "title": "美股周一收低，罗素 2000 跌幅大于标普 500",
+      "fact": "美国 12 月 7 日常规交易收盘，标普 500 报 7222.54 点，下跌 1.02%。纳斯达克综合指数跌 1.49%，道指跌 0.67%，罗素 2000 跌 1.72%。",
+      "analysis": "科技股所在的纳指和小盘股指数都弱于道指。仅凭指数收盘数据，还无法分辨盈利预期与利率预期各贡献了多少跌幅。",
+      "rank": 1,
+      "tags": [
+        "美股收盘"
+      ],
+      "source": "AP／Reuters等（经STL.News）",
+      "url": "https://www.stl.news/stock-market-closing-report-december-7-2026/",
+      "date": "2026-12-08",
+      "reported": "2026-12-08（北京时间收盘汇总；文章未标精确钟点）",
+      "moreSources": [],
+      "opinions": []
+    },
+    {
+      "id": "f2",
+      "showinwayId": "f2",
+      "section": "fin",
+      "title": "CoreWeave 公布 30 亿美元股权融资的定价与认股权证条款",
+      "fact": "CoreWeave 公告列出 700 万股普通股和 4300 万份预付认股权证，搭配认股权证的发行价为每份组合 60 美元。另有 5000 万份可分离认股权证，行权价 95 美元。Jane Street 参与这笔交易。",
+      "analysis": "公司将股权融资与贷款、客户预付款一并计入现有订单至 2027 年的资金安排。资金能否转成收入，要看设备到货和客户合同的实际履约。",
+      "rank": 2,
+      "tags": [
+        "算力融资",
+        "AI × 金融"
+      ],
+      "source": "TNW／Reuters",
+      "url": "https://thenextweb.com/news/coreweave-jane-street-3b-equity-offering-4-3b-loan",
+      "date": "2026-12-08T01:55+08:00",
+      "reported": "2026-12-08 01:55（TNW 12月7日17:55 GMT）",
+      "moreSources": [
+        {
+          "name": "CoreWeave 融资公告",
+          "url": "https://www.coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027"
+        }
+      ],
+      "opinions": []
+    },
+    {
+      "id": "f3",
+      "showinwayId": "f3",
+      "section": "fin",
+      "title": "现货金冲高后回落，纽约尾盘报每盎司 3777.29 美元",
+      "fact": "路透社报道，纽约 12 月 7 日 16:31 左右，现货黄金报每盎司 3777.29 美元，跌 0.3%，盘中高点为 3822.83 美元。另一个口径是 2 月黄金期货，结算价为 3784.8 美元。",
+      "analysis": "比较当日涨跌时，应固定合约和取价时刻。现货尾盘快照与期货结算各自回答不同的问题。",
+      "rank": 3,
+      "tags": [
+        "黄金"
+      ],
+      "source": "Reuters（经CNBC）",
+      "url": "https://www.cnbc.com/2026/12/07/gold-falls-as-firm-dollar-shifts-focus-to-fed-meeting.html",
+      "date": "2026-12-08",
+      "reported": "2026-12-08（北京时间晚盘更新；页面初发时间不代表本次报价时间）",
+      "moreSources": [],
+      "opinions": []
+    },
+    {
+      "id": "f4",
+      "showinwayId": "f4",
+      "section": "fin",
+      "title": "美联储 G.19 显示，10 月循环消费信贷按折年率收缩 2.6%",
+      "fact": "美联储公布的经季调数据显示，美国消费信贷 10 月按折年率增长 1.4%，9 月修订值为 6.0%。其中循环信贷下降 2.6%，非循环信贷增长 2.8%，两者均为折年率。",
+      "analysis": "两类信贷方向相反，合计增速会掩盖这种分化。这组数据描述借贷余额变化，不能直接当作当月消费支出的增减。",
+      "rank": 4,
+      "tags": [
+        "消费信贷"
+      ],
+      "source": "美联储",
+      "url": "https://www.federalreserve.gov/releases/g19/current/",
+      "date": "2026-12-07",
+      "reported": "2026-12-07（官方发布日；美国日期，未据此虚构北京时间钟点）",
+      "moreSources": [],
+      "opinions": []
+    },
+    {
+      "id": "f5",
+      "showinwayId": "f5",
+      "section": "fin",
+      "title": "WTI 与布伦特回吐盘初涨幅，结算均跌近 2%",
+      "fact": "按 12 月 7 日原油结算数据，WTI 每桶 81.59 美元，跌 1.88%，布伦特每桶 89.89 美元，跌 1.90%。当日盘初曾上涨。",
+      "analysis": "海湾航运风险仍受关注。要判断运输是否实际受阻，可以对照港口装载和航运数据，再解释两种基准油价的变化。",
+      "rank": 5,
+      "tags": [
+        "原油结算"
+      ],
+      "source": "Reuters（经STL.News）",
+      "url": "https://www.stl.news/stock-market-closing-report-december-7-2026/",
+      "date": "2026-12-08",
+      "reported": "2026-12-08（北京时间结算汇总；未核实精确发布时间）",
+      "moreSources": [],
+      "opinions": []
+    },
+    {
+      "id": "o1",
+      "showinwayId": "o1",
+      "section": "opt",
+      "title": "在贫铜 CIGS 中，阿秒吸收谱测得约 19 飞秒的振荡周期",
+      "fact": "隆德大学团队以阿秒瞬态吸收研究 CIGS 薄膜，观测到约每 19 飞秒重复一次的电子信号。团队将振荡解释为主体晶格与有序空位结构之间存在电子相干的证据，论文发表于 Physical Review X。",
+      "analysis": "19 飞秒是振荡周期。要进一步联系到太阳电池性能，还需把光谱结果与器件的载流子收集或功率输出建立实验对应。",
+      "rank": 1,
+      "tags": [
+        "阿秒光谱"
+      ],
+      "source": "隆德大学（经Phys.org）",
+      "url": "https://phys.org/news/2026-12-ultrafast-pulses-reveal-electrons-sync.html",
+      "date": "2026-12-07",
+      "reported": "2026-12-07（大学新闻发布日；未标时区与钟点）",
+      "moreSources": [],
+      "opinions": [
+        {
+          "who": "Hugo Laurell（隆德大学同步辐射物理研究人员），2026-12-07大学新闻（意译）",
+          "quote": "材料吸光时，不同晶体结构之间会相互影响。",
+          "url": "https://phys.org/news/2026-12-ultrafast-pulses-reveal-electrons-sync.html"
+        }
+      ]
+    },
+    {
+      "id": "o2",
+      "showinwayId": "o2",
+      "section": "opt",
+      "title": "预印本更新｜用共振筛选强度，分辨电子衍射图样的分裂",
+      "fact": "Heldt 等结合 100 MHz 增强腔、速度成像和 Freeman 共振，测到强场下超快 Kapitza–Dirac 衍射结构的分裂，作者将其归因于电子波过聚焦。原稿 12 月 3 日提交，4 日更新。",
+      "analysis": "不同激光强度的贡献会在平均图样中重叠。以共振选择强度，有助于判断分裂来自哪段强场响应。",
+      "rank": 2,
+      "tags": [
+        "预印本"
+      ],
+      "source": "Heldt等／arXiv",
+      "url": "https://arxiv.org/abs/2612.05949",
+      "date": "2026-12-04T17:31+08:00",
+      "reported": "2026-12-04 17:31（v2修订时间09:31 UTC；近期补录）",
+      "moreSources": [],
+      "opinions": []
+    },
+    {
+      "id": "o3",
+      "showinwayId": "o3",
+      "section": "opt",
+      "title": "预印本｜用微腔光子边带为电子能谱提供刻度",
+      "fact": "Guo 等提出在电子束上印入间隔已知的光子边带，再利用这些信号校准能量轴并修正像差。模型中的残余像差降至数毫电子伏特，稿件于 12 月 4 日提交。",
+      "analysis": "这一数值描述计算校正后的残差。要确定仪器能分辨多窄的谱线，还须测量电子源展宽、漂移和探测噪声。",
+      "rank": 3,
+      "tags": [
+        "预印本"
+      ],
+      "source": "Guo等／arXiv",
+      "url": "https://arxiv.org/abs/2612.07078",
+      "date": "2026-12-04T16:42+08:00",
+      "reported": "2026-12-04 16:42（提交时间08:42 UTC；近期补录）",
+      "moreSources": [],
+      "opinions": []
+    },
+    {
+      "id": "o4",
+      "showinwayId": "o4",
+      "section": "opt",
+      "title": "预印本｜保持扭角，移动旋转中心也能改变激光模式",
+      "fact": "Eyvazi 等在纳米颗粒莫尔阵列中固定扭转角和周期，改变旋转中心后，阵列对称性及激射模式、偏振和空间相干性随之改变。逐脉冲统计还显示模式竞争和强度锁定。稿件于 12 月 4 日提交。",
+      "analysis": "旋转中心提供了一个可独立检验的几何变量。分析单脉冲之间的强度关联，可以看到平均光谱掩盖的模式竞争。",
+      "rank": 4,
+      "tags": [
+        "预印本"
+      ],
+      "source": "Eyvazi等／arXiv",
+      "url": "https://arxiv.org/abs/2612.07082",
+      "date": "2026-12-04T16:44+08:00",
+      "reported": "2026-12-04 16:44（提交时间08:44 UTC；近期补录）",
+      "moreSources": [],
+      "opinions": []
+    },
+    {
+      "id": "o5",
+      "showinwayId": "o5",
+      "section": "opt",
+      "title": "预印本｜同一锗探测器在 O、C 波段测得不同带宽",
+      "fact": "Xia 等在兼容 300 毫米 CMOS 的硅光工艺上制备波导集成锗探测器。反偏 3 V、光电流 0.5 mA 时，O 波段的 3 dB 带宽为 170 GHz，C 波段为 135 GHz。稿件于 12 月 4 日提交。",
+      "analysis": "对比探测器带宽需同时给出工作波段、反偏和光电流。这项工作测量的是器件电光响应。",
+      "rank": 5,
+      "tags": [
+        "预印本"
+      ],
+      "source": "Xia等／arXiv",
+      "url": "https://arxiv.org/abs/2612.07112",
+      "date": "2026-12-04T17:06+08:00",
+      "reported": "2026-12-04 17:06（提交时间09:06 UTC；近期补录）",
+      "moreSources": [],
+      "opinions": []
+    },
+    {
+      "id": "wse2-edge",
+      "section": "peem",
+      "title": "单层 WSe₂ 的光电子能谱为何向一侧或两侧展宽？",
+      "fact": "这项实验将时间分辨 PEEM 与第一性原理计算结合。单层 WSe₂ 边缘缺陷区域的光电子谱主要向高能侧延伸。再引入等离激元近场后，低能侧与高能侧都增强，光电子产额约为本征区域的 3.70 倍。",
+      "analysis": "两个对照区域各有用途。3.70 倍产额以本征区域为基准，而寿命比较以富含边缘缺陷的区域为基准，团队在后者中未观察到显著的额外寿命损失。",
+      "source": "Small",
+      "url": "https://doi.org/10.1002/smll.76467",
+      "date": "2026-10-27",
+      "rank": 1,
+      "tags": [
+        "实验研究",
+        "时间分辨 PEEM",
+        "光电子能谱"
+      ]
+    },
+    {
+      "id": "cs-radiation",
+      "section": "solar",
+      "topic": "space",
+      "title": "质子辐照后效率回升，电池还能稳定工作多久？",
+      "fact": "Lee 等在地面用质子辐照不同铯含量的甲脒基钙钛矿电池，并比较辐照后存放和连续工作的表现。掺铯减轻了初始结构与效率损失，但铯含量较高的样品随后恢复得较不完全。即使效率回升，器件连续运行时的衰减速度仍有差别。",
+      "analysis": "空间电源在受照后还要持续供电。评价辐照耐受性时，记录照后即时效率、存放后的恢复幅度及恢复后工作稳定性，才能区分初始损伤与长期影响。",
+      "source": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-026-79531-4",
+      "date": "2026-12-05",
+      "rank": 1,
+      "tags": [
+        "实验研究",
+        "太空光伏",
+        "地面质子辐照"
+      ]
+    },
+    {
+      "id": "ito-sn-pb",
+      "section": "solar",
+      "topic": "devices",
+      "title": "纳米结构 ITO 接触层用于锡铅单结与全钙钛矿叠层",
+      "fact": "研究团队以溶剂和紫外处理调控氧化铟锡纳米晶接触层，改善近红外透射与锡铅吸收层中的载流子抽取。锡铅单结最高效率为 23.72%，两端叠层实测 29.20%、认证 28.85%，四端叠层实测 29.55%。",
+      "analysis": "读这些数值要对应到器件结构。两端器件的独立认证值可用来作同类比较，四端结果则反映子电池分别引出电流时的组合表现。",
+      "source": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-026-79842-6",
+      "date": "2026-12-05",
+      "rank": 1,
+      "tags": [
+        "实验研究",
+        "锡铅单结",
+        "全钙钛矿叠层"
+      ]
+    },
+    {
+      "id": "blade-100cm",
+      "section": "solar",
+      "topic": "devices",
+      "title": "刮涂宽带隙钙钛矿，100 平方厘米孔径面积模组达到 14.6%",
+      "fact": "研究以刮涂速度控制 1.68 eV 宽带隙钙钛矿的成膜均匀性。0.125 cm² 电池效率为 20.2%，100 cm² 孔径面积模组为 14.6%。小模组在 ISOS-L1 测试 800 小时后保持初始性能的 85% 以上，在 −40 至 85 °C 间热循环 300 次后保持 89.7%。",
+      "analysis": "比较放大损失时应同时读出孔径面积与有效面积。文中另用 4 cm² 宽带隙小模组和硅异质结电池构成四端配置，组合效率 27.8%，对应另一组器件与面积。",
+      "source": "Advanced Energy Materials",
+      "url": "https://doi.org/10.1002/aenm.71843",
+      "date": "2026-11-17",
+      "rank": 2,
+      "tags": [
+        "实验研究",
+        "刮刀涂布",
+        "大面积模组",
+        "四端叠层"
+      ]
+    }
   ]
 };
 
@@ -3421,5 +3847,146 @@ const editions = {
       }
     ],
     "disclaimer": "早版截稿时，Showinway 尚未发布 12 月 7 日稿件或来源清单。本站依据各条所列来源选编，18:00 复查。市场日历按预定时间列示。"
+  },
+  "2026-12-08": {
+    "cutoff": "09:04",
+    "tzLabel": "北京时间（UTC+8）",
+    "showinway": true,
+    "sectors": [
+      {
+        "id": "ai",
+        "num": "01",
+        "en": "AI DEVELOPMENT",
+        "name": "AI 发展",
+        "core": "本期四则消息分别跟进工作资料的跨平台迁移、开放语音模型、推理缓存与智能眼镜发售。"
+      },
+      {
+        "id": "semi",
+        "num": "02",
+        "en": "SEMICONDUCTORS",
+        "name": "半导体",
+        "core": "企业级存储收入快速增长，笔记本面板订单仍在消化库存。两条产品报道进一步说明大尺寸封装和旧内存复用各走到了哪一步。"
+      },
+      {
+        "id": "fin",
+        "num": "03",
+        "en": "GLOBAL MARKETS",
+        "name": "世界金融市场",
+        "core": "跟踪美国 12 月 7 日股市与商品结算，并读 CoreWeave 融资条款和美联储 10 月消费信贷数据。"
+      },
+      {
+        "id": "opt",
+        "num": "04",
+        "en": "ULTRAFAST OPTICS",
+        "name": "超快光学",
+        "core": "阿秒瞬态吸收揭示 CIGS 中的振荡。另补录四篇近期预印本，分别给出电子衍射、能谱校准、激光模式和高速探测器的新结果。"
+      }
+    ],
+    "researchNotes": {
+      "peem": "时间分辨 PEEM 区分边缘缺陷和等离激元近场造成的光电子能谱展宽。",
+      "solar": "太空光伏跟踪质子辐照后的恢复和持续供电。器件与模组比较锡铅单结、两端与四端叠层，以及百平方厘米刮涂模组。"
+    },
+    "cover": [
+      "质子辐照后，恢复效率的钙钛矿电池还能稳定供电吗？",
+      "本期对照辐照后的效率与连续运行结果，并读百平方厘米刮涂模组、锡铅叠层和时间分辨 PEEM。四栏新闻涵盖原站 18 个选题。",
+      "cs-radiation",
+      "ito-sn-pb",
+      "blade-100cm",
+      "wse2-edge"
+    ],
+    "signals": [
+      {
+        "title": "推理系统正在重新分配内存和存储的工作",
+        "text": "MiniMax 把部分缓存移到 SSD，Penguin 则把旧 DDR4 接入服务器。两者都试图扩大可用容量，实际收益取决于数据访问速度；企业级 SSD 收入同时受到价格和补库影响。",
+        "refs": [
+          "ai3",
+          "s1",
+          "s3"
+        ]
+      },
+      {
+        "title": "订单走到交付，需要同时具备融资和封装产能",
+        "text": "CoreWeave 公布股权融资定价，Intel 的大尺寸封装据报进入初产。两项进展分别发生在资金和硬件环节，尚需用交付量、回款及客户采用情况验证。",
+        "refs": [
+          "f2",
+          "s2"
+        ]
+      },
+      {
+        "title": "超快实验中，首先要认清测得的量",
+        "text": "CIGS 的 19 飞秒是振荡周期，电子衍射记录的是波的空间结构，而电子能谱校准论文给出模型残差。将这些量写清，才能判断哪些结果可与器件性能相联系。",
+        "refs": [
+          "o1",
+          "o2",
+          "o3"
+        ]
+      },
+      {
+        "title": "辐照恢复与薄膜放大需要不同的对照",
+        "text": "铯含量改变质子辐照后的损伤与恢复；刮涂速度影响常规模组的均匀性。前者应追踪恢复后的连续运行，后者应报告面积定义和放大损失。",
+        "refs": [
+          "cs-radiation",
+          "blade-100cm"
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "title": "企业级 SSD 的增长有多少来自容量需求？",
+        "basis": "五大品牌收入环比增长 48.2%，同时有涨价和补库因素。推理系统开始把部分缓存转给 SSD。",
+        "counter": "若一次性补库结束，出货容量与营收的增长节奏可能分化。",
+        "watch": "连续观察交付容量、单位容量合约价，以及卸载前后的尾部延迟。",
+        "refs": [
+          "s1",
+          "ai3",
+          "s3"
+        ]
+      },
+      {
+        "title": "跨平台工作资料何时真正可携带？",
+        "basis": "企业联署支持上下文互通，开放权重语音工具也给本地部署提供了选择。",
+        "counter": "厂商对权限和指令的解释若有差异，同一份资料换到另一平台可能无法正确复用。",
+        "watch": "用同一套知识库对照跨厂商导入、权限继承及撤销效果。",
+        "refs": [
+          "ai1",
+          "ai2"
+        ]
+      },
+      {
+        "title": "算力融资何时转化为可确认收入？",
+        "basis": "CoreWeave 公布融资，对照同日科技股走势及大型封装进展，订单、筹资和供货处于不同阶段。",
+        "counter": "若客户提前付款或设备按时交付，资金压力会比单看负债推断的更轻。",
+        "watch": "跟进交易交割、客户预付款及交付后的收入确认。",
+        "refs": [
+          "f1",
+          "f2",
+          "s2"
+        ]
+      },
+      {
+        "title": "议息周里，股市、黄金与原油如何消化新数据？",
+        "basis": "美股和原油在 12 月 7 日收低，黄金从当日高点回落。美联储公布的 10 月消费信贷增速也比前月低。",
+        "counter": "意外的政策指引或实际航运中断，会使不同市场改变方向。",
+        "watch": "对照当地 12 月 8 至 9 日议息会议声明前后的报价，标明品种、时刻和结算口径。",
+        "refs": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ]
+      },
+      {
+        "title": "超快实验结果离整机性能还有哪一步？",
+        "basis": "阿秒吸收测到了材料振荡，电子能谱校准给出了模拟误差，锗探测器则给出了固定偏压和光电流下的实测带宽。",
+        "counter": "漂移、样品差异和封装损耗都可能改变系统中的表现。",
+        "watch": "关注时域信号复现、能谱仪噪声测量及不同器件批次的带宽分布。",
+        "refs": [
+          "o1",
+          "o3",
+          "o5"
+        ]
+      }
+    ],
+    "disclaimer": "新闻选题参照 Showinway 同期简报，各条附原始出处。研究选读按期刊首次在线日期标注，市场数据对应文中时点。"
   }
 };
