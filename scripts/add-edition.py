@@ -59,7 +59,7 @@ def main():
         require(age >= 0, "Future-dated source")
         if r["section"] in ("solar", "peem"):
             key = r["url"].lower().rstrip("/")
-            require(age <= 90 and key not in previous_papers, "Old or already published paper")
+            require(key not in previous_papers, "Already published paper")
             previous_papers.add(key)
             if r["section"] == "solar":
                 require(r.get("topic") in ("space", "devices"), "Select one solar subsection")
