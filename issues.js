@@ -3139,6 +3139,413 @@ const issues = {
         "2026-10 在线题录"
       ]
     }
+  ],
+  "2026-12-09": [
+    {
+      "id": "ai1",
+      "showinwayId": "ai1",
+      "section": "ai",
+      "title": "Nano Banana 3推出分层图像编辑",
+      "fact": "Google 发布 Nano Banana 3，支持拆分画面对象及图层、编辑透明背景。功能正进入 Gemini、Flow 等产品，具体可用性依产品而定。",
+      "analysis": "分析：多产品分发提高触达，但一致性和来源标识仍需实际使用检验。",
+      "source": "Google DeepMind",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "date": "2026-12-08",
+      "reported": "2026-12-08（原站发布日；无钟点）",
+      "rank": 1,
+      "tags": [],
+      "opinions": [],
+      "moreSources": [
+        {
+          "name": "Google Gemini产品公告",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+        }
+      ]
+    },
+    {
+      "id": "ai2",
+      "showinwayId": "ai2",
+      "section": "ai",
+      "title": "SPECTER3开放科研与专利检索模型",
+      "fact": "Ai2 发布 SPECTER3 科研及专利检索嵌入模型和评测集。团队报告 base 模型在 48 组检索集上的 Recall@100 平均值为 82.4%，SPECTER2 为 67.1%。",
+      "analysis": "分析：该成绩是发布方自测，跨学科及实际文献库需独立复核。",
+      "source": "Ai2／Hugging Face",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "date": "2026-12-08",
+      "reported": "2026-12-08（原站发布日；无钟点）",
+      "rank": 2,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "ai3",
+      "showinwayId": "ai3",
+      "section": "ai",
+      "title": "LangChain阐述持久智能体架构",
+      "fact": "LangChain 介绍持续运行的智能体架构，讨论目标、状态持久化、工具连接与监控，并说明 Deep Agents、Agent Server 和 Managed Agents 的角色。",
+      "analysis": "分析：文章是厂商架构说明，不等同其所有功能已在各部署环境验证。",
+      "source": "LangChain",
+      "url": "https://www.langchain.com/blog/building-persistent-agents",
+      "date": "2026-12-08",
+      "reported": "2026-12-08（原站发布日；无钟点）",
+      "rank": 3,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "ai4",
+      "showinwayId": "ai4",
+      "section": "ai",
+      "title": "OpenAI扩大与Millennium的合作",
+      "fact": "OpenAI 宣布与投资机构 Millennium 签订多年合作，扩大 ChatGPT 和 Codex 的使用及工程支持。双方未公布合同金额。",
+      "analysis": "分析：合作广度不能代替可量化的生产率或财务效果。",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/millennium-expands-openai-access/",
+      "date": "2026-12-08",
+      "reported": "2026-12-08（原站发布日；无钟点）",
+      "rank": 4,
+      "tags": [
+        "AI × 金融"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "ai5",
+      "showinwayId": "ai5",
+      "section": "ai",
+      "title": "Anthropic限制Claude用于破译密码研究",
+      "fact": "美联社报道 Anthropic 更新 Claude 使用限制，涉及开发破解广泛使用的密码体系的新方法。报道指出相关发现目前并未被称为对公众构成即时威胁。",
+      "analysis": "分析：应区分研究限制与已经发生的普遍密码失效。",
+      "source": "AP（引Anthropic声明）",
+      "url": "https://apnews.com/article/d5b36b40e9086d99e62387ff016e37dc",
+      "date": "2026-12-08",
+      "reported": "2026-12-08（原站发布日；无钟点）",
+      "rank": 5,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "s1",
+      "showinwayId": "s1",
+      "section": "semi",
+      "title": "台积电对部分中国客户暂停出货",
+      "fact": "TrendForce 转引媒体报道，台积电对部分中国客户暂停出货以等待出口许可。有关明年一季度投片的说法仍属于风险情景。",
+      "analysis": "分析：须跟踪许可证批准和真实投片变化，不将所有中国订单视作同一状态。",
+      "source": "Commercial Times（经TrendForce News）",
+      "url": "https://www.trendforce.com/news/2026/12/08/news-new-u-s-curbs-hit-taiwans-asic-design-houses-as-tsmc-reportedly-pauses-chinese-shipments-wafer-starts-at-risk-in-1q27/",
+      "date": "2026-12-08",
+      "reported": "2026-12-08（原站发布日；无钟点）",
+      "rank": 1,
+      "tags": [
+        "AI × 半导体"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "s2",
+      "showinwayId": "s2",
+      "section": "semi",
+      "title": "三星四季度DRAM合约价据报涨约20%",
+      "fact": "TrendForce 援引 ETNews 和行业消息人士称，三星第四季度部分主要客户的 DRAM 合约价环比约涨 20%。公司未公布具体合约价格。",
+      "analysis": "分析：报道价格不能直接推广到所有产品与客户。",
+      "source": "ETNews（经TrendForce News）",
+      "url": "https://www.trendforce.com/news/2026/12/08/news-samsung-reportedly-raises-4q-dram-prices-by-around-20-qoq-with-hbm-and-server-dram-leading-gains/",
+      "date": "2026-12-08",
+      "reported": "2026-12-08（原站发布日；无钟点）",
+      "rank": 2,
+      "tags": [
+        "AI × 半导体"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "s3",
+      "showinwayId": "s3",
+      "section": "semi",
+      "title": "High-NA EUV展示18纳米互连图形",
+      "fact": "据 Electronic Times 报道，三星、imec、ASML 和 Lam Research 的研究团队将在 IEDM 报告高数值孔径 EUV 单次曝光制备 18 纳米间距钌互连的结果。",
+      "analysis": "分析：会议论文和测试线结果不能视作整片晶圆良率或量产确认。",
+      "source": "Electronic Times",
+      "url": "https://en.etnews.com/20261208200001",
+      "date": "2026-12-08",
+      "reported": "2026-12-08（原站发布日；无钟点）",
+      "rank": 3,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "s4",
+      "showinwayId": "s4",
+      "section": "semi",
+      "title": "三星据报重估SiC与GaN功率芯片计划",
+      "fact": "DIGITIMES 报道，三星正在评估碳化硅与氮化镓功率芯片商业计划，背景包括相关业务主管离任。报道没有给出正式停产决定。",
+      "analysis": "分析：关注公司正式计划、试产节点及客户验证，不把重估等同取消。",
+      "source": "DIGITIMES",
+      "url": "https://www.digitimes.com/news/a20261208VL210/samsung-gan-sic-power-semiconductors-business.html",
+      "date": "2026-12-08",
+      "reported": "2026-12-08（原站发布日；无钟点）",
+      "rank": 4,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "f1",
+      "showinwayId": "f1",
+      "section": "fin",
+      "title": "美股大盘反弹而小盘下跌",
+      "fact": "12 月 8 日纽约收盘，标普 500 涨 0.5% 至 7257.08，道指涨 0.6%，纳指涨 0.8%。罗素 2000 指数下跌 0.3%。",
+      "analysis": "分析：观察涨势能否从大型科技扩散到小盘及更多行业。",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e",
+      "date": "2026-12-09T05:00+08:00",
+      "reported": "2026-12-09 05:00",
+      "rank": 1,
+      "tags": [],
+      "opinions": [],
+      "moreSources": [
+        {
+          "name": "Portfolio Terminal收盘数据",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-8-2026"
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "showinwayId": "f2",
+      "section": "fin",
+      "title": "澳洲央行维持利率4.85%",
+      "fact": "澳大利亚储备银行一致决定维持现金利率目标在 4.85%，并表示通胀预计在 2027 年大部分时间仍高于 3%。",
+      "analysis": "分析：后续关注通胀、就业及住房市场数据。",
+      "source": "澳大利亚储备银行",
+      "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+      "date": "2026-12-08",
+      "reported": "2026-12-08（原站发布日；无钟点）",
+      "rank": 2,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "f3",
+      "showinwayId": "f3",
+      "section": "fin",
+      "title": "中国前11月货物贸易增长20.8%",
+      "fact": "新华社援引海关数据称，中国前 11 个月货物贸易总额 49.8 万亿元，同比增长 20.8%。其中出口增长 18.1%，进口增长 24.6%。",
+      "analysis": "分析：高同比增长需结合基数和后续月度订单判断。",
+      "source": "新华社（中国政府网）",
+      "url": "https://english.www.gov.cn/archive/statistics/202612/08/content_WS6b17973cc6d00ca5f9a0ec9d.html",
+      "date": "2026-12-08T13:35+08:00",
+      "reported": "2026-12-08 13:35",
+      "rank": 3,
+      "tags": [],
+      "opinions": [
+        {
+          "who": "吕大良（中国海关总署统计分析司司长）",
+          "quote": "截至11月，月度外贸额已连续九个月超过4万亿元。",
+          "url": "https://english.www.gov.cn/archive/statistics/202612/08/content_WS6b17973cc6d00ca5f9a0ec9d.html"
+        }
+      ],
+      "moreSources": []
+    },
+    {
+      "id": "f4",
+      "showinwayId": "f4",
+      "section": "fin",
+      "title": "黄金现货回落、期货小幅收涨",
+      "fact": "路透社 12 月 8 日 19:03 GMT 报价显示现货金每盎司 3765.81 美元，跌 0.3%。美国 2 月黄金期货结算价 3797.10 美元，涨 0.3%。",
+      "analysis": "分析：关注美联储决议及后续通胀数据，勿从单次快照推断趋势。",
+      "source": "Reuters（经MarketScreener）",
+      "url": "https://www.marketscreener.com/news/gold-edges-up-as-traders-brace-for-fed-s-final-rate-decision-of-the-year-ce7850dada8bf424",
+      "date": "2026-12-09T03:03+08:00",
+      "reported": "2026-12-09 03:03",
+      "rank": 4,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "o1",
+      "showinwayId": "o1",
+      "section": "opt",
+      "title": "强场脉冲揭示莫特绝缘体亚周期关联变化",
+      "fact": "Nature Photonics 研究述评讨论强场驱动莫特绝缘体时的亚周期电子关联变化，以及高次谐波中留下的相关信息。",
+      "analysis": "分析：当前核实的是付费述评可见摘要，原始实验细节未在此页完整读取。",
+      "source": "Nature Photonics",
+      "url": "https://www.nature.com/articles/s41566-026-02059-y",
+      "date": "2026-12-08",
+      "reported": "2026-12-08（原站发布日；无钟点）",
+      "rank": 1,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "o2",
+      "showinwayId": "o2",
+      "section": "opt",
+      "title": "铌酸钽光相控阵维持百小时偏置稳定",
+      "fact": "一项 12 月 8 日发表的研究报告铌酸钽光相控阵超过 100 小时的偏置稳定性，主瓣高于旁瓣 8.8 dB。",
+      "analysis": "分析：论文器件仍是实验基线，不能直接推定商业封装性能。",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-79972-x",
+      "date": "2026-12-08",
+      "reported": "2026-12-08（原站发布日；无钟点）",
+      "rank": 2,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "o3",
+      "showinwayId": "o3",
+      "section": "opt",
+      "title": "近期预印本：绿光脉冲压至36飞秒",
+      "fact": "Selz 等近期预印本使用加压氩气展宽 518 nm 脉冲，再用透射光栅压缩，报告 36 fs、286 μJ 输出，能量保留超过 92%。",
+      "analysis": "分析：预印本尚需同行评议和独立复现；这是近期补录，非12月9日首发。",
+      "source": "Selz等／arXiv",
+      "url": "https://arxiv.org/abs/2612.10862",
+      "date": "2026-12-07T19:24+08:00",
+      "reported": "2026-12-07 19:24",
+      "rank": 3,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "o4",
+      "showinwayId": "o4",
+      "section": "opt",
+      "title": "近期论文：复合金属光栅提高激光耐受",
+      "fact": "12 月 6 日发表的论文报告复合金属压缩光栅，较对照金光栅向短波扩展超过 100 nm 的有效衍射带宽，并展示 2 米尺度构件。",
+      "analysis": "分析：论文为近期补录；器件性能与整套超强激光运行结果须区分。",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-80537-1",
+      "date": "2026-12-06",
+      "reported": "2026-12-06（原站发布日；无钟点）",
+      "rank": 4,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "peem-au",
+      "section": "peem",
+      "title": "无序金纳米柱中的局域等离激元如何演化？",
+      "fact": "研究团队使用时间分辨 PEEM 观察连通金纳米柱膜中的局域光场，识别无序结构产生的明、暗等离激元模式。",
+      "analysis": "实验研究将空间分布与超快动力学结合；结构无序对不同局域模式的影响需要在具体样品中比较。",
+      "source": "Nano Letters",
+      "url": "https://doi.org/10.1021/acs.nanolett.6c02442",
+      "date": "2026-08-21",
+      "rank": 1,
+      "tags": [
+        "研究论文",
+        "PEEM"
+      ]
+    },
+    {
+      "id": "space-gamma",
+      "section": "solar",
+      "topic": "space",
+      "title": "伽马辐照下，基底材料影响电池退化",
+      "fact": "一项地面辐照研究比较不同基底上的钙钛矿电池，发现石英基底样品的光伏特性变化较小，而玻璃基底样品的退化随辐照剂量增加。",
+      "analysis": "这是对不同基底在伽马照射下的实验比较。基底透光变化与吸收层的辐照响应需分别测量。",
+      "source": "Radiation Physics and Chemistry",
+      "url": "https://doi.org/10.1016/j.radphyschem.2026.114155",
+      "date": "2026-06-12",
+      "rank": 1,
+      "tags": [
+        "研究论文",
+        "太空光伏"
+      ]
+    },
+    {
+      "id": "space-neutron",
+      "section": "solar",
+      "topic": "space",
+      "title": "用含硼透明基底减轻快中子辐照损伤",
+      "fact": "研究团队考察快中子对钙钛矿薄膜及器件的影响，并测试含硼透明基底。论文报告在 8.67×10⁷ n/cm² 注量下的稳定性改善。",
+      "analysis": "地面实验对应特定中子注量和基底结构。估算空间寿命时还需要对照轨道粒子谱和其他环境应力。",
+      "source": "Applied Physics Letters",
+      "url": "https://doi.org/10.1063/5.0348765",
+      "date": "2026-10-01",
+      "rank": 1,
+      "tags": [
+        "研究论文",
+        "太空光伏"
+      ]
+    },
+    {
+      "id": "space-balloon",
+      "section": "solar",
+      "topic": "space",
+      "title": "钙钛矿／硅叠层接受粒子辐照和高空气球测试",
+      "fact": "研究报告 12.56 cm² 器件 AM0 认证效率 27.49%。在 1 MeV 电子、10¹⁴ e/cm² 照射后保持约 80%，在 150 keV 质子、10¹² p/cm² 照射后保持 93%。",
+      "analysis": "这项实验还记录约 30 km 高空气球测试中的输出。电子与质子结果对应不同注量，不能直接按百分比比较辐照强度。",
+      "source": "Science Advances",
+      "url": "https://doi.org/10.1126/sciadv.aef6600",
+      "date": "2026-07-29",
+      "rank": 1,
+      "tags": [
+        "研究论文",
+        "太空光伏"
+      ]
+    },
+    {
+      "id": "solar-nip",
+      "section": "solar",
+      "topic": "devices",
+      "title": "通过互连层工程改善 n–i–p 全钙钛矿叠层",
+      "fact": "研究以约 2.0 eV 全无机宽带隙子电池与经过分子调控的 P3HT 空穴选择接触，研究全 n–i–p 叠层的互连与电荷传输。",
+      "analysis": "实验针对相邻选择性接触层的电荷积累。器件结构与工作条件应一起用于比较叠层稳定性。",
+      "source": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-026-79553-y",
+      "date": "2026-11-20",
+      "rank": 1,
+      "tags": [
+        "研究论文",
+        "器件与模组"
+      ]
+    },
+    {
+      "id": "solar-window",
+      "section": "solar",
+      "topic": "devices",
+      "title": "半透明钙钛矿／有机叠层模组用于窗用光伏",
+      "fact": "研究采用机械叠放的钙钛矿与有机子模组，并引入波长选择性分布式布拉格反射器，分别优化吸收层与光路。",
+      "analysis": "论文通过子模组串联电池数量进行电压匹配。评价窗用器件时需要同时查看透光性、输出与面积。",
+      "source": "Joule",
+      "url": "https://doi.org/10.1016/j.joule.2026.102717",
+      "date": "2026-11-03",
+      "rank": 1,
+      "tags": [
+        "研究论文",
+        "器件与模组"
+      ]
+    },
+    {
+      "id": "solar-blade",
+      "section": "solar",
+      "topic": "devices",
+      "title": "空气环境刮涂单结、模组与钙钛矿／硅叠层",
+      "fact": "研究在空气环境下刮涂钙钛矿。论文报告单结电池认证效率 26.5%，模组效率 23.2%，以及单片钙钛矿／硅叠层认证效率 33.0%。",
+      "analysis": "单结、模组与叠层采用不同结构和面积。比较放大结果时应分别核对有效面积和测试条件。",
+      "source": "Nature Sustainability",
+      "url": "https://doi.org/10.1038/s41893-026-01916-6",
+      "date": "2026-08-13",
+      "rank": 1,
+      "tags": [
+        "研究论文",
+        "器件与模组"
+      ]
+    }
   ]
 };
 
@@ -4075,5 +4482,121 @@ const editions = {
       }
     ],
     "disclaimer": "新闻选题参照 Showinway 同期简报，各条附原始出处。研究选读按期刊首次在线日期标注，市场数据对应文中时点。"
+  },
+  "2026-12-09": {
+    "cutoff": "10:04",
+    "tzLabel": "北京时间（UTC+8）",
+    "showinway": true,
+    "sectors": [
+      {
+        "id": "ai",
+        "num": "01",
+        "en": "AI DEVELOPMENT",
+        "name": "AI 发展",
+        "core": "分析：图像生成、科研检索与持久智能体同时向可编辑、可追溯和可运维的工作流程推进。"
+      },
+      {
+        "id": "semi",
+        "num": "02",
+        "en": "SEMICONDUCTORS",
+        "name": "半导体",
+        "core": "分析：高端存储涨价与先进制程管制并行，图形化和功率器件路线仍在验证阶段。"
+      },
+      {
+        "id": "fin",
+        "num": "03",
+        "en": "GLOBAL MARKETS",
+        "name": "世界金融市场",
+        "core": "分析：美股大盘反弹但小盘走弱，澳洲利率与中国贸易数据提示地区政策和需求分化。"
+      },
+      {
+        "id": "opt",
+        "num": "04",
+        "en": "ULTRAFAST OPTICS",
+        "name": "超快光学",
+        "core": "分析：强场动力学、激光压缩与集成光学分别带来新证据，器件可扩展性仍须单独验证。"
+      }
+    ],
+    "researchNotes": {
+      "peem": "本期选读金纳米柱膜的超快局域场成像。检索未找到足够可核实且未刊登的论文，后续继续补充。",
+      "solar": "本期对照地面粒子辐照、高空飞行和叠层模组研究。"
+    },
+    "cover": [
+      "芯片许可与存储价格，研究器件的辐照表现",
+      "本期覆盖原站四个新闻栏目，并选读 PEEM 与钙钛矿光伏论文。",
+      "ai1",
+      "s1",
+      "space-balloon"
+    ],
+    "signals": [
+      {
+        "title": "AI工作流从生成走向可控与可查",
+        "text": "分析：图像分层编辑和科研检索模型表明输出之后的修改与证据定位正成为竞争点。",
+        "refs": [
+          "ai1",
+          "ai2"
+        ]
+      },
+      {
+        "title": "芯片供给的约束来自价格也来自许可",
+        "text": "分析：内存涨价与出口审批同时影响交付，需分别观察合约价和实际投片。",
+        "refs": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "title": "市场反弹呈结构分化",
+        "text": "分析：美股大型科技带动指数，但小盘走弱，央行与贸易数据还需继续验证需求。",
+        "refs": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "title": "智能体的持续运行",
+        "basis": "LangChain展示持久智能体架构，OpenAI扩大金融机构使用。",
+        "counter": "运行可靠性或数据治理成本拖慢实际落地。",
+        "watch": "观察可量化的生产率及故障率。",
+        "refs": [
+          "ai3",
+          "ai4"
+        ]
+      },
+      {
+        "title": "高端存储与供应许可",
+        "basis": "三星DRAM涨价报道与台积电暂停部分出货报道同时出现。",
+        "counter": "消费需求回落或许可快速获批减轻压力。",
+        "watch": "关注合约价、出口许可和投片量。",
+        "refs": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "title": "大盘反弹的市场广度",
+        "basis": "标普上涨而罗素2000下跌。",
+        "counter": "后续小盘补涨、行业扩散。",
+        "watch": "跟踪市场广度及议息后的收益率变化。",
+        "refs": [
+          "f1",
+          "f4"
+        ]
+      },
+      {
+        "title": "光学器件的实验到系统距离",
+        "basis": "铌酸钽相控阵和复合金属光栅显示实验改进。",
+        "counter": "封装与系统级条件削弱实验优势。",
+        "watch": "关注跨批次、长时运行及系统验证。",
+        "refs": [
+          "o2",
+          "o4"
+        ]
+      }
+    ],
+    "disclaimer": "新闻选题参考 Showinway 同期简报，研究选读注明期刊与日期。分析为编者判断。"
   }
 };
