@@ -3745,6 +3745,23 @@ const issues = {
         "叠层",
         "钙钛矿／有机"
       ]
+    },
+    {
+      "id": "space-stability-review",
+      "section": "solar",
+      "topic": "space",
+      "title": "空间环境下钙钛矿电池的退化机制与测试方法",
+      "fact": "这篇综述归纳空间环境中的粒子与紫外辐照、真空和温度循环对钙钛矿太阳电池稳定性的影响，并讨论测试方法。",
+      "analysis": "文献为综述，评估具体空间任务时应追溯原始实验并核对粒子种类、能量、注量及温度。论文于 2026 年 4 月在线发表。",
+      "source": "International Journal of Molecular Sciences",
+      "url": "https://doi.org/10.3390/ijms27083459",
+      "date": "2026-04-12",
+      "rank": 3,
+      "tags": [
+        "综述",
+        "太空光伏",
+        "稳定性"
+      ]
     }
   ]
 };
@@ -4800,7 +4817,7 @@ const editions = {
     "disclaimer": "新闻选题参考 Showinway 同期简报，研究选读注明期刊与日期。分析为编者判断。"
   },
   "2026-12-10": {
-    "cutoff": "09:00",
+    "cutoff": "09:02",
     "tzLabel": "北京时间（UTC+8）",
     "referencePending": true,
     "sectors": [
@@ -4835,7 +4852,7 @@ const editions = {
     ],
     "researchNotes": {
       "peem": "本期选读偏振干涉仪、二维材料动力学和 XPEEM 多模式物镜。论文发表时间为 2025 年 10 月至 2026 年 3 月。",
-      "solar": "空间光伏收录两篇综述。器件与模组收录大面积钙钛矿／硅和钙钛矿／有机叠层研究。"
+      "solar": "太空光伏收录三篇综述。器件与模组收录钙钛矿／硅模组与钙钛矿／有机叠层。"
     },
     "cover": [
       "美联储议息与大面积钙钛矿叠层模组",
