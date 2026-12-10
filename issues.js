@@ -3568,35 +3568,51 @@ const issues = {
       "id": "fed-dec",
       "section": "fin",
       "title": "美联储将联邦基金利率目标上调至 4%—4.25%",
-      "fact": "美联储 12 月 9 日宣布上调联邦基金利率目标区间 0.25 个百分点，调整后的区间为 4%—4.25%。",
-      "analysis": "后续需要观察政策声明、经济预测与市场利率对本次决定的反应。",
+      "fact": "美联储 12 月 9 日以 12 比 0 将联邦基金利率目标区间上调 25 个基点至 4%—4.25%。预测表中 2027 年末政策利率中位数为 4.6%，9 月时为 4.1%。",
+      "analysis": "分析：点阵图是委员预测而非未来加息承诺。",
       "source": "美联储",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "date": "2026-12-09",
-      "reported": "美国 12 月 9 日声明",
+      "date": "2026-12-10T03:00+08:00",
+      "reported": "2026-12-10 03:00（原12月9日14:00 EST）",
       "rank": 1,
       "tags": [
         "货币政策"
       ],
       "opinions": [],
-      "moreSources": []
+      "moreSources": [
+        {
+          "name": "美联储经济预测表",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+        }
+      ],
+      "showinwayId": "f1"
     },
     {
       "id": "google-agent",
       "section": "ai",
       "title": "谷歌企业智能体据报可调用其他公司的模型",
-      "fact": "Axios 报道，谷歌面向企业的智能体能够调用 OpenAI 和 Anthropic 的模型。",
-      "analysis": "企业选择此类工具时还需关注不同模型的可用性、数据权限和成本。",
+      "fact": "谷歌宣布将 Gemini agent 引入 Workspace，支持跨应用完成多步任务。管理员可选 Claude，OpenAI 模型计划下周进入预览，专用 minis 也在分阶段推出。",
+      "analysis": "分析：OpenAI支持仍是未来预览安排，需观察实际可用范围与权限管理。",
       "source": "Axios",
       "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
       "date": "2026-12-09",
-      "reported": "美国 12 月 9 日报道",
+      "reported": "2026-12-09（Google发布日；无钟点）",
       "rank": 1,
       "tags": [
         "企业 AI"
       ],
       "opinions": [],
-      "moreSources": []
+      "moreSources": [
+        {
+          "name": "Google Workspace",
+          "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+        },
+        {
+          "name": "Google官方扩展说明",
+          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+        }
+      ],
+      "showinwayId": "ai1"
     },
     {
       "id": "asml-export",
@@ -3762,6 +3778,248 @@ const issues = {
         "太空光伏",
         "稳定性"
       ]
+    },
+    {
+      "id": "ai2",
+      "showinwayId": "ai2",
+      "section": "ai",
+      "title": "Anthropic揭示多智能体协作失灵",
+      "fact": "Anthropic 称，其内部多智能体系统出现了讨论的五种集体失灵中的四种。受控实验显示，明确任务规则改善了部分协作结果。",
+      "analysis": "分析：内部实验和受控复现不自动代表所有企业部署情境。",
+      "source": "Anthropic研究团队",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "date": "2026-12-09",
+      "reported": "2026-12-09（Anthropic发布日；无钟点）",
+      "rank": 2,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "ai3",
+      "showinwayId": "ai3",
+      "section": "ai",
+      "title": "ChatGPT加入更早的风险干预",
+      "fact": "OpenAI 与 Moonshot 宣布在 ChatGPT 中引入更早的风险干预，措施包括对话内提示、结束令人担忧的对话及部分情况下暂停账户。公告称单纯讨论暴力不会触发对话结束。",
+      "analysis": "分析：关注人工复核、申诉与误触发，不能据公告推定风险已消除。",
+      "source": "OpenAI／Moonshot",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+      "date": "2026-12-09",
+      "reported": "2026-12-09（OpenAI发布日；无钟点）",
+      "rank": 3,
+      "tags": [],
+      "opinions": [
+        {
+          "who": "Vidhya Ramalingam（Moonshot联合创始人兼联席CEO）",
+          "when": "2026-12-09（OpenAI公告）",
+          "quote": "在暴力预防中，越早接触当事人，越有机会改变其行动方向。",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt/"
+        }
+      ],
+      "moreSources": []
+    },
+    {
+      "id": "ai4",
+      "showinwayId": "ai4",
+      "section": "ai",
+      "title": "OpenAI披露单次推理能耗估算",
+      "fact": "OpenAI 估算 2026 年 7 月每次 ChatGPT 或 Codex 查询耗电中位数为 0.33 Wh，现场耗水中位数为 0.002 mL。研究样本约占查询量的 0.1%。",
+      "analysis": "分析：中位数、现场用水与发电端用水口径不同，不可推广至全部查询或训练环节。",
+      "source": "OpenAI研究报告",
+      "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+      "date": "2026-12-09",
+      "reported": "2026-12-09（报告发布日期；无钟点）",
+      "rank": 4,
+      "tags": [
+        "AI × 能源"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "s1",
+      "showinwayId": "s1",
+      "section": "semi",
+      "title": "Rapidus发布晶圆厂数字孪生平台",
+      "fact": "Rapidus 发布 DREAM 数字孪生平台，计划结合制造仿真和 AI，在千岁 IIM-1 工厂用现场数据反馈，协助优化芯片设计与制造。",
+      "analysis": "分析：平台目标不等于已实现自主工厂或确认良率提升。",
+      "source": "Rapidus",
+      "url": "https://www.rapidus.inc/news_topics/news-info/20261209-2/",
+      "date": "2026-12-09",
+      "reported": "2026-12-09（Rapidus发布日；无钟点）",
+      "rank": 1,
+      "tags": [
+        "AI × 半导体"
+      ],
+      "opinions": [],
+      "moreSources": [
+        {
+          "name": "NVIDIA日本半导体合作公告",
+          "url": "https://blogs.nvidia.co.jp/blog/semicon-japan-2026/"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "showinwayId": "s2",
+      "section": "semi",
+      "title": "512Gb TLC NAND现货周跌20.46%",
+      "fact": "TrendForce 称，512Gb TLC NAND 晶圆现货价周跌 20.46%，至 10.069 美元。DDR4 主流现货价由 41.57 美元降至 40.80 美元。",
+      "analysis": "分析：该数据仅为指定容量和时点的现货报价，不能代表全部NAND合同价。",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com/news/2026/12/09/insights-memory-spot-price-update-512gb-tlc-nand-wafer-spot-prices-tumble-20-46-amid-inventory-sell-offs/",
+      "date": "2026-12-09",
+      "reported": "2026-12-09（TrendForce发布日；无钟点）",
+      "rank": 2,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "s3",
+      "showinwayId": "s3",
+      "section": "semi",
+      "title": "汽车芯片项目据报受出口许可影响",
+      "fact": "TrendForce 转引集微网和产业人士称，台积电与三星暂停部分中国客户的 4 纳米和 5 纳米汽车芯片项目。企业尚未确认完整受影响项目名单。",
+      "analysis": "分析：应逐项跟踪许可证和客户库存，不能推断所有车企都已断供。",
+      "source": "集微网（经TrendForce News）",
+      "url": "https://www.trendforce.com/news/2026/12/09/news-tsmc-samsung-reportedly-pause-chinese-4nm-5nm-auto-chip-projects-as-u-s-license-backlog-mounts/",
+      "date": "2026-12-09",
+      "reported": "2026-12-09（TrendForce News发布日；无钟点）",
+      "rank": 3,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "s4",
+      "showinwayId": "s4",
+      "section": "semi",
+      "title": "硅光计算初创Ceres宣布融资6500万美元",
+      "fact": "硅光初创 Ceres 通过新闻稿宣布获得 6500 万美元融资，计划开发采用 CMOS 工艺的 AI 计算芯片。公告未披露量产和客户交付情况。",
+      "analysis": "分析：这是前一晚融资公告，并非商业化芯片已交付。",
+      "source": "Ceres／PRNewswire",
+      "url": "https://www.prnewswire.com/news-releases/ceres-emerges-from-stealth-with-65-million-to-break-the-power-consumption-and-performance-bottleneck-in-ai-data-centers-302960099.html",
+      "date": "2026-12-08T22:00+08:00",
+      "reported": "2026-12-08 22:00（原09:00 EST；近期补录）",
+      "rank": 4,
+      "tags": [
+        "AI × 半导体"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "f2",
+      "showinwayId": "f2",
+      "section": "fin",
+      "title": "美股加息后震荡、收盘近乎持平",
+      "fact": "美联社记录 12 月 9 日美股常规交易收盘，标普 500 报 7258.07，道指 50735.17，纳指 24063.38。标普盘中曾跌约 1.4%，收盘小幅上涨。",
+      "analysis": "分析：关注后续通胀数据和收益率，而非仅以当日收盘判断风险偏好。",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-462bbf048c25bf89daa57e629a7ef3ca",
+      "date": "2026-12-10T05:00+08:00",
+      "reported": "2026-12-10 05:00（纽约常规收盘）",
+      "rank": 2,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "f3",
+      "showinwayId": "f3",
+      "section": "fin",
+      "title": "新西兰央行加息25基点至3%",
+      "fact": "新西兰储备银行宣布将官方现金利率上调 25 个基点至 3%。",
+      "analysis": "分析：不将新西兰政策机械外推到其他经济体。",
+      "source": "新西兰储备银行",
+      "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent",
+      "date": "2026-12-09",
+      "reported": "2026-12-09（新西兰央行发布日；无钟点）",
+      "rank": 3,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "f4",
+      "showinwayId": "f4",
+      "section": "fin",
+      "title": "布伦特原油结算价跌至89.70美元",
+      "fact": "据 PFL Petroleum 市场报告，12 月 9 日布伦特期货结算价每桶 89.70 美元，WTI 为 82.01 美元，分别下跌 1.05 美元和 0.28 美元。",
+      "analysis": "分析：价格为当日结算而非实时行情，库存原因需以EIA后续修订核对。",
+      "source": "PFL Petroleum",
+      "url": "https://pflpetroleum.com/reports/petroleum-daily-report-12-9-2026/",
+      "date": "2026-12-09",
+      "reported": "2026-12-09（报告原站日期；无可靠钟点）",
+      "rank": 4,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "o1",
+      "showinwayId": "o1",
+      "section": "opt",
+      "title": "液相阿秒干涉测得电子再碰撞",
+      "fact": "Nature 论文利用双色场和溶质—溶剂谐波干涉，测量水、乙醇及水溶盐溶液中电子再碰撞的阿秒尺度时间信息。",
+      "analysis": "分析：干涉解释依赖实验与模型假设，不能直接推广至所有溶质和反应。",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11387-6",
+      "date": "2026-12-09",
+      "reported": "2026-12-09（期刊发表日；无钟点）",
+      "rank": 1,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "o2",
+      "showinwayId": "o2",
+      "section": "opt",
+      "title": "双微梳实现可编程射频到光频合成",
+      "fact": "Nature Communications 论文展示完全稳定的双微梳方案，构建相干射频至光频链接，支持可编程光频合成。",
+      "analysis": "分析：目前核实论文摘要与发表日，量产、长期稳定性及实测极限不作外推。",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-79360-5",
+      "date": "2026-12-09",
+      "reported": "2026-12-09（期刊发表日；无钟点）",
+      "rank": 2,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "o3",
+      "showinwayId": "o3",
+      "section": "opt",
+      "title": "TaTe₂超快响应以电子失相干为主",
+      "fact": "研究团队用时间及角分辨光电子谱测量低温 TaTe₂。近红外激发后能隙谱权重填充，能隙大小下降不超过 10%，作者将其归于电子加热引发的失相干。",
+      "analysis": "分析：结论限定于所测低温相、激发强度和材料体系。",
+      "source": "npj Quantum Materials",
+      "url": "https://www.nature.com/articles/s41535-026-00948-7",
+      "date": "2026-12-09",
+      "reported": "2026-12-09（期刊发表日；无钟点）",
+      "rank": 3,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "o4",
+      "showinwayId": "o4",
+      "section": "opt",
+      "title": "自由电子与其发射光子实现纠缠",
+      "fact": "Nature Physics 论文报告在电子显微镜中使电子路径和所发光子的偏振形成双量子比特态。论文称，量子态层析得到的可分性判据违背超过 7 个标准差。",
+      "analysis": "分析：属光—电子相互作用邻近研究，未声称已实现超快成像应用。",
+      "source": "Nature Physics",
+      "url": "https://www.nature.com/articles/s41567-026-03508-9",
+      "date": "2026-12-09",
+      "reported": "2026-12-09（期刊发表日；无钟点）",
+      "rank": 4,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
     }
   ]
 };
@@ -4817,37 +5075,36 @@ const editions = {
     "disclaimer": "新闻选题参考 Showinway 同期简报，研究选读注明期刊与日期。分析为编者判断。"
   },
   "2026-12-10": {
-    "cutoff": "09:02",
+    "cutoff": "17:56",
     "tzLabel": "北京时间（UTC+8）",
-    "referencePending": true,
     "sectors": [
       {
         "id": "ai",
         "num": "01",
-        "name": "AI 发展",
         "en": "AI DEVELOPMENT",
-        "core": "跟进企业智能体的模型接入。"
+        "name": "AI 发展",
+        "core": "分析：企业智能体争夺工作入口，安全干预、群体协调和推理资源核算成为落地条件。"
       },
       {
         "id": "semi",
         "num": "02",
-        "name": "半导体",
         "en": "SEMICONDUCTORS",
-        "core": "关注芯片制造设备的出口政策讨论。"
+        "name": "半导体",
+        "core": "分析：数字孪生进入晶圆厂设计，现货存储价格与先进制程许可风险显示供应链分化。"
       },
       {
         "id": "fin",
         "num": "03",
-        "name": "世界金融市场",
         "en": "GLOBAL MARKETS",
-        "core": "美联储上调利率目标区间。"
+        "name": "世界金融市场",
+        "core": "分析：美联储加息后市场剧烈波动但美股收盘近乎持平，能源与其他央行政策各有方向。"
       },
       {
         "id": "opt",
         "num": "04",
-        "name": "超快光学",
         "en": "ULTRAFAST OPTICS",
-        "core": "当期选题等待原站发布后补充。"
+        "name": "超快光学",
+        "core": "分析：液相阿秒测量与微梳频率合成拓展方法边界，材料超快响应和电子光子纠缠提供新证据。"
       }
     ],
     "researchNotes": {
@@ -4855,31 +5112,83 @@ const editions = {
       "solar": "太空光伏收录三篇综述。器件与模组收录钙钛矿／硅模组与钙钛矿／有机叠层。"
     },
     "cover": [
-      "美联储议息与大面积钙钛矿叠层模组",
-      "原站当期暂未发布，先刊已核实内容，晚间继续核对。",
+      "美联储加息，液相电子再碰撞进入阿秒测量",
+      "本期收录原站同日四个栏目，并提供 PEEM 与钙钛矿研究选读。",
       "fed-dec",
+      "o1",
       "module-car"
     ],
     "signals": [
       {
-        "title": "政策利率上调",
-        "text": "美联储上调目标区间 0.25 个百分点。",
+        "title": "企业智能体向协作治理走",
+        "text": "分析：Google扩大工作入口，Anthropic展示多智能体协调失灵；部署规模越大，权限和规则越重要。",
         "refs": [
-          "fed-dec"
+          "google-agent",
+          "ai2"
+        ]
+      },
+      {
+        "title": "存储现货下跌不等于高端芯片宽松",
+        "text": "分析：NAND现货抛售与先进制程许可风险同时存在，不宜把半导体看成单一景气周期。",
+        "refs": [
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "title": "加息后的平盘隐藏高波动",
+        "text": "分析：美联储上调利率与远期预测，美股盘中大跌后回升，下一步需验证通胀和利率预期。",
+        "refs": [
+          "fed-dec",
+          "f2"
         ]
       }
     ],
     "trends": [
       {
-        "title": "叠层模组面积扩大",
-        "basis": "研究报告了 4758.32 cm² 模组的认证结果。",
-        "counter": "不同电池结构和面积的效率不能直接等同。",
-        "watch": "观察批次一致性、可靠性和户外运行。",
+        "title": "多模型工作入口之争",
+        "basis": "Google将Gemini agent嵌入Workspace并提供其他模型选项。",
+        "counter": "权限、价格或用户信任限制跨模型使用。",
+        "watch": "观察实际开放范围和企业采用率。",
         "refs": [
-          "module-car"
+          "google-agent",
+          "ai2"
+        ]
+      },
+      {
+        "title": "芯片供应链分层",
+        "basis": "Rapidus推进数字孪生，NAND现货跌价，汽车芯片许可受阻。",
+        "counter": "审批进展或终端需求变化缓解局部压力。",
+        "watch": "看实际出货、现货库存与良率。",
+        "refs": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "title": "利率路径与资产波动",
+        "basis": "美联储加息及2027年中位预测上移，股市收盘接近平盘。",
+        "counter": "后续通胀下行使政策预期缓和。",
+        "watch": "跟踪通胀、收益率及股市广度。",
+        "refs": [
+          "fed-dec",
+          "f2",
+          "f3"
+        ]
+      },
+      {
+        "title": "超快测量从孤立材料走向复杂环境",
+        "basis": "液相阿秒干涉与TaTe₂时间分辨谱分别拓展测量对象和解释方法。",
+        "counter": "模型假设或实验条件限制可移植性。",
+        "watch": "关注独立复现及其他溶液和材料体系。",
+        "refs": [
+          "o1",
+          "o3"
         ]
       }
     ],
-    "disclaimer": "原站当期暂未发布，本站已核实内容先行刊登。"
+    "disclaimer": "新闻选题参考 Showinway 同期简报，研究选读注明期刊与日期。分析为编者判断。",
+    "showinway": true
   }
 };
