@@ -3562,6 +3562,109 @@ const issues = {
         "短波红外"
       ]
     }
+  ],
+  "2026-12-10": [
+    {
+      "id": "fed-dec",
+      "section": "fin",
+      "title": "美联储将联邦基金利率目标上调至 4%—4.25%",
+      "fact": "美联储 12 月 9 日宣布上调联邦基金利率目标区间 0.25 个百分点，调整后的区间为 4%—4.25%。",
+      "analysis": "后续需要观察政策声明、经济预测与市场利率对本次决定的反应。",
+      "source": "美联储",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "date": "2026-12-09",
+      "reported": "美国 12 月 9 日声明",
+      "rank": 1,
+      "tags": [
+        "货币政策"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "google-agent",
+      "section": "ai",
+      "title": "谷歌企业智能体据报可调用其他公司的模型",
+      "fact": "Axios 报道，谷歌面向企业的智能体能够调用 OpenAI 和 Anthropic 的模型。",
+      "analysis": "企业选择此类工具时还需关注不同模型的可用性、数据权限和成本。",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+      "date": "2026-12-09",
+      "reported": "美国 12 月 9 日报道",
+      "rank": 1,
+      "tags": [
+        "企业 AI"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "asml-export",
+      "section": "semi",
+      "title": "荷兰部长赴美讨论芯片设备出口限制",
+      "fact": "美联社报道，荷兰部长前往华盛顿讨论可能进一步限制对中国销售芯片制造设备的美国立法。",
+      "analysis": "政策影响取决于立法最终文本和具体执行范围。",
+      "source": "美联社",
+      "url": "https://apnews.com/article/d0054b543e6cc7ce79021e20a7278af8",
+      "date": "2026-12-09",
+      "reported": "2026 年 12 月 9 日报道",
+      "rank": 1,
+      "tags": [
+        "芯片设备"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "module-car",
+      "section": "solar",
+      "topic": "devices",
+      "title": "面向汽车光伏的大面积钙钛矿／硅叠层模组",
+      "fact": "研究报告 4758.32 cm² 钙钛矿／硅叠层模组获得 28.01% 认证效率和 133.26 W 输出。文中还报告了不同面积的认证单电池结果。",
+      "analysis": "模组面积和输出功率需与小面积电池的效率分别比较。论文于 12 月 9 日在线发表，为实验研究。",
+      "source": "Nature",
+      "url": "https://doi.org/10.1038/s41586-026-11296-8",
+      "date": "2026-12-09",
+      "rank": 1,
+      "tags": [
+        "实验研究",
+        "大面积模组",
+        "叠层"
+      ]
+    },
+    {
+      "id": "module-vehicle",
+      "section": "solar",
+      "topic": "devices",
+      "title": "两端钙钛矿／硅叠层模组的建筑与车辆应用",
+      "fact": "研究介绍两端钙钛矿／硅叠层电池与模组，报告 1.02 cm² 有效面积电池独立测量效率 32.6%，以及实验室测得的 59.2 W 模组输出。",
+      "analysis": "电池效率与模组功率对应不同面积和测量口径。论文于 2026 年 4 月发表。",
+      "source": "Japanese Journal of Applied Physics",
+      "url": "https://doi.org/10.35848/1347-4065/ae5303",
+      "date": "2026-04-09",
+      "rank": 2,
+      "tags": [
+        "实验研究",
+        "模组",
+        "叠层"
+      ]
+    },
+    {
+      "id": "space-review",
+      "section": "solar",
+      "topic": "space",
+      "title": "综述钙钛矿太阳能电池在空间应用中的材料与挑战",
+      "fact": "这篇综述讨论钙钛矿电池的空间应用潜力及辐照、稳定性和器件工程方面的问题。",
+      "analysis": "综述汇总已有研究，空间辐照结果应逐项对照粒子能量、注量和样品条件。",
+      "source": "Sustainable Energy & Fuels",
+      "url": "https://doi.org/10.1039/d6se00770h",
+      "date": "2026-08-25",
+      "rank": 1,
+      "tags": [
+        "综述",
+        "太空光伏"
+      ]
+    }
   ]
 };
 
@@ -4614,5 +4717,71 @@ const editions = {
       }
     ],
     "disclaimer": "新闻选题参考 Showinway 同期简报，研究选读注明期刊与日期。分析为编者判断。"
+  },
+  "2026-12-10": {
+    "cutoff": "08:57",
+    "tzLabel": "北京时间（UTC+8）",
+    "referencePending": true,
+    "sectors": [
+      {
+        "id": "ai",
+        "num": "01",
+        "name": "AI 发展",
+        "en": "AI DEVELOPMENT",
+        "core": "跟进企业智能体的模型接入。"
+      },
+      {
+        "id": "semi",
+        "num": "02",
+        "name": "半导体",
+        "en": "SEMICONDUCTORS",
+        "core": "关注芯片制造设备的出口政策讨论。"
+      },
+      {
+        "id": "fin",
+        "num": "03",
+        "name": "世界金融市场",
+        "en": "GLOBAL MARKETS",
+        "core": "美联储上调利率目标区间。"
+      },
+      {
+        "id": "opt",
+        "num": "04",
+        "name": "超快光学",
+        "en": "ULTRAFAST OPTICS",
+        "core": "当期选题等待原站发布后补充。"
+      }
+    ],
+    "researchNotes": {
+      "peem": "本期 PEEM 文献仍在检索，核实后补充。",
+      "solar": "本期关注空间光伏综述与钙钛矿／硅大面积叠层模组。"
+    },
+    "cover": [
+      "美联储议息与大面积钙钛矿叠层模组",
+      "原站当期暂未发布，先刊已核实内容，晚间继续核对。",
+      "fed-dec",
+      "module-car"
+    ],
+    "signals": [
+      {
+        "title": "政策利率上调",
+        "text": "美联储上调目标区间 0.25 个百分点。",
+        "refs": [
+          "fed-dec"
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "title": "叠层模组面积扩大",
+        "basis": "研究报告了 4758.32 cm² 模组的认证结果。",
+        "counter": "不同电池结构和面积的效率不能直接等同。",
+        "watch": "观察批次一致性、可靠性和户外运行。",
+        "refs": [
+          "module-car"
+        ]
+      }
+    ],
+    "disclaimer": "原站当期暂未发布，本站已核实内容先行刊登。"
   }
 };
