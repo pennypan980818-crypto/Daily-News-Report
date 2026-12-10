@@ -3664,6 +3664,87 @@ const issues = {
         "综述",
         "太空光伏"
       ]
+    },
+    {
+      "id": "peem-interferometer",
+      "section": "peem",
+      "title": "用偏振可控干涉仪开展时间分辨 PEEM",
+      "fact": "研究将相位稳定的马赫–曾德尔干涉仪用于泵浦–探测 PEEM，并独立控制两束光的偏振。团队利用表面等离激元波包追踪时间稳定性，演示重建等离激元涡旋的电场矢量。",
+      "analysis": "这是仪器实验。偏振变化带来的延迟偏差通过光谱干涉校准；论文于 2025 年 10 月在线发表。",
+      "source": "Ultramicroscopy",
+      "url": "https://doi.org/10.1016/j.ultramic.2025.114248",
+      "date": "2025-10-05",
+      "rank": 1,
+      "tags": [
+        "仪器研究",
+        "时间分辨 PEEM",
+        "偏振"
+      ]
+    },
+    {
+      "id": "peem-mote",
+      "section": "peem",
+      "title": "室温时间分辨 PEEM 观察双层 MoTe₂ 边缘态",
+      "fact": "研究使用时间分辨 PEEM 对室温双层 1T′-MoTe₂ 的载流子动力学成像，比较边缘与主体区域的响应。",
+      "analysis": "这是纳米尺度实验研究，测得寿命的解释需要结合材料层数与边缘区域的空间分辨能力。论文于 2026 年 1 月在线发表。",
+      "source": "Nano Letters",
+      "url": "https://doi.org/10.1021/acs.nanolett.5c06018",
+      "date": "2026-01-23",
+      "rank": 2,
+      "tags": [
+        "实验研究",
+        "TR-PEEM",
+        "二维材料"
+      ]
+    },
+    {
+      "id": "peem-lens",
+      "section": "peem",
+      "title": "多模式物镜在动量显微与 XPEEM 中的实验性能",
+      "fact": "研究在高次谐波极紫外及同步辐射软、硬 X 射线条件下测试新型多模式物镜。飞行时间 XPEEM 模式下，论文报告原始数据空间分辨率约 250 nm，经数据处理后优于 100 nm。",
+      "analysis": "原始与处理后的分辨率应分别报告。该文为仪器实验研究。",
+      "source": "Review of Scientific Instruments",
+      "url": "https://doi.org/10.1063/5.0311293",
+      "date": "2026-03-05",
+      "rank": 3,
+      "tags": [
+        "仪器研究",
+        "XPEEM",
+        "动量显微"
+      ]
+    },
+    {
+      "id": "space-review-broad",
+      "section": "solar",
+      "topic": "space",
+      "title": "从空间太阳电池到大规模电站的技术综述",
+      "fact": "综述比较硅、Ⅲ–Ⅴ族、多种薄膜及钙钛矿空间光伏技术，并讨论辐照、轻质模组与部署等系统问题。",
+      "analysis": "论文属于综述，包含系统设计讨论。具体辐照耐受性应回到其引用的器件实验核对条件。",
+      "source": "Green Carbon",
+      "url": "https://doi.org/10.1016/j.greenca.2026.08.002",
+      "date": "2026-08-20",
+      "rank": 2,
+      "tags": [
+        "综述",
+        "太空光伏"
+      ]
+    },
+    {
+      "id": "solar-organic",
+      "section": "solar",
+      "topic": "devices",
+      "title": "均匀结晶和抑制卤素偏析用于钙钛矿／有机叠层",
+      "fact": "研究通过调控宽带隙钙钛矿结晶和卤素相稳定性，改善钙钛矿／有机叠层太阳电池。",
+      "analysis": "这是实验研究，宽带隙前电池在光照下的相稳定性是比较长期性能的重要条件。",
+      "source": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-026-78267-5",
+      "date": "2026-10-01",
+      "rank": 3,
+      "tags": [
+        "实验研究",
+        "叠层",
+        "钙钛矿／有机"
+      ]
     }
   ]
 };
@@ -4719,7 +4800,7 @@ const editions = {
     "disclaimer": "新闻选题参考 Showinway 同期简报，研究选读注明期刊与日期。分析为编者判断。"
   },
   "2026-12-10": {
-    "cutoff": "08:57",
+    "cutoff": "09:00",
     "tzLabel": "北京时间（UTC+8）",
     "referencePending": true,
     "sectors": [
@@ -4753,8 +4834,8 @@ const editions = {
       }
     ],
     "researchNotes": {
-      "peem": "本期 PEEM 文献仍在检索，核实后补充。",
-      "solar": "本期关注空间光伏综述与钙钛矿／硅大面积叠层模组。"
+      "peem": "本期选读偏振干涉仪、二维材料动力学和 XPEEM 多模式物镜。论文发表时间为 2025 年 10 月至 2026 年 3 月。",
+      "solar": "空间光伏收录两篇综述。器件与模组收录大面积钙钛矿／硅和钙钛矿／有机叠层研究。"
     },
     "cover": [
       "美联储议息与大面积钙钛矿叠层模组",
