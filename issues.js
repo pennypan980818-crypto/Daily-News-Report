@@ -4021,6 +4021,189 @@ const issues = {
       "opinions": [],
       "moreSources": []
     }
+  ],
+  "2026-12-11": [
+    {
+      "id": "nv-hearing",
+      "section": "semi",
+      "title": "黄仁勋提出防止 AI 芯片转移的方案",
+      "fact": "据 Axios 报道，英伟达首席执行官黄仁勋 12 月 10 日向美国众议院情报委员会说明防止芯片转移的方案，提议以租赁完整计算系统并保留所有权的方式加强管理。",
+      "analysis": "方案能否实施取决于监管要求、客户安排和系统追踪方式。",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion",
+      "date": "2026-12-10",
+      "reported": "美国 12 月 10 日报道",
+      "rank": 1,
+      "tags": [
+        "AI 芯片"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "stock-selloff",
+      "section": "fin",
+      "title": "美股收低，标普 500 下跌 2.9%",
+      "fact": "美联社报道，美国 12 月 10 日交易中标普 500 下跌 2.9%，道指下跌约 1500 点。美联储此前加息，并公布对未来利率路径的预测。",
+      "analysis": "单日股指变化受到多种因素影响。后续可观察通胀数据、利率预期和市场广度。",
+      "source": "美联社",
+      "url": "https://apnews.com/article/2a6a615c765132b891b83eb692974919",
+      "date": "2026-12-10",
+      "reported": "美国 12 月 10 日交易日",
+      "rank": 1,
+      "tags": [
+        "美股"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "peem-vortex",
+      "section": "peem",
+      "title": "干涉时间分辨 PEEM 成像片上等离激元涡旋",
+      "fact": "研究团队通过干涉时间分辨 PEEM 直接成像片上合成的时空等离激元涡旋，并展示涡旋数量和位置控制。",
+      "analysis": "这是实验研究，结合空间分辨图像与延迟扫描追踪近场演化。论文于 2026 年 6 月在线发表。",
+      "source": "Physical Review Letters",
+      "url": "https://doi.org/10.1103/db9j-jc1k",
+      "date": "2026-06-26",
+      "rank": 1,
+      "tags": [
+        "实验研究",
+        "TR-PEEM",
+        "等离激元"
+      ]
+    },
+    {
+      "id": "peem-moocl",
+      "section": "peem",
+      "title": "时间分辨 PEEM 追踪 MoOCl₂ 各向异性近场",
+      "fact": "研究以时间分辨 PEEM 直接观察 MoOCl₂ 薄片中长程各向异性等离激元极化激元的空间传播。论文报告激光脉宽约 30 fs。",
+      "analysis": "这是实验研究。论文在分析传播时主要采用时间零点之后至少 30 fs 的延迟，以减少泵浦探测脉冲重叠的影响。",
+      "source": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-026-70565-2",
+      "date": "2026-03-13",
+      "rank": 2,
+      "tags": [
+        "实验研究",
+        "TR-PEEM",
+        "近场"
+      ]
+    },
+    {
+      "id": "peem-nearfield",
+      "section": "peem",
+      "title": "弱扰动超限近场成像中的 PEEM 方法",
+      "fact": "文章讨论利用高空间分辨率 PEEM 表征耦合纳米线间超限缝隙模式，以及从光电子图像获得近场信息的思路。",
+      "analysis": "这是一篇研究评述，介绍既有实验及潜在方法方向。",
+      "source": "Light: Science & Applications",
+      "url": "https://doi.org/10.1038/s41377-025-02110-7",
+      "date": "2026-01-03",
+      "rank": 3,
+      "tags": [
+        "研究评述",
+        "PEEM",
+        "光学近场"
+      ]
+    },
+    {
+      "id": "space-proton-review",
+      "section": "solar",
+      "topic": "space",
+      "title": "空间应用中质子辐照对单结钙钛矿电池的影响",
+      "fact": "综述汇集质子辐照实验与模拟结果，讨论单结钙钛矿太阳电池不同器件层对空间相关辐照的响应。",
+      "analysis": "论文为综述，不同研究的质子能量、注量、封装和恢复条件需要分别核对。",
+      "source": "Solar Energy Materials and Solar Cells",
+      "url": "https://doi.org/10.1016/j.solmat.2025.114015",
+      "date": "2025-10-21",
+      "rank": 1,
+      "tags": [
+        "综述",
+        "质子辐照",
+        "太空光伏"
+      ]
+    },
+    {
+      "id": "space-array-review",
+      "section": "solar",
+      "topic": "space",
+      "title": "从完整叠层和阵列角度评估空间光伏",
+      "fact": "综述评估钙钛矿叠层在空间辐照下的器件堆栈与阵列表现，并讨论子电池电流匹配和任务条件。",
+      "analysis": "不同轨道、屏蔽和互连条件会影响阵列输出，评估不能只看吸收层的辐照表现。",
+      "source": "Photovoltaics",
+      "url": "https://doi.org/10.3390/photovoltaics1010002",
+      "date": "2026-10-09",
+      "rank": 2,
+      "tags": [
+        "综述",
+        "太空光伏",
+        "叠层"
+      ]
+    },
+    {
+      "id": "space-cspbi-model",
+      "section": "solar",
+      "topic": "space",
+      "title": "多物理场模型研究质子作用下的 CsPbI₃ 电池",
+      "fact": "研究建立多物理场框架，分析质子束与 CsPbI₃ 钙钛矿光伏器件的相互作用。",
+      "analysis": "论文以模拟分析为主，结果需要结合采用的辐照输入与器件参数阅读。",
+      "source": "Renewable Energy",
+      "url": "https://doi.org/10.1016/j.renene.2025.124571",
+      "date": "2025-10-04",
+      "rank": 3,
+      "tags": [
+        "模拟研究",
+        "质子辐照",
+        "太空光伏"
+      ]
+    },
+    {
+      "id": "solar-supermolecular",
+      "section": "solar",
+      "topic": "devices",
+      "title": "超分子稳定剂用于钙钛矿／有机叠层",
+      "fact": "研究分析宽带隙钙钛矿子电池在光热应力下的卤素相分离，并探索超分子稳定策略对叠层稳定性的影响。",
+      "analysis": "这是器件实验研究。评估运行寿命需要结合光照、温度和效率保持率的具体测试条件。",
+      "source": "Advanced Materials",
+      "url": "https://doi.org/10.1002/adma.75558",
+      "date": "2026-10-29",
+      "rank": 1,
+      "tags": [
+        "实验研究",
+        "钙钛矿／有机叠层"
+      ]
+    },
+    {
+      "id": "solar-transform",
+      "section": "solar",
+      "topic": "devices",
+      "title": "可光转化稳定剂改善钙钛矿／有机叠层",
+      "fact": "研究探索可光转化稳定剂，以应对宽带隙混合卤素钙钛矿在光照下的卤素组分不均及相分离。",
+      "analysis": "这是叠层器件研究。比较稳定性应对照光照与温度、器件面积以及效率测量口径。",
+      "source": "Nature",
+      "url": "https://doi.org/10.1038/s41586-026-10869-x",
+      "date": "2026-07-13",
+      "rank": 2,
+      "tags": [
+        "实验研究",
+        "钙钛矿／有机叠层"
+      ]
+    },
+    {
+      "id": "solar-dipole",
+      "section": "solar",
+      "topic": "devices",
+      "title": "调控界面层与偶极用于钙钛矿／有机叠层",
+      "fact": "研究通过自组装分子与 BiOCl 界面层调控钙钛矿／有机叠层，报告最高器件效率 28.14%，认证效率 27.84%。",
+      "analysis": "实验器件效率与认证稳态输出应按各自的测试条件比较。",
+      "source": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-026-76786-9",
+      "date": "2026-08-12",
+      "rank": 3,
+      "tags": [
+        "实验研究",
+        "钙钛矿／有机叠层"
+      ]
+    }
   ]
 };
 
@@ -5190,5 +5373,73 @@ const editions = {
     ],
     "disclaimer": "新闻选题参考 Showinway 同期简报，研究选读注明期刊与日期。分析为编者判断。",
     "showinway": true
+  },
+  "2026-12-11": {
+    "cutoff": "09:06",
+    "tzLabel": "北京时间（UTC+8）",
+    "referencePending": true,
+    "sectors": [
+      {
+        "id": "ai",
+        "num": "01",
+        "name": "AI 发展",
+        "en": "AI DEVELOPMENT",
+        "core": "当期选题等待原站发布后补充。"
+      },
+      {
+        "id": "semi",
+        "num": "02",
+        "name": "半导体",
+        "en": "SEMICONDUCTORS",
+        "core": "英伟达提出芯片管理方案。"
+      },
+      {
+        "id": "fin",
+        "num": "03",
+        "name": "世界金融市场",
+        "en": "GLOBAL MARKETS",
+        "core": "美股当日收低。"
+      },
+      {
+        "id": "opt",
+        "num": "04",
+        "name": "超快光学",
+        "en": "ULTRAFAST OPTICS",
+        "core": "当期选题等待原站发布后补充。"
+      }
+    ],
+    "researchNotes": {
+      "peem": "本期三篇选读涉及干涉时间分辨成像、各向异性近场及近场成像评述，在线日期为 2026 年 1 月至 6 月。",
+      "solar": "空间光伏选读包括综述与模拟研究，器件栏目聚焦钙钛矿／有机叠层。部分论文首次在线时间为 2025 年。"
+    },
+    "cover": [
+      "PEEM 观察近场演化，钙钛矿叠层关注界面与稳定性",
+      "原站当期暂未发布，先刊已核实的新闻与研究。",
+      "peem-vortex",
+      "solar-supermolecular",
+      "stock-selloff"
+    ],
+    "signals": [
+      {
+        "title": "空间应用需比较完整器件",
+        "text": "空间叠层评估涉及子电池、互连和轨道条件。",
+        "refs": [
+          "space-array-review"
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "title": "光学近场的时间分辨测量",
+        "basis": "时间分辨 PEEM 为局域场提供空间和时间信息。",
+        "counter": "泵浦探测重叠与时间分辨率限制可解析的动力学。",
+        "watch": "跟踪脉宽、时间零点和空间校准。",
+        "refs": [
+          "peem-moocl",
+          "peem-vortex"
+        ]
+      }
+    ],
+    "disclaimer": "原站当期尚未发布，本期先刊已核实内容，晚间复查。"
   }
 };
