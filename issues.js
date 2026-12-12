@@ -4204,6 +4204,209 @@ const issues = {
         "钙钛矿／有机叠层"
       ]
     }
+  ],
+  "2026-12-12": [
+    {
+      "id": "ai-safeguards",
+      "section": "ai",
+      "title": "美国国会讨论 AI 相关保障措施",
+      "fact": "Axios 报道，两党推动的 AI 保障措施在国会立法过程中遇到阻力。",
+      "analysis": "相关措施是否进入正式立法仍需跟踪委员会及国会进程。",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress",
+      "date": "2026-12-11",
+      "reported": "美国 12 月 11 日报道",
+      "rank": 1,
+      "tags": [
+        "AI 政策"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "market-friday",
+      "section": "fin",
+      "title": "美股在前日大跌后趋稳",
+      "fact": "美联社报道，美国 12 月 11 日市场在前一交易日大幅下跌后趋稳，油价回落与部分 AI 数据中心相关股票止跌为市场提供支撑。",
+      "analysis": "观察后续交易时，应结合指数收盘值、行业涨跌及油价变化。",
+      "source": "美联社",
+      "url": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1",
+      "date": "2026-12-11",
+      "reported": "美国 12 月 11 日交易日",
+      "rank": 1,
+      "tags": [
+        "美股"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "opt-spin",
+      "section": "opt",
+      "title": "研究比较反铁磁序的激光驱动超快自旋动力学",
+      "fact": "中国科学院合肥物质科学研究院供稿介绍，研究团队通过超快激光测量比较不同反铁磁序的自旋动力学。",
+      "analysis": "新闻介绍研究方向，具体时间尺度与材料条件请对照原论文。",
+      "source": "Phys.org／中国科学院",
+      "url": "https://phys.org/news/2026-12-antiferromagnetic-distinct-ultrafast-dynamics-laser.html",
+      "date": "2026-12-11",
+      "reported": "2026 年 12 月 11 日新闻",
+      "rank": 1,
+      "tags": [
+        "超快磁学"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "peem-ferro",
+      "section": "peem",
+      "title": "工作态激光 PEEM 观察铁电器件的极化与击穿对比",
+      "fact": "研究将激光 PEEM 与交流、直流电学表征结合，观察铁电器件中的极化对比和击穿区域。",
+      "analysis": "该仪器研究关注电学工作状态与局域成像的对应关系。论文首次在线日期为 2025 年 8 月。",
+      "source": "Ultramicroscopy",
+      "url": "https://doi.org/10.1016/j.ultramic.2025.114221",
+      "date": "2025-08-11",
+      "rank": 1,
+      "tags": [
+        "仪器研究",
+        "工作态 PEEM",
+        "铁电"
+      ]
+    },
+    {
+      "id": "peem-cuo",
+      "section": "peem",
+      "title": "用 PEEM／LEEM 观察 CuO 薄层对铜表面电子发射的影响",
+      "fact": "研究采用电子发射显微方法，分析 CuO／Cu 表面电子发射。作者区分局部高强度热点与较大范围的发射成分。",
+      "analysis": "这是材料表面实验，局部热点可能涉及表面缺陷与场增强，应结合结构表征判断。",
+      "source": "Plasmonics",
+      "url": "https://doi.org/10.1007/s11468-026-03378-0",
+      "date": "2026-05-28",
+      "rank": 2,
+      "tags": [
+        "实验研究",
+        "PEEM",
+        "表面发射"
+      ]
+    },
+    {
+      "id": "peem-2d-review",
+      "section": "peem",
+      "title": "二维材料中 PEEM 成像与超快载流子动力学",
+      "fact": "研究评述介绍 PEEM 如何表征二维材料的局域电子性质，并以飞秒时间尺度跟踪电子和空穴动力学。",
+      "analysis": "这是研究评述，覆盖静态与时间分辨成像，具体分辨率取决于仪器和测量条件。",
+      "source": "Nature Reviews Physics",
+      "url": "https://doi.org/10.1038/s42254-025-00867-9",
+      "date": "2025-08-11",
+      "rank": 3,
+      "tags": [
+        "研究评述",
+        "二维材料",
+        "PEEM"
+      ]
+    },
+    {
+      "id": "space-proton-model",
+      "section": "solar",
+      "topic": "space",
+      "title": "用动力学模型比较两种钙钛矿器件的质子辐照响应",
+      "fact": "研究利用电流连续性与速率方程，模拟两种钙钛矿电池在质子辐照诱发缺陷下的性能变化。",
+      "analysis": "这是模型研究，结果依赖缺陷生成率和器件参数，需与相应辐照实验比较。",
+      "source": "Journal of Materials Engineering and Performance",
+      "url": "https://doi.org/10.1007/s11665-026-14029-0",
+      "date": "2026-04-30",
+      "rank": 1,
+      "tags": [
+        "模拟研究",
+        "太空光伏",
+        "质子辐照"
+      ]
+    },
+    {
+      "id": "space-tin-model",
+      "section": "solar",
+      "topic": "space",
+      "title": "多尺度模拟无铅锡基钙钛矿在空间辐照下的表现",
+      "fact": "研究使用多尺度模拟分析 MASnI₃ 与 CsSnI₃ 基电池，并采用 SCAPS-1D 分析其光电性质。",
+      "analysis": "论文为模拟研究，材料参数和空间辐照假设会影响所得器件表现。",
+      "source": "Nanoscale",
+      "url": "https://doi.org/10.1039/d5nr03859f",
+      "date": "2026-02-17",
+      "rank": 2,
+      "tags": [
+        "模拟研究",
+        "太空光伏",
+        "锡基钙钛矿"
+      ]
+    },
+    {
+      "id": "space-decay",
+      "section": "solar",
+      "topic": "space",
+      "title": "模型研究空间辐照环境中的钙钛矿电池性能衰减",
+      "fact": "论文对钙钛矿太阳电池在空间相关辐照环境下的性能耐受性进行理论分析。",
+      "analysis": "这是理论研究，对具体器件与任务的预测需结合实际粒子谱、屏蔽和运行条件验证。",
+      "source": "International Journal of Energy and Environmental Engineering",
+      "url": "https://doi.org/10.1007/s44291-026-00194-y",
+      "date": "2026-03-15",
+      "rank": 3,
+      "tags": [
+        "理论研究",
+        "太空光伏",
+        "辐照"
+      ]
+    },
+    {
+      "id": "solar-slot-die",
+      "section": "solar",
+      "topic": "devices",
+      "title": "空气环境狭缝涂布全无机钙钛矿薄膜",
+      "fact": "研究讨论在空气环境下以狭缝涂布制备全无机钙钛矿薄膜，以及干燥、表面处理和器件性能。",
+      "analysis": "实验关注可放大成膜。比较器件表现时需同时给出涂布环境、有效面积与测试条件。",
+      "source": "ACS Applied Materials & Interfaces",
+      "url": "https://doi.org/10.1021/acsami.6c13543",
+      "date": "2026-11-19",
+      "rank": 1,
+      "tags": [
+        "实验研究",
+        "狭缝涂布",
+        "全无机"
+      ]
+    },
+    {
+      "id": "solar-pbi",
+      "section": "solar",
+      "topic": "devices",
+      "title": "调控 PbI₂ 生长改善钙钛矿电池与微型模组",
+      "fact": "研究利用 PbI₂ 均匀生长调节钙钛矿薄膜，比较实验室电池与微型模组的器件表现。",
+      "analysis": "这是器件实验，放大后应分别核对有效面积、互连和稳定性。",
+      "source": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-026-79173-6",
+      "date": "2026-10-31",
+      "rank": 2,
+      "tags": [
+        "实验研究",
+        "单结",
+        "微型模组"
+      ]
+    },
+    {
+      "id": "solar-robot",
+      "section": "solar",
+      "topic": "devices",
+      "title": "自动化平台记录钙钛矿薄膜制备与结晶",
+      "fact": "研究采用环境可控的机器人制膜平台，并结合高分辨率数据采集与机器学习分析钙钛矿薄膜的形成。",
+      "analysis": "该实验方法研究有助于比较加工条件与结晶过程，具体设备能力与材料适用范围需按论文条件评估。",
+      "source": "ACS Nano",
+      "url": "https://doi.org/10.1021/acsnano.6c11386",
+      "date": "2026-10-27",
+      "rank": 3,
+      "tags": [
+        "实验研究",
+        "自动化制膜",
+        "机器学习"
+      ]
+    }
   ]
 };
 
@@ -5441,5 +5644,74 @@ const editions = {
       }
     ],
     "disclaimer": "原站当期尚未发布，本期先刊已核实内容，晚间复查。"
+  },
+  "2026-12-12": {
+    "cutoff": "09:03",
+    "tzLabel": "北京时间（UTC+8）",
+    "referencePending": true,
+    "sectors": [
+      {
+        "id": "ai",
+        "num": "01",
+        "name": "AI 发展",
+        "en": "AI DEVELOPMENT",
+        "core": "跟进 AI 保障措施的立法讨论。"
+      },
+      {
+        "id": "semi",
+        "num": "02",
+        "name": "半导体",
+        "en": "SEMICONDUCTORS",
+        "core": "当期选题等待原站发布后补充。"
+      },
+      {
+        "id": "fin",
+        "num": "03",
+        "name": "世界金融市场",
+        "en": "GLOBAL MARKETS",
+        "core": "美股在前日大幅下跌后趋稳。"
+      },
+      {
+        "id": "opt",
+        "num": "04",
+        "name": "超快光学",
+        "en": "ULTRAFAST OPTICS",
+        "core": "反铁磁序的激光激发动力学受到关注。"
+      }
+    ],
+    "researchNotes": {
+      "peem": "本期选读工作态铁电器件成像、表面电子发射及二维材料 PEEM 评述，部分论文于 2025 年在线。",
+      "solar": "太空光伏本期收录三篇模拟或理论研究；器件与模组关注涂布、成膜及微型模组。"
+    },
+    "cover": [
+      "工作态 PEEM 与钙钛矿薄膜如何关联器件表现？",
+      "原站当期尚未发布，先刊已核实内容。",
+      "peem-ferro",
+      "solar-slot-die",
+      "market-friday"
+    ],
+    "signals": [
+      {
+        "title": "太空光伏需结合粒子条件",
+        "text": "模拟研究依赖辐照谱和缺陷参数，应与具体地面实验对照。",
+        "refs": [
+          "space-proton-model",
+          "space-tin-model"
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "title": "器件放大与成膜控制",
+        "basis": "狭缝涂布和自动化平台都关注薄膜形成。",
+        "counter": "环境波动及面积扩大可能改变薄膜均匀性。",
+        "watch": "对照涂布条件、面积和器件稳定性。",
+        "refs": [
+          "solar-slot-die",
+          "solar-robot"
+        ]
+      }
+    ],
+    "disclaimer": "原站当期暂未发布，已核实内容先行刊登，晚间复查。"
   }
 };
