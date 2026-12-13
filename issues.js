@@ -4410,18 +4410,253 @@ const issues = {
   ],
   "2026-12-13": [
     {
+      "id": "ai1",
+      "showinwayId": "ai1",
+      "section": "ai",
+      "title": "GPT-6.3 Astra 发布，API 增加视频理解能力",
+      "fact": "OpenAI 于 12 月 11 日介绍 GPT-6.3 Astra，展示编程、视觉设计及分析任务，并在 API 中提供视频理解和持续推理功能。",
+      "analysis": "企业可以用同一批实际任务比较新旧版本的完成率、耗时与人工干预次数。",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "date": "2026-12-11",
+      "reported": "2026-12-11（原发布日；无钟点）",
+      "rank": 1,
+      "tags": [
+        "OpenAI"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "ai2",
+      "showinwayId": "ai2",
+      "section": "ai",
+      "title": "Anthropic 调整自动化研发风险评估",
+      "fact": "Anthropic 在 12 月 10 日的报告中把自动化 AI 研发引发灾难性风险的评级从“低”改为“不确定”，认为目前评为中或高仍会夸大风险。",
+      "analysis": "模型失窃的潜在后果是此次调整的原因之一，值得跟踪外部审查如何评估安全措施。",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/responsible-scaling-policy",
+      "date": "2026-12-10",
+      "reported": "2026-12-10（原发布日；无钟点）",
+      "rank": 2,
+      "tags": [
+        "Anthropic"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
       "id": "ai-research-pace",
+      "showinwayId": "ai3",
       "section": "ai",
       "title": "自动化研究加快 AI 模型迭代节奏",
-      "fact": "Axios 根据 OpenAI 与 Anthropic 的模型发布公告统计模型及版本数量，讨论自动化研究与模型更新速度的关系。",
-      "analysis": "模型发布次数与能力进展不是同一指标。评估自动化研究的贡献还需公开实验细节和可复测结果。",
+      "fact": "Axios 梳理 OpenAI 和 Anthropic 公告发现，两家公司发布模型的间隔从数月缩至数周。统计包括同系列的不同档位。",
+      "analysis": "要评估自动化研究究竟节省了多少时间，还需区分新架构发布与同系列扩充。",
       "source": "Axios",
       "url": "https://www.axios.com/2026/12/12/ai-models-pace-pinpoint",
       "date": "2026-12-12",
-      "reported": "2026 年 12 月 12 日报道",
+      "reported": "2026-12-12（原发布日；无钟点）",
+      "rank": 3,
+      "tags": [
+        "Axios"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "s1",
+      "showinwayId": "s1",
+      "section": "semi",
+      "title": "英伟达考虑向区域云服务商出租算力设备",
+      "fact": "TrendForce 转引《金融时报》称，英伟达正考虑让部分区域云厂商租用下一代 AI 系统，以便追踪设备流向。方案尚未确定。",
+      "analysis": "若采用租赁，设备残值风险由谁承担将取决于合同条款。",
+      "source": "Financial Times（经TrendForce News）",
+      "url": "https://www.trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green/",
+      "date": "2026-12-11",
+      "reported": "2026-12-11（原发布日；无钟点）",
       "rank": 1,
       "tags": [
-        "AI 研究"
+        "Financial Times（经TrendForce News）"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "s2",
+      "showinwayId": "s2",
+      "section": "semi",
+      "title": "美国 ITC 对存储芯片及下游产品立案",
+      "fact": "美国国际贸易委员会于 12 月 8 日启动 337 调查，涉及 DRAM、NAND 及采用这些芯片的产品，涉及企业包括金士顿和联想。",
+      "analysis": "立案阶段尚无侵权裁定，后续要看初裁涉及哪些型号及是否发布排除令。",
+      "source": "美国国际贸易委员会",
+      "url": "https://www.usitc.gov/secretary/fed_reg_notices/337/337_1529_notice12082026sgl.pdf",
+      "date": "2026-12-11",
+      "reported": "2026-12-11（原发布日；无钟点）",
+      "rank": 2,
+      "tags": [
+        "美国国际贸易委员会"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "s3",
+      "showinwayId": "s3",
+      "section": "semi",
+      "title": "闪迪预计明年消费级 NAND 需求难增长",
+      "fact": "据 TrendForce 报道，闪迪管理层在 12 月 10 日表示，近两三个月消费设备需求低于预期，预计 2027 年消费级 NAND 的比特需求持平或小幅收缩。",
+      "analysis": "渠道库存消化速度将影响一季度采购，这一预测仅覆盖消费市场。",
+      "source": "SanDisk（经TrendForce News）",
+      "url": "https://www.trendforce.com/news/2026/12/11/news-sandisk-flags-softer-consumer-demand-over-past-2-3-months-sees-flat-to-slightly-lower-bit-demand-in-2027/",
+      "date": "2026-12-11",
+      "reported": "2026-12-11（原发布日；无钟点）",
+      "rank": 3,
+      "tags": [
+        "SanDisk（经TrendForce News）"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "s4",
+      "showinwayId": "s4",
+      "section": "semi",
+      "title": "英特尔槟城 PG18 厂拟于 1 月启用",
+      "fact": "据 TrendForce 报道，英特尔马来西亚槟城先进封装基地接近竣工，PG18 计划于 2027 年 1 月启用，首个 EMIB-T 客户项目已流片。",
+      "analysis": "从流片到批量交付还有验证环节，实际供给取决于良率及产能爬坡。",
+      "source": "Intel（经TrendForce News）",
+      "url": "https://www.trendforce.com/news/2026/12/11/news-intel-sets-january-opening-for-penang-plant-inside-its-global-advanced-packaging-push/",
+      "date": "2026-12-11",
+      "reported": "2026-12-11（原发布日；无钟点）",
+      "rank": 4,
+      "tags": [
+        "Intel（经TrendForce News）"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "f1",
+      "showinwayId": "f1",
+      "section": "fin",
+      "title": "标普周五回升，全周仍跌约 3.2%",
+      "fact": "据美联社，12 月 11 日纳指涨约 1.1%，标普 500 涨约 0.3%，道指跌约 0.3%。标普当周累计下跌约 3.2%。",
+      "analysis": "三大指数走势分化，观察反弹能否从科技股扩展到更多行业。",
+      "source": "美联社",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1",
+      "date": "2026-12-12",
+      "reported": "2026-12-12（原发布日；无钟点）",
+      "rank": 1,
+      "tags": [
+        "美联社"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "f2",
+      "showinwayId": "f2",
+      "section": "fin",
+      "title": "布伦特跌至 84.77 美元，美国航空股上扬",
+      "fact": "美联社报道，12 月 11 日布伦特原油每桶价格下跌约 6%，收至 84.77 美元。美联航和美国航空股价分别上涨 10.8% 和 9.3%。",
+      "analysis": "原油降价能在多大程度上降低实际成本，取决于航油价格和各公司的套期保值安排。",
+      "source": "美联社",
+      "url": "https://apnews.com/article/stocks-markets-inflation-nvidia-oil-rates-c7c4583ff8491399ed73805531756146",
+      "date": "2026-12-12",
+      "reported": "2026-12-12（原发布日；无钟点）",
+      "rank": 2,
+      "tags": [
+        "美联社"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "f3",
+      "showinwayId": "f3",
+      "section": "fin",
+      "title": "美元与美债收益率回落，金价反弹",
+      "fact": "路透社报道，12 月 11 日 19:03 UTC，现货金报每盎司约 3726.90 美元。美元和美债收益率下行之际，黄金收复部分失地，当时预计全周仍跌约 1.7%。",
+      "analysis": "判断反弹能否持续，可以结合下周通胀数据与实际利率变化。",
+      "source": "Reuters（经MarketScreener）",
+      "url": "https://in.marketscreener.com/news/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss-ce7850d8d08af220",
+      "date": "2026-12-12",
+      "reported": "2026-12-12（原发布日；无钟点）",
+      "rank": 3,
+      "tags": [
+        "Reuters（经MarketScreener）"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "f4",
+      "showinwayId": "f4",
+      "section": "fin",
+      "title": "比特币会否连跌十周仍待收盘确认",
+      "fact": "据 CoinDesk 12 月 11 日报道，比特币已连跌九周。若 13 日周线收在 46492 美元以下，跌势将延续至第十周。",
+      "analysis": "截至截稿，周线尚未收盘，盘中价格只能用于跟踪这一条件。",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
+      "date": "2026-12-11",
+      "reported": "2026-12-11（原发布日；无钟点）",
+      "rank": 4,
+      "tags": [
+        "CoinDesk"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "o1",
+      "showinwayId": "o1",
+      "section": "opt",
+      "title": "飞秒激光以千赫兹帧率记录湍流混合",
+      "fact": "据 Applied Optics 12 月 11 日预刊摘要，研究人员用飞秒光学参量放大器激发氙的双光子荧光，以 1 kHz 重复频率逐脉冲成像，测量湍流射流中的混合分数。",
+      "analysis": "飞秒指激发脉宽，连续两帧间隔为 1 毫秒。可分辨的流动变化还取决于采样频率。",
+      "source": "Applied Optics预刊",
+      "url": "https://opg.optica.org/ao/upcoming_pdf.cfm?id=610728",
+      "date": "2026-12-11",
+      "reported": "2026-12-11（原发布日；无钟点）",
+      "rank": 1,
+      "tags": [
+        "Applied Optics预刊"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "o2",
+      "showinwayId": "o2",
+      "section": "opt",
+      "title": "局部扰动如何改变光子时间晶体的动量带隙",
+      "fact": "Photonics Research 12 月 11 日预刊摘要介绍了一项理论研究。模型预测，非线性光子时间晶体受到局部扰动后，动量带隙可能短暂地呈现呼吸式变化。",
+      "analysis": "实验验证需区分扰动触发的带隙演化和调制噪声。",
+      "source": "Photonics Research预刊",
+      "url": "https://opg.optica.org/prj/upcoming_pdf.cfm?id=609453",
+      "date": "2026-12-11",
+      "reported": "2026-12-11（原发布日；无钟点）",
+      "rank": 2,
+      "tags": [
+        "Photonics Research预刊"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "o3",
+      "showinwayId": "o3",
+      "section": "opt",
+      "title": "腔内锁模产生 2 微米飞秒光学涡旋",
+      "fact": "近期补录。Photonics Research 12 月 8 日预刊摘要报告，研究人员结合非共线泵浦与环形泵浦，在锁模腔内获得脉宽小于 200 fs 的 2 微米波段涡旋光。",
+      "analysis": "与腔外转换方案比较时，可在相同输出功率下测量模式纯度与长期稳定性。",
+      "source": "Photonics Research预刊",
+      "url": "https://opg.optica.org/prj/upcoming_pdf.cfm?id=619380",
+      "date": "2026-12-08",
+      "reported": "2026-12-08（原发布日；无钟点）",
+      "rank": 3,
+      "tags": [
+        "Photonics Research预刊"
       ],
       "opinions": [],
       "moreSources": []
@@ -5884,37 +6119,36 @@ const editions = {
     "disclaimer": "原站当期暂未发布，已核实内容先行刊登，晚间复查。"
   },
   "2026-12-13": {
-    "cutoff": "09:01",
+    "cutoff": "17:58",
     "tzLabel": "北京时间（UTC+8）",
-    "referencePending": true,
     "sectors": [
       {
         "id": "ai",
         "num": "01",
         "name": "AI 发展",
         "en": "AI DEVELOPMENT",
-        "core": "关注自动化研究与模型开发节奏。"
+        "core": "模型发布加速，自动化研发的安全评估也在变化。"
       },
       {
         "id": "semi",
         "num": "02",
         "name": "半导体",
         "en": "SEMICONDUCTORS",
-        "core": "当期选题等待原站发布后补充。"
+        "core": "区域云设备租赁、封装扩产与消费存储需求出现不同走向。"
       },
       {
         "id": "fin",
         "num": "03",
         "name": "世界金融市场",
         "en": "GLOBAL MARKETS",
-        "core": "当期选题等待原站发布后补充。"
+        "core": "周五油价回落，航空股走强，标普全周仍下跌。"
       },
       {
         "id": "opt",
         "num": "04",
         "name": "超快光学",
         "en": "ULTRAFAST OPTICS",
-        "core": "当期选题等待原站发布后补充。"
+        "core": "从氙荧光流场成像到时间晶体理论与腔内涡旋光源。"
       }
     ],
     "researchNotes": {
@@ -5922,13 +6156,40 @@ const editions = {
       "solar": "太空光伏选读涵盖质子防护实验与轨道环境模拟；器件栏目关注结晶、界面和叠层。"
     },
     "cover": [
-      "用 PEEM 看磁畴，比较钙钛矿电池的辐照与界面稳定性",
-      "原站当期尚未发布，先刊已核实内容。",
+      "模型迭代提速，飞秒成像捕捉湍流混合",
+      "本期还关注存储需求、原油与航空股，以及 PEEM 磁成像和钙钛矿光伏的辐照防护。",
+      "ai-research-pace",
+      "o1",
       "peem-dark",
-      "space-barrier",
-      "solar-phase"
+      "space-barrier"
     ],
     "signals": [
+      {
+        "text": "Astra 扩展了视频处理能力，Anthropic 则调整风险评级。部署前需同时复测任务效果和安全边界。",
+        "refs": [
+          "ai1",
+          "ai2"
+        ],
+        "title": "模型更新带来新的验收问题"
+      },
+      {
+        "text": "出租算力设备可能延长回款周期，封装扩产需要先行投入，消费存储厂商则需控制库存。",
+        "refs": [
+          "s1",
+          "s3",
+          "s4"
+        ],
+        "title": "芯片企业面临不同的资金需求"
+      },
+      {
+        "text": "周五航空股受益于燃料成本下降预期，但标普和黄金的周度表现仍偏弱。",
+        "refs": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "title": "油价下跌提振航空股"
+      },
       {
         "title": "空间器件的辐照防护需要分辨作用机制",
         "text": "质子屏蔽和辐照后阻隔层防挥发作用发生在不同环节。",
@@ -5940,6 +6201,57 @@ const editions = {
     ],
     "trends": [
       {
+        "title": "企业如何跟上模型更新",
+        "basis": "新版本扩展应用范围，安全评估也随之调整。",
+        "refs": [
+          "ai1",
+          "ai2"
+        ],
+        "counter": "客户若延后迁移，频繁发布未必带来收入增长。",
+        "watch": "关注迁移率、客户复测和风险报告。"
+      },
+      {
+        "title": "算力设备的所有权可能变化",
+        "basis": "英伟达研究租赁模式，英特尔推进封装产能建设。",
+        "refs": [
+          "s1",
+          "s4"
+        ],
+        "counter": "租赁若仅面向少数客户，采购仍将占主导。",
+        "watch": "核对合同、出口许可和封装交付量。"
+      },
+      {
+        "title": "存储市场需分开看需求与专利风险",
+        "basis": "消费级 NAND 增长承压，部分存储产品又进入专利调查程序。",
+        "refs": [
+          "s2",
+          "s3"
+        ],
+        "counter": "企业客户订单可能弥补消费端缺口。",
+        "watch": "跟踪库存、季度合约价和调查范围。"
+      },
+      {
+        "title": "收益率变化影响不同资产",
+        "basis": "股市和黄金周五回升，比特币仍有延续周跌势的可能。",
+        "refs": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "counter": "若美债收益率继续下降，市场风险偏好可能回升。",
+        "watch": "比较周线收盘、通胀读数与美债走势。"
+      },
+      {
+        "title": "超快光学研究动态过程",
+        "basis": "氙荧光实验逐帧记录混合过程，时间晶体模型预测扰动后的瞬态响应。",
+        "refs": [
+          "o1",
+          "o2"
+        ],
+        "counter": "前者仅据公开摘要，后者仍待实验检验。",
+        "watch": "关注全文数据、独立复现与噪声影响。"
+      },
+      {
         "title": "从磁对比图像到材料解释",
         "basis": "紫外 PEEM 和同步辐射 XAS-PEEM 分别提供磁对比和能量选择。",
         "counter": "成像条件与材料的磁各向异性会改变图像反差。",
@@ -5950,6 +6262,7 @@ const editions = {
         ]
       }
     ],
-    "disclaimer": "原站当期暂未发布，已核实内容先行刊登，晚间复查。"
+    "disclaimer": "新闻选题及来源参考 Showinway 12 月 13 日简报。超快光学依据预刊公开摘要，研究选读标注实际发表日期。分析为编者判断。",
+    "showinway": true
   }
 };
