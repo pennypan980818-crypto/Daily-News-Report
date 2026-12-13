@@ -4407,6 +4407,175 @@ const issues = {
         "机器学习"
       ]
     }
+  ],
+  "2026-12-13": [
+    {
+      "id": "ai-research-pace",
+      "section": "ai",
+      "title": "自动化研究加快 AI 模型迭代节奏",
+      "fact": "Axios 根据 OpenAI 与 Anthropic 的模型发布公告统计模型及版本数量，讨论自动化研究与模型更新速度的关系。",
+      "analysis": "模型发布次数与能力进展不是同一指标。评估自动化研究的贡献还需公开实验细节和可复测结果。",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/12/ai-models-pace-pinpoint",
+      "date": "2026-12-12",
+      "reported": "2026 年 12 月 12 日报道",
+      "rank": 1,
+      "tags": [
+        "AI 研究"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "peem-dark",
+      "section": "peem",
+      "title": "暗场紫外 PEEM 增强铁表面的磁圆二色性对比",
+      "fact": "研究将暗场 PEEM 用于阈值光电子发射，在 Fe(001) 表面得到约一个数量级的磁圆二色性对比增强。",
+      "analysis": "这是实验研究，采用紫外激发与暗场成像。论文讨论这一方法用于未来飞秒激光成像的潜力。",
+      "source": "Physical Review B",
+      "url": "https://doi.org/10.1103/klc4-lk7g",
+      "date": "2025-08-04",
+      "rank": 1,
+      "tags": [
+        "实验研究",
+        "暗场 PEEM",
+        "磁圆二色性"
+      ]
+    },
+    {
+      "id": "peem-ssrf",
+      "section": "peem",
+      "title": "上海同步辐射装置的能量同步 XAS-PEEM",
+      "fact": "研究在铁吸收边附近以 0.2 eV 步长扫描 Ni₈₀Fe₂₀ 纳米圆盘，并结合 PEEM 图像与局域 X 射线吸收谱观察磁畴。",
+      "analysis": "这是仪器与方法研究。不同光子能量下的磁对比应结合局域吸收谱和偏振条件解读。",
+      "source": "Journal of Synchrotron Radiation",
+      "url": "https://doi.org/10.1107/S1600577525007519",
+      "date": "2025-09-10",
+      "rank": 2,
+      "tags": [
+        "仪器研究",
+        "XAS-PEEM",
+        "磁畴"
+      ]
+    },
+    {
+      "id": "peem-fgt",
+      "section": "peem",
+      "title": "XMCD-PEEM 显示 Fe₅₋ₓGeTe₂ 薄片内磁各向异性差异",
+      "fact": "研究在 110 K 对氮化硼保护的 Fe₅₋ₓGeTe₂ 薄片进行 XMCD-PEEM 成像，观察到面外磁化占主导与面内分量占主导的不同区域。",
+      "analysis": "这是实验研究。作者讨论局域化学不均匀性可能导致磁各向异性变化。",
+      "source": "ACS Nano",
+      "url": "https://doi.org/10.1021/acsnano.5c07836",
+      "date": "2025-07-07",
+      "rank": 3,
+      "tags": [
+        "实验研究",
+        "XMCD-PEEM",
+        "磁畴"
+      ]
+    },
+    {
+      "id": "space-barrier",
+      "section": "solar",
+      "topic": "space",
+      "title": "阻隔层减缓质子辐照后钙钛矿器件的挥发损失",
+      "fact": "研究讨论在质子照射损伤后使用阻隔层抑制钙钛矿有机组分逸出，以改善器件恢复和稳定性。",
+      "analysis": "这是空间辐照相关研究。屏障对不同质子能量的作用与其防止挥发的作用需要分别评价。",
+      "source": "ACS Energy Letters",
+      "url": "https://doi.org/10.1021/acsenergylett.6c00885",
+      "date": "2026-07-30",
+      "rank": 1,
+      "tags": [
+        "研究论文",
+        "太空光伏",
+        "质子辐照"
+      ]
+    },
+    {
+      "id": "space-mitigation",
+      "section": "solar",
+      "topic": "space",
+      "title": "验证质子非电离损伤并比较防护层",
+      "fact": "研究通过质子辐照和结构表征检验钙钛矿太阳电池的非电离损伤，并讨论 Parylene-C 涂层的防护作用。",
+      "analysis": "论文比较不同涂层厚度，质子穿透深度与涂层厚度共同影响防护效果。",
+      "source": "Advanced Energy Materials",
+      "url": "https://doi.org/10.1002/aenm.71207",
+      "date": "2026-06-17",
+      "rank": 2,
+      "tags": [
+        "研究论文",
+        "太空光伏",
+        "质子辐照"
+      ]
+    },
+    {
+      "id": "space-2d",
+      "section": "solar",
+      "topic": "space",
+      "title": "模拟二维 Dion–Jacobson 电池在低轨温度与辐照下的表现",
+      "fact": "研究利用一维电池模拟及轨道辐射谱计算，评估二维 Dion–Jacobson 钙钛矿器件。模型还分析 20 微米玻璃层对 1 MeV 质子的屏蔽作用。",
+      "analysis": "这是模拟研究，论文中的效率和屏蔽结果依赖模型与输入条件。",
+      "source": "Materials Today Physics",
+      "url": "https://doi.org/10.1016/j.mtphys.2026.102179",
+      "date": "2026-07-28",
+      "rank": 3,
+      "tags": [
+        "模拟研究",
+        "太空光伏",
+        "二维钙钛矿"
+      ]
+    },
+    {
+      "id": "solar-anion",
+      "section": "solar",
+      "topic": "devices",
+      "title": "动态阴离子调控用于钙钛矿／硅叠层",
+      "fact": "研究通过含动态无序阴离子的钙钛矿衍生物调节结晶和异质结形成，应用于单结和钙钛矿／硅叠层器件。",
+      "analysis": "器件实验的单结与叠层结果应分别结合面积和认证口径比较。",
+      "source": "Nature Synthesis",
+      "url": "https://doi.org/10.1038/s44160-026-01111-7",
+      "date": "2026-07-09",
+      "rank": 1,
+      "tags": [
+        "实验研究",
+        "单结",
+        "钙钛矿／硅叠层"
+      ]
+    },
+    {
+      "id": "solar-phase",
+      "section": "solar",
+      "topic": "devices",
+      "title": "调节二维中间相，改善钙钛矿异质结",
+      "fact": "研究通过原位调控二维中间相影响甲脒基钙钛矿相转化，并改善埋底界面能级与器件稳定性。",
+      "analysis": "这是器件实验研究，需对照薄膜结构、器件面积及稳定性测试条件。",
+      "source": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-026-79294-y",
+      "date": "2026-11-24",
+      "rank": 2,
+      "tags": [
+        "实验研究",
+        "单结",
+        "埋底界面"
+      ]
+    },
+    {
+      "id": "solar-mechanics",
+      "section": "solar",
+      "topic": "devices",
+      "title": "加强界面以缓解钙钛矿器件机械失配",
+      "fact": "论文研究通过界面强化缓解钙钛矿电池材料之间的机械失配。器件在日夜循环最大功率点跟踪 1056 小时后保持初始效率的 90% 以上。",
+      "analysis": "这是器件实验。测试中的光照和温度循环条件应与其他寿命报告分别核对。",
+      "source": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-026-79172-7",
+      "date": "2026-10-30",
+      "rank": 3,
+      "tags": [
+        "实验研究",
+        "单结",
+        "稳定性"
+      ]
+    }
   ]
 };
 
@@ -5709,6 +5878,75 @@ const editions = {
         "refs": [
           "solar-slot-die",
           "solar-robot"
+        ]
+      }
+    ],
+    "disclaimer": "原站当期暂未发布，已核实内容先行刊登，晚间复查。"
+  },
+  "2026-12-13": {
+    "cutoff": "09:01",
+    "tzLabel": "北京时间（UTC+8）",
+    "referencePending": true,
+    "sectors": [
+      {
+        "id": "ai",
+        "num": "01",
+        "name": "AI 发展",
+        "en": "AI DEVELOPMENT",
+        "core": "关注自动化研究与模型开发节奏。"
+      },
+      {
+        "id": "semi",
+        "num": "02",
+        "name": "半导体",
+        "en": "SEMICONDUCTORS",
+        "core": "当期选题等待原站发布后补充。"
+      },
+      {
+        "id": "fin",
+        "num": "03",
+        "name": "世界金融市场",
+        "en": "GLOBAL MARKETS",
+        "core": "当期选题等待原站发布后补充。"
+      },
+      {
+        "id": "opt",
+        "num": "04",
+        "name": "超快光学",
+        "en": "ULTRAFAST OPTICS",
+        "core": "当期选题等待原站发布后补充。"
+      }
+    ],
+    "researchNotes": {
+      "peem": "三篇 PEEM 选读介绍磁对比、同步辐射能量扫描和二维磁性薄片，均于 2025 年在线发表。",
+      "solar": "太空光伏选读涵盖质子防护实验与轨道环境模拟；器件栏目关注结晶、界面和叠层。"
+    },
+    "cover": [
+      "用 PEEM 看磁畴，比较钙钛矿电池的辐照与界面稳定性",
+      "原站当期尚未发布，先刊已核实内容。",
+      "peem-dark",
+      "space-barrier",
+      "solar-phase"
+    ],
+    "signals": [
+      {
+        "title": "空间器件的辐照防护需要分辨作用机制",
+        "text": "质子屏蔽和辐照后阻隔层防挥发作用发生在不同环节。",
+        "refs": [
+          "space-barrier",
+          "space-mitigation"
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "title": "从磁对比图像到材料解释",
+        "basis": "紫外 PEEM 和同步辐射 XAS-PEEM 分别提供磁对比和能量选择。",
+        "counter": "成像条件与材料的磁各向异性会改变图像反差。",
+        "watch": "结合偏振、光子能量扫描和磁畴方向解释。",
+        "refs": [
+          "peem-dark",
+          "peem-ssrf"
         ]
       }
     ],
