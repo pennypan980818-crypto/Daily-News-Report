@@ -4814,6 +4814,408 @@ const issues = {
   ],
   "2026-12-14": [
     {
+      "id": "ai1",
+      "showinwayId": "ai1",
+      "section": "ai",
+      "title": "Azure 多地服务中断，微软排查主机代理",
+      "fact": "据澎湃新闻上午报道，北京时间 1:30 左右起，Azure 在六大洲的基础设施受到影响，涉及虚拟机、数据库、备份等至少 12 项服务。报道时故障已持续超过 8 小时。微软初步发现主机代理 RDAgent 有内存损坏迹象，尚无证据指向网络攻击。",
+      "analysis": "软件或配置变更仍是调查方向。若主服务与备份依赖同一组件，跨区部署也可能同时受影响。",
+      "source": "澎湃新闻",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34693339",
+      "date": "2026-12-14",
+      "reported": "2026-12-14（北京时间10:27发布）",
+      "rank": 1,
+      "tags": [
+        "AI × 半导体"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "ai2",
+      "showinwayId": "ai2",
+      "section": "ai",
+      "title": "阿莫代伊谈模型发布的安全门槛",
+      "fact": "界面新闻转述 13 日播出的采访。Anthropic 首席执行官阿莫代伊表示，公司会例行评估模型的能力和行为。公司近期报告认为，系统偏离人类意图并造成灾难性后果的风险较 8 月有所上升，总体仍低。",
+      "analysis": "评估特定模型是否可以发布与预测长期风险是两个问题。值得关注公司会依据哪些测试结果推迟发布。",
+      "source": "界面新闻",
+      "url": "https://www.jiemian.com/article/15442923.html",
+      "date": "2026-12-14",
+      "reported": "2026-12-14（北京时间10:15发布）",
+      "rank": 2,
+      "tags": [],
+      "opinions": [
+        {
+          "who": "达里奥·阿莫代伊（Anthropic PBC 首席执行官）",
+          "when": "当地时间2026年12月13日（界面新闻12月14日转述）",
+          "quote": "目前没有模型被公司判断为危险或不可预测到必须停止发布。他也不赞同以单一概率量化未来十年的极端风险。",
+          "url": "https://www.jiemian.com/article/15442923.html"
+        }
+      ],
+      "moreSources": [
+        {
+          "name": "智通财经",
+          "url": "https://cn.investing.com/news/stock-market-news/article-3712457"
+        }
+      ]
+    },
+    {
+      "id": "ai3",
+      "showinwayId": "ai3",
+      "section": "ai",
+      "title": "OpenAI 数学手稿引发对形式验证与可读性的讨论",
+      "fact": "据 The Decoder，OpenAI 公布 12 篇数学手稿，其中包括约 150 页的扩展黎曼猜想证明提案。麻省理工学院数学家 Andrew Sutherland 报告称，相关证明通过 Lean 形式化检查，同行评审仍在等待中。",
+      "analysis": "数学家还需核对形式化命题是否准确对应原问题，并解释证明中的关键构造。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "date": "2026-12-13",
+      "reported": "2026-12-13（原发布日；无钟点）",
+      "rank": 3,
+      "tags": [],
+      "opinions": [
+        {
+          "who": "Abhishek Saha（数学教授，据The Decoder引述）",
+          "when": "2026年12月13日（The Decoder报道）",
+          "quote": "他认为证明文本极难阅读，推理方式与人类数学家熟悉的写法相距甚远。",
+          "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+        }
+      ],
+      "moreSources": []
+    },
+    {
+      "id": "ai4",
+      "showinwayId": "ai4",
+      "section": "ai",
+      "title": "智能体每周用量在 OpenRouter 样本中已超人工用户八倍",
+      "fact": "东方财富转述马斯克 11 日引用的 a16z 统计。截至 11 月 30 日，OpenRouter 上智能体类密钥一周消耗约 203 万亿个 token，人工用户类密钥约 24.4 万亿个。",
+      "analysis": "按密钥分类无法完全分辨背后的使用者。平台样本也不足以推算整个行业的调用量。",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/news/1353,202612133954365522.html",
+      "date": "2026-12-14",
+      "reported": "2026-12-14（北京时间06:00发布）",
+      "rank": 4,
+      "tags": [
+        "AI × 半导体"
+      ],
+      "opinions": [
+        {
+          "who": "埃隆·马斯克（据东方财富转引其X发文）",
+          "when": "美东时间2026年12月11日（东方财富12月14日早餐转述）",
+          "quote": "他预测两三年内智能体消耗的 token 数量可能达到人工用户的一千倍。",
+          "url": "https://finance.eastmoney.com/news/1353,202612133954365522.html"
+        }
+      ],
+      "moreSources": []
+    },
+    {
+      "id": "ai5",
+      "showinwayId": "ai5",
+      "section": "ai",
+      "title": "Claude 用户自发反馈揭示对过度依赖的担忧",
+      "fact": "The Decoder 报道，Anthropic 分析了 180 个国家 490074 名用户的反馈。主动谈到依赖的 215038 人中，30% 只在自己身上看到迹象，22% 只在别人身上看到，10% 两者都有，38% 担心今后出现。",
+      "analysis": "观察到迹象的 62% 以主动提及依赖的人为分母。自愿反馈存在选择偏差，无法据此估计全体用户的发生率。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+      "date": "2026-12-13",
+      "reported": "2026-12-13（原发布日；无钟点）",
+      "rank": 5,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "s1",
+      "showinwayId": "s1",
+      "section": "semi",
+      "title": "中国 NAND 晶圆合约价出现下行压力",
+      "fact": "据 DIGITIMES 公开导语及周报，国内 NAND 市场在持续约一年上涨后出现现货抛售，本季度晶圆合约价可能下跌约 10%，长江存储面临压力。",
+      "analysis": "预测跌幅仍待成交验证。可对照晶圆合约价与现货库存，判断降价是否持续。",
+      "source": "DIGITIMES",
+      "url": "https://www.digitimes.com/news/a20261214PD205/nand-ymtc-nand-flash-sales-wafer.html",
+      "date": "2026-12-14",
+      "reported": "2026-12-14（台北时间10:26）",
+      "rank": 1,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "s2",
+      "showinwayId": "s2",
+      "section": "semi",
+      "title": "长鑫 HBM3E 初期良率据报约四成",
+      "fact": "DIGITIMES 周报援引 7 日报道，长鑫存储于 11 月量产 HBM3E，初期良率约 40%，高于此前估计的 20% 至 30%。报道给出的三星与 SK 海力士当前估值约为 70%。",
+      "analysis": "厂商处在不同量产阶段。实际可交付数量还受封装产能和客户验证进度影响。",
+      "source": "DIGITIMES",
+      "url": "https://www.digitimes.com/news/a20261214VL200/weekly-news-roundup-nvidia-samsung-tsmc-competition.html",
+      "date": "2026-12-14",
+      "reported": "2026-12-14（台北时间09:19综述；原报道12月7日）",
+      "rank": 2,
+      "tags": [
+        "AI × 半导体"
+      ],
+      "opinions": [
+        {
+          "quote": "预计到 2027 年第二季度，长鑫 HBM3E 良率可能达到 50% 至 70%。",
+          "url": "https://www.digitimes.com/news/a20261214VL200/weekly-news-roundup-nvidia-samsung-tsmc-competition.html",
+          "who": "摩根士丹利（DIGITIMES 转述）"
+        }
+      ],
+      "moreSources": []
+    },
+    {
+      "id": "s3",
+      "showinwayId": "s3",
+      "section": "semi",
+      "title": "NAND 设计技术出口限制仍待确认",
+      "fact": "DIGITIMES 周报回顾 9 日报道，中国据称在考虑限制部分晶圆键合设计技术出口，门槛可能涉及密度或输入输出性能。报道指涉及技术授权的韩国厂商可能受影响，成品 NAND 和 SSD 不在所述范围内。",
+      "analysis": "拟议内容尚未获官方确认，应区分现有技术转让登记要求与新增限制。",
+      "source": "DIGITIMES",
+      "url": "https://www.digitimes.com/news/a20261214VL200/weekly-news-roundup-nvidia-samsung-tsmc-competition.html",
+      "date": "2026-12-14",
+      "reported": "2026-12-14（台北时间09:19综述；原报道12月9日）",
+      "rank": 3,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "s4",
+      "showinwayId": "s4",
+      "section": "semi",
+      "title": "希捷称采购订单覆盖未来四个季度",
+      "fact": "DIGITIMES 周报转述 10 日的管理层发言。希捷预计未来两三年按存储容量计的出货量年增约 25%，热辅助磁记录产品占数据中心出货容量的比重有望从约一半升至八成。",
+      "analysis": "产能、电子元件和内存成本将影响订单兑现。容量增速还受到单盘容量提高的推动。",
+      "source": "DIGITIMES",
+      "url": "https://www.digitimes.com/news/a20261214VL200/weekly-news-roundup-nvidia-samsung-tsmc-competition.html",
+      "date": "2026-12-14",
+      "reported": "2026-12-14（台北时间09:19综述；原报道12月10日）",
+      "rank": 4,
+      "tags": [],
+      "opinions": [
+        {
+          "who": "Gianluca Romano（希捷首席财务官）",
+          "when": "2026年12月10日管理层会议（DIGITIMES 12月14日综述转引）",
+          "quote": "未来四个季度订单的交期、数量与定价已经明确，迄今试探性提价仍未触及需求上限。",
+          "url": "https://www.digitimes.com/news/a20261214VL200/weekly-news-roundup-nvidia-samsung-tsmc-competition.html"
+        }
+      ],
+      "moreSources": []
+    },
+    {
+      "id": "s5",
+      "showinwayId": "s5",
+      "section": "semi",
+      "title": "华为披露昇腾年发货量突破百万",
+      "fact": "东方财富援引 12 日公布的供应伙伴大会致辞，徐直军预计华为全年经营规模有望超过一万亿元人民币，并称昇腾今年发货量已超过百万，供应能力仍制约增长。",
+      "analysis": "发货数据未分别列明芯片、模组和服务器数量，不能据此直接推算芯片销量。",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/news/1353,202612133954365522.html",
+      "date": "2026-12-14",
+      "reported": "2026-12-14（北京时间06:00发布；致辞12月12日公布）",
+      "rank": 5,
+      "tags": [
+        "AI × 半导体"
+      ],
+      "opinions": [
+        {
+          "quote": "他预计昇腾未来五年有望增长十倍，芯片算力可能接近每年翻倍。",
+          "url": "https://finance.eastmoney.com/news/1353,202612133954365522.html",
+          "who": "徐直军（华为轮值董事长，东方财富转述）"
+        }
+      ],
+      "moreSources": []
+    },
+    {
+      "id": "s6",
+      "showinwayId": "s6",
+      "section": "semi",
+      "title": "张忠谋称亚利桑那工厂生产成本差距缩小",
+      "fact": "DIGITIMES 周报援引 10 日访谈，台积电向美国、日本和德国扩展产能的同时，仍将运营重心保留在台湾。周报还提到台积电与索尼约 18.8 亿美元的图像传感器合资项目获批，预计 2029 年量产。",
+      "analysis": "不同厂区的成本比较还受产能利用率、工艺节点和折旧进度影响。",
+      "source": "DIGITIMES",
+      "url": "https://www.digitimes.com/news/a20261214VL200/weekly-news-roundup-nvidia-samsung-tsmc-competition.html",
+      "date": "2026-12-14",
+      "reported": "2026-12-14（台北时间09:19综述；原报道12月10日）",
+      "rank": 6,
+      "tags": [],
+      "opinions": [
+        {
+          "who": "张忠谋（台积电创办人）",
+          "when": "2026年12月10日访谈（DIGITIMES 12月14日综述转引）",
+          "quote": "他估计亚利桑那的单位制造成本约为台湾的两倍，差距较三年前有所收窄。",
+          "url": "https://www.digitimes.com/news/a20261214VL200/weekly-news-roundup-nvidia-samsung-tsmc-competition.html"
+        }
+      ],
+      "moreSources": []
+    },
+    {
+      "id": "f1",
+      "showinwayId": "f1",
+      "section": "fin",
+      "title": "A 股午盘逾 3400 只股票上涨，汽车板块领涨",
+      "fact": "据澎湃新闻，午间沪指报 3630.1 点，涨 0.03%，深成指涨 0.72%，创业板指涨 0.32%。沪深两市半日成交 9912 亿元。Wind 统计含北交所在内共 3451 家上涨，银行、半导体等板块走弱。",
+      "analysis": "午间个股涨幅覆盖面较广，权重银行股走弱压低沪指表现。数据仅反映上午交易。",
+      "source": "澎湃新闻",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34694132",
+      "date": "2026-12-14",
+      "reported": "2026-12-14（北京时间11:34发布）",
+      "rank": 1,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "f2",
+      "showinwayId": "f2",
+      "section": "fin",
+      "title": "以 AI 芯片作担保的融资交易达 2320 亿美元",
+      "fact": "汇通财经引述英国《金融时报》测算，截至 12 月，芯片担保融资累计约 2320 亿美元，绝大多数在今年募集。据报道，SpaceX 完成约 440 亿美元融资，博通协助筹集约 980 亿美元用于购入芯片再出租给 Anthropic。",
+      "analysis": "借款方依靠租金还债。若租期短于贷款期限，续租价格和设备转售价值都会影响偿债能力。",
+      "source": "汇通财经",
+      "url": "https://news.fx678.com/202612140804122464.shtml",
+      "date": "2026-12-14",
+      "reported": "2026-12-14（北京时间08:04发布）",
+      "rank": 2,
+      "tags": [
+        "AI × 半导体 × 金融"
+      ],
+      "opinions": [
+        {
+          "quote": "预计到 2031 年，芯片融资需求可能达到数据中心融资需求的四倍。",
+          "url": "https://news.fx678.com/202612140804122464.shtml",
+          "who": "摩根大通（汇通财经转述）"
+        }
+      ],
+      "moreSources": [
+        {
+          "name": "芯片担保融资数据补充报道",
+          "url": "https://cdn-hsx-pub.crainternational.com.cn/infor/view?id=114960"
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "showinwayId": "f3",
+      "section": "fin",
+      "title": "霍尔木兹海峡商船事故出现相互矛盾的通报",
+      "fact": "东方财富转述，伊朗方面 13 日晚间称，当天已有五艘油轮在海峡发生爆炸起火。美方否认有关国际航道发生触雷事故的说法。相关情况尚无独立核实。",
+      "analysis": "评估运输影响时应核对实际通行量、船东公告和保险报价，避免把单方说法直接计入供应损失。",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/news/1353,202612133954365522.html",
+      "date": "2026-12-14",
+      "reported": "2026-12-14（北京时间06:00发布）",
+      "rank": 3,
+      "tags": [
+        "金融 × 能源"
+      ],
+      "opinions": [
+        {
+          "who": "美军中央司令部",
+          "when": "当地时间2026年12月13日（东方财富12月14日早餐转引）",
+          "quote": "美方否认有商船在海峡国际航道航行时触雷。",
+          "url": "https://finance.eastmoney.com/news/1353,202612133954365522.html"
+        }
+      ],
+      "moreSources": []
+    },
+    {
+      "id": "f4",
+      "showinwayId": "f4",
+      "section": "fin",
+      "title": "央行隔夜逆回购净投放 630 亿元",
+      "fact": "据澎湃新闻，央行按 1.25% 利率开展 3190 亿元隔夜逆回购，扣除当天到期的 2560 亿元，净投放 630 亿元。人民币对美元中间价为 6.7057，较前一交易日升值 31 个基点。",
+      "analysis": "净投放体现当日资金增量，判断银行间流动性还需观察实际回购利率。",
+      "source": "澎湃新闻",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34693313",
+      "date": "2026-12-14",
+      "reported": "2026-12-14（北京时间09:28发布）",
+      "rank": 4,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "f5",
+      "showinwayId": "f5",
+      "section": "fin",
+      "title": "上周五美国十年期国债收益率回落，现货金走高",
+      "fact": "东方财富汇总的 12 月 11 日纽约尾盘数据显示，美国十年期国债收益率下降 2.81 个基点至 4.8831%，两年期为 4.7526%。美元指数跌 0.16% 至 105.506，现货金涨 1.17% 至每盎司 3725.9 美元，COMEX 黄金期货跌 0.05%。",
+      "analysis": "现货与期货的收盘时点和合约口径有差异，比较日涨幅时应先统一时间窗口。",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/news/1353,202612133954365522.html",
+      "date": "2026-12-14",
+      "reported": "2026-12-14（北京时间06:00发布；数据为12月11日收盘）",
+      "rank": 5,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "o1",
+      "showinwayId": "o1",
+      "section": "opt",
+      "title": "九字腔光纤激光器实现 1030 至 1064 nm 连续调谐",
+      "fact": "据 Applied Optics 12 月 8 日预刊摘要，研究者改变保偏九字腔内光栅角度调谐波长，在光栅间距 12 和 15 mm 下获得稳定运行。重复频率约 52.18 MHz，脉宽 0.87 至 6.82 ps，单脉冲能量 0.77 至 3.64 nJ。",
+      "analysis": "为泵浦探测实验选光源时，要核对目标波长对应的脉宽、能量和噪声，各项最优值未必同时出现。",
+      "source": "Applied Optics Early Posting",
+      "url": "https://opg.optica.org/ao/upcoming_pdf.cfm?id=621775",
+      "date": "2026-12-08",
+      "reported": "2026-12-08（预刊上线日；无钟点）",
+      "rank": 1,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "o2",
+      "showinwayId": "o2",
+      "section": "opt",
+      "title": "无腔随机光纤激光梳用于分辨重叠回波",
+      "fact": "据 Photonics Research 12 月 7 日预刊摘要，作者结合拉曼增益和参量增益产生可调混沌光频梳，用参量时间成像观察极端光脉冲的内部结构，并演示了减轻多回波混叠的相关测量。",
+      "analysis": "下一步可在相同信噪比下比较可分辨的最小回波间隔，评估其在光纤反射测量中的价值。",
+      "source": "Photonics Research Early Posting",
+      "url": "https://opg.optica.org/prj/upcoming_pdf.cfm?id=615098",
+      "date": "2026-12-07",
+      "reported": "2026-12-07（预刊上线日；无钟点）",
+      "rank": 2,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "o3",
+      "showinwayId": "o3",
+      "section": "opt",
+      "title": "双光纤光阱芯片将微球等效温度降至 186 mK",
+      "fact": "据 Photonics Research 12 月 11 日预刊摘要，研究者以一轴光学反馈和两轴静电反馈冷却悬浮微球。厘米级探头在 1.3×10⁻³ mbar 下稳定悬浮超过 30 小时，53 Hz 处加速度灵敏度达 4.8 μg/√Hz。",
+      "analysis": "等效温度描述微球的受控运动。评价传感性能还要对照测量频率、背景气压及长期漂移。",
+      "source": "Photonics Research Early Posting",
+      "url": "https://opg.optica.org/prj/upcoming_pdf.cfm?id=607806",
+      "date": "2026-12-11",
+      "reported": "2026-12-11（预刊上线日；无钟点）",
+      "rank": 3,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "o4",
+      "showinwayId": "o4",
+      "section": "opt",
+      "title": "掺钬光纤通过级联跃迁实现双波长连续输出",
+      "fact": "据 Photonics Research 12 月 11 日预刊摘要，蓝光二极管泵浦 22 cm 氟化物光纤，借助约 1.2 μm 的级联跃迁减少共享能级上的粒子积累，在 1030 和 1200 nm 附近分别获得 46 和 56 mW 输出。",
+      "analysis": "论文还报告了 4T1 动物模型的初步光照实验。光源性能和动物实验结果应分别评价，人体效果尚无定论。",
+      "source": "Photonics Research Early Posting",
+      "url": "https://opg.optica.org/prj/upcoming_pdf.cfm?id=618682",
+      "date": "2026-12-11",
+      "reported": "2026-12-11（预刊上线日；无钟点）",
+      "rank": 4,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
       "id": "semi-export",
       "section": "semi",
       "title": "中美元首会晤前，美国议员推动收紧先进芯片出口限制",
@@ -4823,7 +5225,7 @@ const issues = {
       "url": "https://apnews.com/article/1b294e807f6d707c04d60dd84d83a0ab",
       "date": "2026-12-13",
       "reported": "2026 年 12 月 13 日 13:06（北京时间）",
-      "rank": 1,
+      "rank": 7,
       "tags": [
         "先进芯片",
         "出口政策"
@@ -6485,7 +6887,7 @@ const editions = {
     "showinway": true
   },
   "2026-12-14": {
-    "cutoff": "09:08",
+    "cutoff": "18:02",
     "tzLabel": "北京时间（UTC+8）",
     "sectors": [
       {
@@ -6493,28 +6895,28 @@ const editions = {
         "num": "01",
         "name": "AI 发展",
         "en": "AI DEVELOPMENT",
-        "core": "等待原站当期清单，晚间复查。"
+        "core": "Azure 服务中断引发可靠性讨论，模型发布和数学证明面临不同的验证要求。"
       },
       {
         "id": "semi",
         "num": "02",
         "name": "半导体",
         "en": "SEMICONDUCTORS",
-        "core": "关注美国先进芯片出口政策的讨论进展。"
+        "core": "NAND 价格承压，HBM 量产、硬盘订单和海外制造成本各有变化。"
       },
       {
         "id": "fin",
         "num": "03",
         "name": "世界金融市场",
         "en": "GLOBAL MARKETS",
-        "core": "等待原站当期清单，晚间复查。"
+        "core": "关注午间 A 股、央行净投放和以芯片作担保的融资。"
       },
       {
         "id": "opt",
         "num": "04",
         "name": "超快光学",
         "en": "ULTRAFAST OPTICS",
-        "core": "等待原站当期清单，晚间复查。"
+        "core": "四篇预刊涉及可调光源、混沌光频梳、悬浮传感与双波长输出。"
       }
     ],
     "researchNotes": {
@@ -6522,13 +6924,39 @@ const editions = {
       "solar": "太空光伏比较热循环、质子辐照与叠层电流匹配。器件栏另补录一项 64 cm² 模组损耗成像实验。"
     },
     "cover": [
-      "用 PEEM 追踪磁畴变化，用发光成像定位模组损耗",
-      "研究选读还包括低轨温度变化对叠层电池的影响，以及质子辐照后薄膜的发光变化。",
-      "peem-spin",
-      "solar-map",
-      "space-current"
+      "Azure 多地服务中断，AI 芯片融资规模扩大",
+      "本期还关注存储市场分化、光纤激光器调谐，以及 PEEM 如何揭示光伏材料表面的变化。",
+      "ai1",
+      "f2",
+      "o1",
+      "peem-kesterite"
     ],
     "signals": [
+      {
+        "title": "云服务故障与模型发布如何把关",
+        "text": "Azure 中断暴露出多地服务共享组件的风险，Anthropic 则解释了公司如何判断模型能否发布。",
+        "refs": [
+          "ai1",
+          "ai2"
+        ]
+      },
+      {
+        "title": "闪存价格与高带宽内存良率分化",
+        "text": "NAND 合约价承压，设计技术出口政策仍有变数，长鑫 HBM3E 则进入量产阶段。",
+        "refs": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "title": "芯片融资要看租约覆盖",
+        "text": "A 股午间多数个股上涨，但芯片抵押贷款的偿付取决于租金和设备价值。",
+        "refs": [
+          "f1",
+          "f2"
+        ]
+      },
       {
         "refs": [
           "space-cycle",
@@ -6547,6 +6975,61 @@ const editions = {
       }
     ],
     "trends": [
+      {
+        "title": "云服务能否承受共享组件故障",
+        "basis": "Azure 多地受影响，华为也提到算力设备供给约束，服务恢复需要软件与硬件两方面的准备。",
+        "refs": [
+          "ai1",
+          "s5"
+        ],
+        "counter": "如果故障源于一次变更且可快速回滚，客户可能只调整发布流程。",
+        "watch": "跟进微软故障报告、异地恢复演练与多云采购。"
+      },
+      {
+        "title": "模型验证需要多种证据",
+        "basis": "实验室讨论发布门槛，数学手稿面临外部评审，用户反馈则揭示使用中的依赖问题。",
+        "refs": [
+          "ai2",
+          "ai3",
+          "ai5"
+        ],
+        "counter": "形式验证通过后，可读性和实际使用风险仍可能推迟采用。",
+        "watch": "观察同行评议、Lean 验证范围与产品依赖调查。"
+      },
+      {
+        "title": "不同存储产品的需求走势拉开",
+        "basis": "NAND 价格面临下调，设计授权存在不确定性，希捷则已获得四个季度的订单。",
+        "refs": [
+          "s1",
+          "s3",
+          "s4"
+        ],
+        "counter": "企业级采购可能消化部分消费市场的库存压力。",
+        "watch": "对照一季度合约价、长江存储扩产与正式政策。"
+      },
+      {
+        "title": "芯片租赁能否覆盖债务",
+        "basis": "芯片担保融资扩大，智能体调用量与 HBM 供给影响设备使用率和残值。",
+        "refs": [
+          "f2",
+          "ai4",
+          "s2"
+        ],
+        "counter": "若推理需求快速增加，设备续租率可能好于预期。",
+        "watch": "跟踪租约期限、残值担保与信用利差。"
+      },
+      {
+        "title": "光源和传感器向小型测量系统集成",
+        "basis": "光栅调谐、随机频梳和双波长输出扩展光源选择，双光纤光阱展示了芯片集成方案。",
+        "refs": [
+          "o1",
+          "o2",
+          "o3",
+          "o4"
+        ],
+        "counter": "四项结果尚处预刊阶段，长期性能还需复核。",
+        "watch": "对照正式发表数据、第三方复现、输出功率与稳定性。"
+      },
       {
         "basis": "电压可以切换磁畴构型，聚磁器可以在样品局部放大磁场。",
         "watch": "比较多次循环中相同位置的磁畴变化，并校准样品处的实际磁场。",
@@ -6568,7 +7051,7 @@ const editions = {
         ]
       }
     ],
-    "disclaimer": "早版先刊已核实的报道与研究。Showinway 同日清单暂未上线，晚间复查。论文日期按在线出版记录标注。",
-    "referencePending": true
+    "disclaimer": "新闻选题参考 Showinway 12 月 14 日简报。部分报道据公开导语、周报及补充报道整理，具名观点均为转述。光学预刊依据公开摘要，研究选读按实际在线日期标注。",
+    "showinway": true
   }
 };
