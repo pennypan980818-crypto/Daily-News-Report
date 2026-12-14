@@ -4811,6 +4811,225 @@ const issues = {
         "稳定性"
       ]
     }
+  ],
+  "2026-12-14": [
+    {
+      "id": "semi-export",
+      "section": "semi",
+      "title": "中美元首会晤前，美国议员推动收紧先进芯片出口限制",
+      "fact": "美联社 12 月 13 日报道，美国两党部分议员主张进一步限制中国获取先进计算芯片。报道指出，中美元首计划在二十国集团峰会后会面。",
+      "analysis": "议员提议尚未确定具体许可条件。评估对供应商的影响需等待正式规则明确适用型号和客户范围。",
+      "source": "美联社",
+      "url": "https://apnews.com/article/1b294e807f6d707c04d60dd84d83a0ab",
+      "date": "2026-12-13",
+      "reported": "2026 年 12 月 13 日 13:06（北京时间）",
+      "rank": 1,
+      "tags": [
+        "先进芯片",
+        "出口政策"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "peem-spin",
+      "section": "peem",
+      "title": "用阈值光电子显微镜观察斯格明子的生成和消失",
+      "fact": "作者回顾了多种磁性材料中的寿命测量，并在 Cu(001) 上的 Ni/Fe 薄膜中，利用阈值光电子磁圆二色性 PEEM 记录斯格明子的成核与衰减。",
+      "analysis": "研究用热激活模型分析动力学。比较不同体系的寿命时，能垒与指前因子都需要考虑。",
+      "source": "Journal of Physics: Condensed Matter",
+      "url": "https://doi.org/10.1088/1361-648X/aeb085",
+      "date": "2026-10-23",
+      "rank": 1,
+      "tags": [
+        "综述与实验",
+        "TP-MCD-PEEM",
+        "斯格明子"
+      ]
+    },
+    {
+      "id": "peem-kesterite",
+      "section": "peem",
+      "title": "能量过滤 PEEM 揭示光伏吸收层热处理后的功函数变化",
+      "fact": "研究人员在溶液法制备的锌黄锡矿型吸收层上比较四种碱金属氟化物后处理。结合 EF-PEEM 与光电子能谱发现，即便不加氟化物，单独热处理也会使表面功函数分布变宽，开路电压损失约 200 mV。",
+      "analysis": "评估添加剂时，保留经历相同热过程的空白样品，有助于区分表面热无序和化学处理的影响。",
+      "source": "ACS Applied Materials & Interfaces",
+      "url": "https://doi.org/10.1021/acsami.6c15989",
+      "date": "2026-09-17",
+      "rank": 2,
+      "tags": [
+        "实验研究",
+        "EF-PEEM",
+        "功函数"
+      ]
+    },
+    {
+      "id": "peem-mxene",
+      "section": "peem",
+      "title": "用软 X 射线区分 MXene 表面与体内的化学变化",
+      "fact": "作者以二维过渡金属碳化物为例，讨论约 100 至 2000 eV 软 X 射线范围内的元素选择性成像。X-PEEM 对近表面敏感，扫描透射 X 射线显微镜则可探测薄样品内部。",
+      "analysis": "选用两种模式对照时，需要考虑探测深度和样品厚度，避免把局部表面变化直接推及整个薄片。",
+      "source": "Accounts of Chemical Research",
+      "url": "https://doi.org/10.1021/acs.accounts.6c00324",
+      "date": "2026-09-15",
+      "rank": 3,
+      "tags": [
+        "综述",
+        "X-PEEM",
+        "MXene"
+      ]
+    },
+    {
+      "id": "peem-voltage",
+      "section": "peem",
+      "title": "电压让坡莫合金在单畴与多畴间切换",
+      "fact": "研究者用直径 15 μm 的 XMCD-PEEM 视场观察坡莫合金与 PMN-PT 的应变耦合结构。较低偏压使面内易磁化轴转动约 90°，出现多畴。提高电压后，单畴态恢复。",
+      "analysis": "磁滞回线给出整体磁响应，实空间图像则帮助判断剩磁状态下视场内是否存在多个磁畴。",
+      "source": "Advanced Science",
+      "url": "https://doi.org/10.1002/advs.76953",
+      "date": "2026-08-24",
+      "rank": 4,
+      "tags": [
+        "实验研究",
+        "XMCD-PEEM",
+        "多铁异质结构"
+      ]
+    },
+    {
+      "id": "peem-flux",
+      "section": "peem",
+      "title": "样品上的微型聚磁器拓展 PEEM 可用磁场范围",
+      "fact": "研究者将微米级聚磁器制在样品上，用 XMCD-PEEM 在 8 mT 外场下观察到磁性细菌合成的磁铁矿颗粒链发生磁化反转。无聚磁器时，模拟预测约需 50 mT。",
+      "analysis": "8 mT 是外加场，50 mT 是模拟参照值。定量比较反转场时需要校准颗粒链位置的局部场。",
+      "source": "Small",
+      "url": "https://doi.org/10.1002/smll.202600073",
+      "date": "2026-06-30",
+      "rank": 5,
+      "tags": [
+        "实验研究",
+        "XMCD-PEEM",
+        "磁通集中器"
+      ]
+    },
+    {
+      "id": "space-cycle",
+      "section": "solar",
+      "title": "两种界面修饰改善钙钛矿电池的短期热循环表现",
+      "fact": "研究人员比较常规 n-i-p 器件与采用 SAM 或 PEIE 的器件。原位掠入射广角 X 射线散射扫描覆盖 −120 至 120 °C。两种修饰均推迟了碘化铅积累。",
+      "analysis": "器件效率测试只在 20 至 80 °C 之间循环三次。修饰组保持率更高，长期在轨寿命仍待验证。",
+      "source": "Korean Journal of Chemical Engineering",
+      "url": "https://doi.org/10.1007/s11814-026-00865-2",
+      "date": "2026-10-30",
+      "rank": 1,
+      "tags": [
+        "实验研究",
+        "热循环",
+        "低轨模拟"
+      ],
+      "topic": "space"
+    },
+    {
+      "id": "space-proton",
+      "section": "solar",
+      "title": "质子辐照后，氯化甲铵改性薄膜保留七成发光强度",
+      "fact": "混合阳离子钙钛矿薄膜接受 15.5 MeV 质子辐照，累计注量为 5×10¹⁵ cm⁻²。对照组晶粒交界处出现裂纹，光致发光降至初始值约 20%，改性组保留约 70%。",
+      "analysis": "这里比较的是薄膜发光强度。评估完整电池的功率保持率还需测量电流与电压。",
+      "source": "Armenian Journal of Physics",
+      "url": "https://doi.org/10.54503/18291171-2026.19.4-135",
+      "date": "2026-10-22",
+      "rank": 2,
+      "tags": [
+        "薄膜实验",
+        "质子辐照",
+        "MACl"
+      ],
+      "topic": "space"
+    },
+    {
+      "id": "space-current",
+      "section": "solar",
+      "title": "低温下顶电池发光可能缓解叠层电流失配",
+      "fact": "研究者比较钙钛矿与硅子电池的变温量子效率，并同步测量电流电压曲线和发光。低温数据提示硅吸收了顶电池发出的部分光，叠层器件在跨度 200 °C 的温区内电流温度系数很小。",
+      "analysis": "AM0 下的工作电流与量子效率积分结果有差异。论文还发现辐照后的性能受硅子电池限制，温度响应与抗辐照能力需要分别评估。",
+      "source": "Solar RRL",
+      "url": "https://doi.org/10.1002/solr.70515",
+      "date": "2026-10-16",
+      "rank": 3,
+      "tags": [
+        "实验研究",
+        "AM0",
+        "钙钛矿硅叠层"
+      ],
+      "topic": "space"
+    },
+    {
+      "id": "solar-css",
+      "section": "solar",
+      "title": "干法球磨结合近空间升华制备硅叠层电池",
+      "fact": "作者以干法球磨制备前驱物，通过近空间升华在硅异质结上沉积杂化卤化物钙钛矿。有效面积 1 cm² 的叠层原型效率为 18.6%。",
+      "analysis": "实验发现铯很难通过这一路线充分引入薄膜。放大工艺前需要检验实际沉积组分与前驱体配比的偏差。",
+      "source": "ACS Applied Engineering Materials",
+      "url": "https://doi.org/10.1021/acsaenm.6c01388",
+      "date": "2026-12-09",
+      "rank": 1,
+      "tags": [
+        "实验研究",
+        "近空间升华",
+        "硅叠层"
+      ],
+      "topic": "devices"
+    },
+    {
+      "id": "solar-balance",
+      "section": "solar",
+      "title": "子电池之间的发光耦合能带来多少效率增益？",
+      "fact": "在一组受文献数据约束的钙钛矿与硅叠层模型中，收集耦合发光时计算效率为 38.43%，未收集时为 37.72%。模型还考察了吸收层厚度变化。",
+      "analysis": "这 0.71 个百分点是特定光学参数下的计算差值。实际增益与电流失配及发光子电池的辐射效率有关。",
+      "source": "Applied Physics Letters",
+      "url": "https://doi.org/10.1063/5.0355278",
+      "date": "2026-12-08",
+      "rank": 2,
+      "tags": [
+        "理论研究",
+        "详细平衡",
+        "叠层"
+      ],
+      "topic": "devices"
+    },
+    {
+      "id": "solar-organic",
+      "section": "solar",
+      "title": "宽带隙单结效率达 19.79%，与有机电池叠层后达 27.10%",
+      "fact": "研究人员将 4N-PEACl 加入 1.85 eV 钙钛矿前驱液，调节结晶并钝化缺陷。单结开路电压由 1.349 V 提升到 1.388 V。采用无金属互连层的叠层器件效率达到 27.10%。",
+      "analysis": "单结实验反映吸收层优化效果，叠层结果还受到互连层电荷传输的影响。",
+      "source": "Advanced Materials",
+      "url": "https://doi.org/10.1002/adma.75735",
+      "date": "2026-11-13",
+      "rank": 3,
+      "tags": [
+        "实验研究",
+        "宽带隙单结",
+        "有机叠层"
+      ],
+      "topic": "devices"
+    },
+    {
+      "id": "solar-map",
+      "section": "solar",
+      "title": "64 cm² 模组的损耗集中在哪里？",
+      "fact": "研究者通过校准后的高光谱光致发光与电致发光成像，绘出钙钛矿小型模组的串联电阻、填充因子与效率分布。电阻传输和互连造成的合计损失与材料本身的损失相当。",
+      "analysis": "这项补录研究给出了放大诊断方法。可先在低填充因子区域对照电阻图，再检查互连线附近是否出现系统性损耗。",
+      "source": "Solar RRL",
+      "url": "https://doi.org/10.1002/solr.70375",
+      "date": "2026-07-01",
+      "rank": 4,
+      "tags": [
+        "实验研究",
+        "模组",
+        "高光谱成像"
+      ],
+      "topic": "devices"
+    }
   ]
 };
 
@@ -6264,5 +6483,92 @@ const editions = {
     ],
     "disclaimer": "新闻选题及来源参考 Showinway 12 月 13 日简报。超快光学依据预刊公开摘要，研究选读标注实际发表日期。分析为编者判断。",
     "showinway": true
+  },
+  "2026-12-14": {
+    "cutoff": "09:08",
+    "tzLabel": "北京时间（UTC+8）",
+    "sectors": [
+      {
+        "id": "ai",
+        "num": "01",
+        "name": "AI 发展",
+        "en": "AI DEVELOPMENT",
+        "core": "等待原站当期清单，晚间复查。"
+      },
+      {
+        "id": "semi",
+        "num": "02",
+        "name": "半导体",
+        "en": "SEMICONDUCTORS",
+        "core": "关注美国先进芯片出口政策的讨论进展。"
+      },
+      {
+        "id": "fin",
+        "num": "03",
+        "name": "世界金融市场",
+        "en": "GLOBAL MARKETS",
+        "core": "等待原站当期清单，晚间复查。"
+      },
+      {
+        "id": "opt",
+        "num": "04",
+        "name": "超快光学",
+        "en": "ULTRAFAST OPTICS",
+        "core": "等待原站当期清单，晚间复查。"
+      }
+    ],
+    "researchNotes": {
+      "peem": "三篇近期选读关注磁结构寿命、光伏吸收层及 MXene 化学成像，另补录 8 月和 6 月的两项外场调控实验。",
+      "solar": "太空光伏比较热循环、质子辐照与叠层电流匹配。器件栏另补录一项 64 cm² 模组损耗成像实验。"
+    },
+    "cover": [
+      "用 PEEM 追踪磁畴变化，用发光成像定位模组损耗",
+      "研究选读还包括低轨温度变化对叠层电池的影响，以及质子辐照后薄膜的发光变化。",
+      "peem-spin",
+      "solar-map",
+      "space-current"
+    ],
+    "signals": [
+      {
+        "refs": [
+          "space-cycle",
+          "space-current"
+        ],
+        "title": "热循环试验要看测量对象",
+        "text": "衍射扫描记录晶体结构，器件循环测量输出功率。两者覆盖的温区不同，解读时需要分开。"
+      },
+      {
+        "refs": [
+          "solar-map",
+          "solar-organic"
+        ],
+        "title": "单结放大后，互连也会损失功率",
+        "text": "顶电池结晶优化能提高单结电压，模组还需要测量各子电池之间的电阻损耗。"
+      }
+    ],
+    "trends": [
+      {
+        "basis": "电压可以切换磁畴构型，聚磁器可以在样品局部放大磁场。",
+        "watch": "比较多次循环中相同位置的磁畴变化，并校准样品处的实际磁场。",
+        "title": "PEEM 实验从观察磁畴延伸到控制局部磁态",
+        "counter": "样品应变和局部场分布会改变切换条件。",
+        "refs": [
+          "peem-voltage",
+          "peem-flux"
+        ]
+      },
+      {
+        "basis": "低温实验观察到子电池发光耦合的迹象，计算给出了不同光学条件下的效率差异。",
+        "watch": "结合温度扫描、发光和量子效率测量检验模型。",
+        "title": "叠层电池的发光也参与电流匹配",
+        "counter": "如果发射效率较低或两结电流已接近匹配，收益可能有限。",
+        "refs": [
+          "space-current",
+          "solar-balance"
+        ]
+      }
+    ],
+    "disclaimer": "早版先刊已核实的报道与研究。Showinway 同日清单暂未上线，晚间复查。论文日期按在线出版记录标注。",
+    "referencePending": true
   }
 };
