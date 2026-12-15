@@ -5435,16 +5435,176 @@ const issues = {
   ],
   "2026-12-15": [
     {
+      "id": "ai1",
+      "showinwayId": "ai1",
+      "section": "ai",
+      "title": "甲骨文云收入达 143 亿美元，资本支出提前",
+      "fact": "甲骨文 2027 财年第二季度云收入同比增长 80%，经营现金流为 64 亿美元，自由现金流为负 244 亿美元。公司解释，数据中心提前交付使相关资本支出也提前发生。",
+      "analysis": "评估短期融资需求要把设备付款时间与客户回款周期放在一起看，单季现金缺口未必会持续。",
+      "source": "Oracle",
+      "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+      "date": "2026-12-14",
+      "reported": "2026-12-14（Oracle发布日）",
+      "rank": 1,
+      "tags": [
+        "AI × 金融"
+      ],
+      "opinions": [],
+      "moreSources": [
+        {
+          "name": "Reuters（经TrendForce）：在手合同变化",
+          "url": "https://www.trendforce.com/news/2026/12/15/news-oracles-backlog-slips-to-638b-despite-42b-in-new-deals-as-u-s-ai-chip-curbs-bite/"
+        }
+      ]
+    },
+    {
+      "id": "ai2",
+      "showinwayId": "ai2",
+      "section": "ai",
+      "title": "Gemini 智能体开始主动提示紧急邮件",
+      "fact": "谷歌宣布，新版 Gemini 智能体可从关联邮箱筛出紧急事项、协调日程，并在后台继续处理任务。首批面向美国、加拿大、澳大利亚和韩国的合资格用户。",
+      "analysis": "判断主动提醒是否节省时间，可以同时统计漏报急件的次数和用户纠正日程所花的时间。",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "date": "2026-12-14",
+      "reported": "2026-12-14（Google发布日）",
+      "rank": 2,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "ai3",
+      "showinwayId": "ai3",
+      "section": "ai",
+      "title": "Mac 版 ChatGPT 分批开放 Skydive 电脑操作功能",
+      "fact": "OpenAI 开发者社区介绍，macOS 用户可用语音或文字指定电脑操作，在任务执行中也能调整要求。该功能正逐步开放。",
+      "analysis": "对需要连续操作多个应用的任务，值得关注中途改动指令后，已经执行的步骤能否清楚追溯。",
+      "source": "OpenAI 开发者社区",
+      "url": "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315",
+      "date": "2026-12-14",
+      "reported": "2026-12-14（OpenAI 开发者社区发布日）",
+      "rank": 3,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "ai4",
+      "showinwayId": "ai4",
+      "section": "ai",
+      "title": "逾 200 名研究人员联署讨论密码学研究的模型使用限制",
+      "fact": "据 Axios，超过 200 名密码学与安全研究人员通过公开信，呼吁 OpenAI 和 Anthropic 放宽针对密码学学术研究的模型使用限制。",
+      "analysis": "联署表达的是研究人员的诉求，两家公司的适用条款是否调整仍待官方说明。",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic",
+      "date": "2026-12-14T18:00+08:00",
+      "reported": "2026-12-14 18:00",
+      "rank": 4,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "ai5",
+      "showinwayId": "ai5",
+      "section": "ai",
+      "title": "美国零售网站来自 AI 的访问量增长 393%",
+      "fact": "TIME 引述 Adobe 统计，2026 年 AI 带给美国零售网站的访问量增长 393%。Shopify 另行统计，涉及 AI 的订单量同比增长 560%。",
+      "analysis": "两项统计覆盖的商家与指标不同，无法直接相除得到转化率。判断推荐效果还需跟踪同一批商家的成交和退款。",
+      "source": "Adobe、Shopify（经 TIME）",
+      "url": "https://time.com/article/2026/12/14/ai-shopping-holidays-2026/",
+      "date": "2026-12-15T01:01+08:00",
+      "reported": "2026-12-15 01:01",
+      "rank": 5,
+      "tags": [],
+      "opinions": [
+        {
+          "who": "Kevin Indig（战略顾问、Growth Memo 作者）",
+          "when": "2026年9月接受 TIME 采访，12月15日刊出（北京时间）",
+          "quote": "他观察到，一些购物者得到 AI 的答案后，很少再花时间验证其准确性。",
+          "url": "https://time.com/article/2026/12/14/ai-shopping-holidays-2026/"
+        }
+      ],
+      "moreSources": []
+    },
+    {
+      "id": "s1",
+      "showinwayId": "s1",
+      "section": "semi",
+      "title": "SK 海力士据报考虑在日本布局芯片后段制造",
+      "fact": "TrendForce 转引日经报道，SK 海力士正研究在日本建设半导体后段工厂，拟与日本和韩国政府协调后于 2027 年公布方案。投资尚未敲定。",
+      "analysis": "判断项目何时带来新增产能，要看选址、设备采购与客户认证的实际进展。",
+      "source": "日经（经 TrendForce）",
+      "url": "https://www.trendforce.com/news/2026/12/15/news-sk-hynix-reportedly-eyes-first-japan-chip-plant-for-back-end-processing-targets-2027-announcement/",
+      "date": "2026-12-15",
+      "reported": "2026-12-15（日经（经 TrendForce）发布日）",
+      "rank": 1,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "s2",
+      "showinwayId": "s2",
+      "section": "semi",
+      "title": "三星据报将谨慎增加 NAND 晶圆产能",
+      "fact": "TrendForce 转述 Economy Tribune 消息，三星向一家投行表示，未来 18 至 24 个月增加 NAND 晶圆产能的计划有限，尚未公布具体增量。",
+      "analysis": "即使晶圆投片量变化较小，制程升级仍可能提高每片晶圆的存储容量。",
+      "source": "Economy Tribune（经 TrendForce）",
+      "url": "https://www.trendforce.com/news/2026/12/14/news-korean-giants-turn-cautious-on-nand-capex-samsung-reportedly-sees-limited-wafer-expansion-for-18-24-months/",
+      "date": "2026-12-14",
+      "reported": "2026-12-14（Economy Tribune（经 TrendForce）发布日）",
+      "rank": 2,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "s3",
+      "showinwayId": "s3",
+      "section": "semi",
+      "title": "SK 海力士评估 Ninebell 离子注入设备",
+      "fact": "据 TrendForce 转引 The Elec 消息，SK 海力士考虑在 2027 年将 Ninebell 的设备装入研发设施，最快可能在 2028 年投入量产使用。",
+      "analysis": "研发线验证和量产采购是两个阶段，后续需要观察设备验收及实际订单。",
+      "source": "The Elec（经 TrendForce）",
+      "url": "https://www.trendforce.com/news/2026/12/15/news-sk-hynix-reportedly-eyes-2028-ion-implantation-tool-localization-partner-ninebells-china-ties-in-focus/",
+      "date": "2026-12-15",
+      "reported": "2026-12-15（The Elec（经 TrendForce）发布日）",
+      "rank": 3,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "f1",
+      "showinwayId": "f1",
+      "section": "fin",
+      "title": "韩国综合指数盘中跌 4.3%，日经指数跌 1.1%",
+      "fact": "据美联社北京时间 12:52 的报道，韩国综合指数当时下跌 4.3%，三星电子跌 4.5%，日本日经 225 指数跌 1.1%。",
+      "analysis": "这些数据是盘中快照。要量化芯片股对指数的影响，还要结合成分股权重和同一时点的涨跌幅。",
+      "source": "美联社",
+      "url": "https://apnews.com/article/4f089a26e21e8fa2b92123be84a96381",
+      "date": "2026-12-15T12:52+08:00",
+      "reported": "2026-12-15 12:52",
+      "rank": 1,
+      "tags": [
+        "金融 × 半导体"
+      ],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
       "id": "fin-us-close",
       "section": "fin",
-      "title": "美股周一早盘涨势逆转，标普 500 收跌 1.2%",
-      "fact": "据美联社，美国当地时间 12 月 14 日，标普 500 指数早盘上涨后转跌，收盘下跌 1.2%。部分人工智能相关股票仍收涨，但涨幅较早盘缩小。",
-      "analysis": "部分科技股与大盘收盘方向不同。判断买盘是否扩散，还需对照等权指数和上涨股票占比。",
+      "title": "美股周一早盘涨势逆转，标普 500 收于 6984.58 点",
+      "fact": "据美联社，美国当地时间 12 月 14 日，标普 500 早盘一度涨近 1%，最终下跌 1.2%。道指跌 1%，纳指跌 1.2%。部分 AI 相关股票仍然收涨，但涨幅收窄。",
+      "analysis": "观察市场回落是否集中在少数权重股，可将主要指数与等权指数及上涨家数对照。",
       "source": "美联社",
       "url": "https://apnews.com/article/12f8d875dd55c856d37575647ac9437c",
       "date": "2026-12-14",
-      "reported": "2026 年 12 月 14 日（美国当地交易日）",
-      "rank": 1,
+      "reported": "美国当地 12 月 14 日收盘，指数汇总于北京时间 12 月 15 日 05:22 发布",
+      "rank": 2,
       "tags": [
         "美股"
       ],
@@ -5454,7 +5614,109 @@ const issues = {
           "name": "美联社指数收盘汇总",
           "url": "https://apnews.com/article/e3bcc15def76e6735c90f45b11f08d9e"
         }
+      ],
+      "showinwayId": "f2"
+    },
+    {
+      "id": "f3",
+      "showinwayId": "f3",
+      "section": "fin",
+      "title": "央行隔夜逆回购净回笼 1375 亿元",
+      "fact": "据同花顺，央行开展 1815 亿元隔夜逆回购，操作利率为 1.25%。当日同期限到期 3190 亿元，隔夜品种净回笼 1375 亿元。新华财经还报道了 4000 亿元的 14 天期逆回购。",
+      "analysis": "计算当日全部逆回购的净投放，还需计入其他期限的操作和到期量。",
+      "source": "同花顺（经证券之星）",
+      "url": "https://stock.stockstar.com/KX2026121500008920.shtml",
+      "date": "2026-12-15T09:26+08:00",
+      "reported": "2026-12-15 09:26",
+      "rank": 3,
+      "tags": [],
+      "opinions": [],
+      "moreSources": [
+        {
+          "name": "新华财经货币市场日报",
+          "url": "https://m.cnfin.com/yw-lb/zixun/20261215/4509455_1.html"
+        }
       ]
+    },
+    {
+      "id": "f4",
+      "showinwayId": "f4",
+      "section": "fin",
+      "title": "日本四季度制造业短观指数连续第七季回升",
+      "fact": "丰隆银行 15 日晨报显示，日本四季度制造业短观指数从 24 上升到 27，非制造业指数从 35 升至 36。",
+      "analysis": "企业景气判断改善后，需结合实际订单和资本开支确认企业是否扩大生产。",
+      "source": "丰隆银行",
+      "url": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Global_Markets/daily-market-watch/2026/15-12-2026.pdf#page=1",
+      "date": "2026-12-15",
+      "reported": "2026-12-15（丰隆银行发布日）",
+      "rank": 4,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "f5",
+      "showinwayId": "f5",
+      "section": "fin",
+      "title": "美元指数升至 105.93，黄金回落至每盎司 3667.30 美元",
+      "fact": "据丰隆银行晨报，上一交易日美元指数上涨 0.40%，黄金价格下跌 1.43%。",
+      "analysis": "同一天的反向变动不足以确定因果关系。还需对照实际收益率与贵金属资金流向。",
+      "source": "丰隆银行",
+      "url": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Global_Markets/daily-market-watch/2026/15-12-2026.pdf#page=1",
+      "date": "2026-12-15",
+      "reported": "2026-12-15（丰隆银行发布日）",
+      "rank": 5,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "o1",
+      "showinwayId": "o1",
+      "section": "opt",
+      "title": "飞秒与皮秒混合拉曼同时测量原子氧和分子氧",
+      "fact": "Konnik 等在常压氩氧等离子体中采集相干反斯托克斯拉曼光谱，最高温度达 4000 K。研究从光谱拟合温度和两种氧组分的摩尔分数比，分辨出冷却铜半球表面约 1.5 mm 厚的边界层。预刊编号 OL.620320。",
+      "analysis": "时间门能减少背景，也可能削弱有效信号。复测时可扫描门延迟，比较拟合得到的组分比是否稳定。",
+      "source": "Optics Letters",
+      "url": "https://opg.optica.org/ol/upcoming.cfm",
+      "date": "2026-12-14",
+      "reported": "2026-12-14（Optics Letters发布日）",
+      "rank": 1,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "o2",
+      "showinwayId": "o2",
+      "section": "opt",
+      "title": "时空孤子的压缩与呼吸振荡如何分界",
+      "fact": "Kong 等模拟克尔时空孤子，在归一化功率为 0.95 且传播全程失配恒定时，高保真压缩与有界呼吸振荡的分界约为 0.81%。分界两侧的脉冲均保持局域化。预刊编号 JOSAB.618348。",
+      "analysis": "该阈值依赖模型假设。若失配沿传播方向随机变化，需要重新计算后才能讨论制造公差。",
+      "source": "JOSA B",
+      "url": "https://opg.optica.org/josab/upcoming.cfm",
+      "date": "2026-12-14",
+      "reported": "2026-12-14（JOSA B发布日）",
+      "rank": 2,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "o3",
+      "showinwayId": "o3",
+      "section": "opt",
+      "title": "两套扫频脉冲序列记录激光诱导前向转移",
+      "fact": "Applied Optics 预刊 AO.613247 介绍了一种跨时间尺度的单次成像方法。研究者利用循环光路中的重复和频获得纳秒级帧间隔，再通过调制光源注入电流获得微秒级帧间隔。",
+      "analysis": "两种帧间隔有助于观察转移过程的不同阶段。比较图像时应分别校准帧间隔与单帧曝光时间。",
+      "source": "Applied Optics",
+      "url": "https://opg.optica.org/ao/upcoming.cfm",
+      "date": "2026-12-14",
+      "reported": "2026-12-14（Applied Optics发布日）",
+      "rank": 3,
+      "tags": [],
+      "opinions": [],
+      "moreSources": []
     },
     {
       "id": "peem-ag",
@@ -7229,37 +7491,36 @@ const editions = {
     "showinway": true
   },
   "2026-12-15": {
-    "cutoff": "09:06",
+    "cutoff": "21:41",
     "tzLabel": "北京时间（UTC+8）",
-    "referencePending": true,
     "sectors": [
       {
         "id": "ai",
         "num": "01",
         "name": "AI 发展",
         "en": "AI DEVELOPMENT",
-        "core": "原站当期清单暂未上线，晚间复查。"
+        "core": "云业务增长带来资金需求，智能体开始参与日程安排和消费决策。"
       },
       {
         "id": "semi",
         "num": "02",
         "name": "半导体",
         "en": "SEMICONDUCTORS",
-        "core": "原站当期清单暂未上线，晚间复查。"
+        "core": "日本后段工厂、NAND 投片量与离子注入设备的三项动向仍待落实。"
       },
       {
         "id": "fin",
         "num": "03",
         "name": "世界金融市场",
         "en": "GLOBAL MARKETS",
-        "core": "美国周一股市早盘涨势逆转，标普 500 收跌。"
+        "core": "美股周一回落，亚洲市场盘中走弱，国内逆回购需区分期限。"
       },
       {
         "id": "opt",
         "num": "04",
         "name": "超快光学",
         "en": "ULTRAFAST OPTICS",
-        "core": "原站当期清单暂未上线，晚间复查。"
+        "core": "观察混合拉曼光谱的时间门、孤子压缩的失配阈值及多时间尺度成像。"
       }
     ],
     "researchNotes": {
@@ -7267,13 +7528,37 @@ const editions = {
       "peem": "本期回顾 2026 年 2 月至 6 月的三篇实验论文，比较近常压、双光子与动量选择成像。"
     },
     "cover": [
-      "用 PEEM 追踪银电极迁移，比较质子辐照下的光伏损伤",
-      "本期还关注单层二硫化钨的孪晶识别，以及钙钛矿电池与有机电池串联后的温度响应。",
+      "甲骨文提前交付数据中心，云收入与资本开支同步增长",
+      "本期还关注存储厂商的扩产计划、混合拉曼光谱测温，以及银电极迁移和光伏辐照研究。",
+      "ai1",
+      "s2",
+      "o1",
       "peem-ag",
-      "space-flux",
-      "solar-temperature"
+      "space-flux"
     ],
     "signals": [
+      {
+        "title": "云平台扩张要看回款速度",
+        "text": "甲骨文云收入同比增长八成，但建设支出提前使当季自由现金流转负。",
+        "refs": [
+          "ai1"
+        ]
+      },
+      {
+        "title": "韩国股市盘中跌幅大于日本",
+        "text": "美股收跌后，日韩股市盘中均走弱。判断行业影响要比较同期行业权重与个股表现。",
+        "refs": [
+          "f1",
+          "fin-us-close"
+        ]
+      },
+      {
+        "title": "光谱拟合要保留门控参数",
+        "text": "对氧组分比进行定量时，记录不同门延迟下的背景和有效信号，才能比较拟合结果。",
+        "refs": [
+          "o1"
+        ]
+      },
       {
         "refs": [
           "space-flux",
@@ -7292,6 +7577,48 @@ const editions = {
     ],
     "trends": [
       {
+        "title": "基础设施扩张与付款节奏",
+        "basis": "甲骨文提前交付使支出前移，存储厂商的海外后段项目尚在讨论。",
+        "counter": "若客户加快付款，云厂商需要外部融资的时间可能缩短。",
+        "watch": "比较经营现金流与资本支出，并跟踪建厂预算何时落实。",
+        "refs": [
+          "ai1",
+          "s1"
+        ]
+      },
+      {
+        "title": "智能体从提供信息走向执行任务",
+        "basis": "Gemini 与 Skydive 可代办部分事务，零售商也记录到更多 AI 相关访问和订单。",
+        "counter": "消费者可能仅用 AI 比价，最终仍然自己选购。",
+        "watch": "跟踪同一商家的下单率、退货率和人工纠错次数。",
+        "refs": [
+          "ai2",
+          "ai3",
+          "ai5"
+        ]
+      },
+      {
+        "title": "存储厂商如何分配投资",
+        "basis": "海外后段生产和本土设备验证正在评估，三星据报对扩大 NAND 晶圆产能持谨慎态度。",
+        "counter": "消费电子订单回升可能改变扩产安排。",
+        "watch": "关注预算批准、设备验收以及按比特计算的实际出货量。",
+        "refs": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "title": "跨时间尺度测量需要独立标定",
+        "basis": "拉曼光谱用时间门筛选信号，转移成像通过扫频序列设定帧间隔。",
+        "counter": "缩短采集窗口也会降低有效信号强度。",
+        "watch": "比较门延迟扫描、相邻帧串扰与重复测量误差。",
+        "refs": [
+          "o1",
+          "o3"
+        ]
+      },
+      {
         "counter": "光电子产额也受局部电场、激发条件和电子收集范围影响，仅靠亮暗难以确定来源。",
         "basis": "银电极实验用局部光电子能谱辅助判断化学变化，二硫化钨实验用动量选择分辨晶畴。",
         "refs": [
@@ -7302,6 +7629,7 @@ const editions = {
         "title": "PEEM 如何区分形貌相似的区域"
       }
     ],
-    "disclaimer": "早版先刊已核实内容。Showinway 当期清单暂未上线，晚间复查。研究选读标注实际在线发表日期。"
+    "disclaimer": "新闻选题参考 Showinway 12 月 15 日简报。半导体计划均据媒体转述，光学研究依据期刊预刊摘要，具名观点为转述。研究选读按实际在线发表日期标注。",
+    "showinway": true
   }
 };
