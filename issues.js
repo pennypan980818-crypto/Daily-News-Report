@@ -5871,6 +5871,121 @@ const issues = {
   ],
   "2026-12-16": [
     {
+      "id": "peem-oxide",
+      "section": "peem",
+      "date": "2026-12-08",
+      "source": "Nature Materials",
+      "url": "https://doi.org/10.1038/s41563-026-02806-0",
+      "title": "用 XPEEM 检查催化薄膜的磁畴，区分磁阻与催化效应",
+      "fact": "研究者在瑞典 MAX IV 的 MAXPEEM 束线上测量预磁化样品。团队先从钴、铁 L 边吸收谱选择成像能量，再在零场下用左右圆偏振光采集图像，每帧曝光 1 秒，经漂移校正、平均和差分获得磁畴图。",
+      "analysis": "将磁畴图与电输运、电化学测量结合后，作者把这组模型薄膜中表观析氧增强主要归因于磁阻变化。仅凭电流增加很难判定催化活性提高。",
+      "tags": [
+        "实验研究",
+        "XPEEM",
+        "磁二色性"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "peem-graphite",
+      "section": "peem",
+      "date": "2026-11-10",
+      "source": "Carbon",
+      "url": "https://doi.org/10.1016/j.carbon.2026.122301",
+      "title": "动量分辨 PEEM 区分石墨中的直接发射与慢次级电子",
+      "fact": "研究团队用非偏振氦光源记录单晶石墨第一表面布里渊区内的价带，并结合偏振可控的极紫外激发研究低能电子。测量覆盖直接发射的光电子和碰撞级联产生的慢电子。",
+      "analysis": "研究把价带、参与直接发射的导带与级联过程中占据的低能共振分开讨论，为辨认低能谱中的不同发射通道提供了依据。",
+      "tags": [
+        "实验研究",
+        "动量分辨PEEM",
+        "石墨"
+      ],
+      "rank": 2
+    },
+    {
+      "id": "peem-spiral",
+      "section": "peem",
+      "date": "2026-10-17",
+      "source": "ACS Photonics",
+      "url": "https://doi.org/10.1021/acsphotonics.6c01729",
+      "title": "时间分辨偏振 PEEM 揭示近场拓扑数随时间和积分范围变化",
+      "fact": "研究者在 Au(111) 表面加工阿基米德螺旋，用圆偏振光激发表面等离激元。团队以亚飞秒时间分辨率重建纳米焦点的电场矢量，发现固定时刻计算的斯格明子数随积分半径振荡。",
+      "analysis": "固定积分范围后，拓扑数也随时间变化。比较不同实验时需要给出积分边界和采样时刻，单个数值无法代表整个延展光场。",
+      "tags": [
+        "实验研究",
+        "时间分辨PEEM",
+        "等离激元"
+      ],
+      "rank": 3
+    },
+    {
+      "id": "peem-hartree",
+      "section": "peem",
+      "date": "2026-10-17",
+      "source": "Photon Science",
+      "url": "https://doi.org/10.1021/photonsci.6c00048",
+      "title": "合肥先进光源 HARTREE 束线的低温 PEEM 设计",
+      "fact": "设计论文介绍了覆盖 250 至 2000 eV 的软 X 射线束线。三个实验站中，PEEM 站拟采用低于 20 K 的液氦样品台，目标空间分辨率为 20 nm，用于纳米磁畴成像。",
+      "analysis": "这里列出的是束线设计指标。评估低温成像能力还需查看样品漂移和实际分辨率测试，其他实验站的磁场指标不能直接套用。",
+      "tags": [
+        "仪器设计",
+        "低温PEEM",
+        "同步辐射"
+      ],
+      "rank": 4
+    },
+    {
+      "id": "space-eclipse",
+      "section": "solar",
+      "date": "2026-12-05",
+      "source": "Solar Energy",
+      "url": "https://doi.org/10.1016/j.solener.2026.115426",
+      "title": "低轨电池的热机械风险可能在进入地影后达到峰值",
+      "fact": "研究者以实测器件参数校准光、热、电和力学耦合模型，模拟低轨电池在 234 至 312 K 间的温度变化。在 PS-B 参数组中，进入地影降温时，空穴传输层与电极区域的峰值应变能密度约为日照阶段的 23 倍。",
+      "analysis": "23 倍对应局部应变能密度。验证这一模型时，可在降温阶段同步监测接触电阻和填充因子，检查机械应力是否影响电荷传输。",
+      "tags": [
+        "模拟研究",
+        "近地轨道",
+        "热循环"
+      ],
+      "rank": 1,
+      "topic": "space"
+    },
+    {
+      "id": "space-degradation",
+      "section": "solar",
+      "date": "2026-11-20",
+      "source": "International Journal of Molecular Sciences",
+      "url": "https://doi.org/10.3390/ijms272210469",
+      "title": "辐照、真空与冷热循环如何改变钙钛矿电池的失效路径",
+      "fact": "综述作者筛查 5123 条记录，纳入 254 份研究报告，比较地面与太空环境中的材料变化。从化学键与阳离子稳定性出发，作者追踪点缺陷形成、迁移、相组成变化及界面反应。",
+      "analysis": "同样的功率下降可能经历不同的缺陷演化过程。做空间环境试验时，可在每个应力阶段增加结构与界面表征，帮助定位最先出现的损伤。",
+      "tags": [
+        "综述",
+        "空间环境",
+        "缺陷迁移"
+      ],
+      "rank": 2,
+      "topic": "space"
+    },
+    {
+      "id": "space-printed",
+      "section": "solar",
+      "date": "2026-09-17",
+      "source": "Solar Energy Materials and Solar Cells",
+      "url": "https://doi.org/10.1016/j.solmat.2026.114703",
+      "title": "印刷柔性电池采用强脉冲光退火后，氪离子耐受性如何？",
+      "fact": "团队比较未退火、热台退火和强脉冲光退火的印刷柔性钙钛矿电池。优化后的脉冲光处理提高了器件性能和机械稳定性，在氪离子辐照后表现出与热台组相近的辐射耐受性。",
+      "analysis": "快速退火有助于匹配卷对卷生产速度。氪离子试验提供了地面对照，长期在轨表现还取决于其他辐射、温度循环和封装条件。",
+      "tags": [
+        "实验研究",
+        "柔性光伏",
+        "重离子辐照"
+      ],
+      "rank": 3,
+      "topic": "space"
+    },
+    {
       "id": "fin-us-tuesday",
       "section": "fin",
       "title": "美股周二延续跌势，标普 500 下跌 1.3%",
@@ -5891,105 +6006,6 @@ const issues = {
           "name": "美联社市场报道"
         }
       ]
-    },
-    {
-      "id": "peem-connect",
-      "section": "peem",
-      "title": "PEEM 在超薄脑组织切片上分辨突触结构",
-      "fact": "研究人员将锇染色的超薄切片放在镀金硅片上，用商用 PEEM 观察突触结构。降低分辨率后，紫外激光照明下的采集速度达到每秒十亿体素量级。",
-      "analysis": "突触分辨率与最高采集速度来自不同设置。评估大体积成像效率时，需在相同空间采样条件下比较吞吐量。",
-      "source": "Proceedings of the National Academy of Sciences",
-      "url": "https://doi.org/10.1073/pnas.2521349122",
-      "date": "2025-11-24",
-      "rank": 1,
-      "tags": [
-        "实验研究",
-        "紫外 PEEM",
-        "成像速度"
-      ]
-    },
-    {
-      "id": "peem-hematite",
-      "section": "peem",
-      "title": "赤铁矿的磁有序方向与霍尔信号如何对应？",
-      "fact": "研究团队在赤铁矿上结合 X 射线线二色性和圆二色性 PEEM，观察反铁磁序参量与晶向的关系。输运测量显示，特定奈尔矢量取向下反常霍尔信号发生符号反转。",
-      "analysis": "成像给出磁序方向，输运测量检验电学响应。作者结合第一性原理计算，解释晶体对称性在交替磁性中的作用。",
-      "source": "Advanced Materials",
-      "url": "https://doi.org/10.1002/adma.202505019",
-      "date": "2025-07-29",
-      "rank": 2,
-      "tags": [
-        "实验研究",
-        "XPEEM",
-        "磁二色性"
-      ]
-    },
-    {
-      "id": "peem-hzo",
-      "section": "peem",
-      "title": "氧空位减少时，铪锆氧化物功函数升高约 70 meV",
-      "fact": "研究者用 2.54 eV 可见光在原位测量系统外处理铪锆氧化物，再用 5.82 eV 深紫外 PEEM 观察缺陷态与功函数。随氧空位浓度降低，功函数逐步升高，光电子发射和光致发光信号同时减弱。",
-      "analysis": "作者将功函数变化归因于占据缺陷态减少引起的费米能级移动。定量分析时应区分光处理剂量和成像用的光子能量。",
-      "source": "Applied Physics Letters",
-      "url": "https://doi.org/10.1063/5.0252406",
-      "date": "2025-04-16",
-      "rank": 3,
-      "tags": [
-        "实验研究",
-        "深紫外 PEEM",
-        "功函数"
-      ]
-    },
-    {
-      "id": "space-defect",
-      "section": "solar",
-      "title": "模拟比较两种碘化铅钙钛矿电池的质子损伤",
-      "fact": "作者改变入射质子能量和累计注量，模拟 MAPbI₃ 与 CsPbI₃ 电池。随注量增加，模型中的缺陷密度从约 10¹⁴ 增至 10¹⁷ cm⁻³，载流子寿命缩短，复合损失增大。",
-      "analysis": "这些数值来自模型。用于空间任务评估时还要结合具体轨道的质子能谱和覆盖层厚度。",
-      "source": "Journal of Electronic Materials",
-      "url": "https://doi.org/10.1007/s11664-026-12877-z",
-      "date": "2026-04-30",
-      "rank": 1,
-      "tags": [
-        "模拟研究",
-        "质子辐照",
-        "缺陷态"
-      ],
-      "topic": "space"
-    },
-    {
-      "id": "space-review",
-      "section": "solar",
-      "title": "从单项辐照到多种空间环境因素共同作用",
-      "fact": "综述汇总粒子辐照、紫外光、极端冷热循环及超高真空条件下的研究，并讨论材料自修复、封装策略和早期在轨与亚轨道验证。",
-      "analysis": "比较不同研究时，首先要区分单一应力、组合环境测试和飞行数据。长期封装可靠性仍需统一的测试方法。",
-      "source": "Energies",
-      "url": "https://doi.org/10.3390/en19061432",
-      "date": "2026-03-12",
-      "rank": 2,
-      "tags": [
-        "综述",
-        "空间封装",
-        "热循环"
-      ],
-      "topic": "space"
-    },
-    {
-      "id": "space-oai",
-      "section": "solar",
-      "title": "表面处理后的 CsPbI₃ 电池在质子辐照后保留约八成效率",
-      "fact": "团队用辛基碘化铵处理 CsPbI₃，形成准二维表层。在能量 0.05 MeV、注量 2×10¹⁴ cm⁻² 的质子辐照下，器件效率相对下降约 19%。苯乙基碘化铵处理的对照样品在辐照后出现明显的表面电势变化。",
-      "analysis": "地面辐照结果支持进一步研究界面保护。约 81% 表示相对初始效率的保持率，不能解读为绝对光电转换效率。",
-      "source": "Nano Letters",
-      "url": "https://doi.org/10.1021/acs.nanolett.5c05407",
-      "date": "2026-01-20",
-      "rank": 3,
-      "tags": [
-        "实验研究",
-        "低能质子",
-        "全无机电池"
-      ],
-      "topic": "space"
     },
     {
       "id": "solar-contact",
@@ -6041,6 +6057,171 @@ const issues = {
         "大面积模组"
       ],
       "topic": "devices"
+    },
+    {
+      "id": "ai-enterprise",
+      "section": "ai",
+      "date": "2026-12-15",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/enterprise-ai-in-2027/",
+      "title": "OpenAI 报告显示企业间 AI 使用差距扩大",
+      "fact": "OpenAI 的企业样本中，中位水平企业过去一年的 AI 使用量增长超过一倍。使用量居前 10% 的企业与典型企业之间的差距从 5 月的 4.9 倍扩大到 11 月的 8.1 倍。",
+      "analysis": "该报告反映平台内的使用习惯。评估业务收益还需比较同类任务的交付时间、返工率与费用。",
+      "tags": [
+        "企业AI"
+      ],
+      "rank": 1,
+      "reported": "2026-12-15（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "ai-lyria",
+      "section": "ai",
+      "date": "2026-12-15",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "title": "Google 将 Lyria 4 接入 Flow Music",
+      "fact": "谷歌发布音乐生成模型 Lyria 4，支持提供音频参考、编辑单独音轨，以及在翻译歌词时保留旋律。",
+      "analysis": "局部编辑能否减少重复生成，可通过比较修改单一音轨后其他音轨的变化来检验。",
+      "tags": [
+        "音频生成"
+      ],
+      "rank": 2,
+      "reported": "2026-12-15（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "semi-bond",
+      "section": "semi",
+      "date": "2026-12-16",
+      "source": "日经（经 TrendForce 转述）",
+      "url": "https://www.trendforce.com/news/2026/12/16/news-intel-reportedly-taps-japans-toray-for-custom-bonding-equipment-to-scale-emib-amid-substrate-bottlenecks/",
+      "title": "英特尔据报与东丽工程合作开发封装键合设备",
+      "fact": "TrendForce 转引日经消息人士称，英特尔正与日本东丽工程合作开发定制键合设备，以支持 EMIB 先进封装扩产。消息尚待公司进一步确认。",
+      "analysis": "设备定制与批量交付之间还要经过工艺验证，新增产能要看设备验收和良率。",
+      "tags": [
+        "先进封装"
+      ],
+      "rank": 1,
+      "reported": "2026-12-16（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "semi-ufs",
+      "section": "semi",
+      "date": "2026-12-15",
+      "source": "Samsung",
+      "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai",
+      "title": "三星介绍面向端侧 AI 的 UFS 5.0 存储方案",
+      "fact": "三星在技术访谈中介绍了智能手机和平板电脑使用的 UFS 5.0 存储方案，讨论高速数据传输与电源效率对本地 AI 应用的影响。",
+      "analysis": "评估实际体验可分别测量模型冷启动、连续读取功耗和长时间负载下的温升。",
+      "tags": [
+        "移动存储"
+      ],
+      "rank": 2,
+      "reported": "2026-12-15（来源发布日）",
+      "opinions": [
+        {
+          "who": "Seungyong Shin（三星半导体受访者）",
+          "when": "2026-12-15",
+          "quote": "该方案的设计目标是在移动设备上兼顾快速处理数据和能效。",
+          "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai"
+        }
+      ],
+      "moreSources": []
+    },
+    {
+      "id": "fin-repo",
+      "section": "fin",
+      "date": "2026-12-16",
+      "source": "人民财讯（证券时报）",
+      "url": "https://www.stcn.com/article/detail/4383001.html",
+      "title": "央行开展 535 亿元隔夜逆回购",
+      "fact": "据人民财讯，12 月 16 日央行开展 535 亿元隔夜逆回购，操作利率为 1.25%。",
+      "analysis": "该金额是本次操作量，计算净投放还要考虑到期资金和其他期限的操作。",
+      "tags": [
+        "公开市场"
+      ],
+      "rank": 2,
+      "reported": "2026-12-16 09:24（北京时间）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "fin-fx",
+      "section": "fin",
+      "date": "2026-12-16",
+      "source": "上海有色网",
+      "url": "https://news.smm.cn/news/VKCSCKQ3PYS6CK5UWCYNSXYBHD7XZ7T33R5ULVY",
+      "title": "人民币对美元中间价报 6.7061",
+      "fact": "12 月 16 日银行间外汇市场人民币汇率中间价为 1 美元兑 6.7061 元人民币。",
+      "analysis": "中间价是当日参考价格，分析交易方向还需要对照在岸即期与离岸行情。",
+      "tags": [
+        "外汇"
+      ],
+      "rank": 3,
+      "reported": "2026-12-16（来源发布日）",
+      "opinions": [],
+      "moreSources": [
+        {
+          "name": "新华社汇率公告",
+          "url": "https://www.xinhuanet.com/20261216/7919f65ebb1346848142d05abcb44e78/c.html"
+        }
+      ]
+    },
+    {
+      "id": "opt-phase",
+      "section": "opt",
+      "date": "2026-12-15",
+      "source": "Optics Express",
+      "url": "https://doi.org/10.1364/oe.610967",
+      "title": "在显微镜焦点用非线性信号测量超短脉冲相位",
+      "fact": "研究者逐次调制入射光谱，记录显微镜焦点处的非线性信号总强度，重建脉冲的频谱相位与振幅。实验分别使用二次谐波信号和样品中的双光子荧光。",
+      "analysis": "在焦点测量有助于把物镜引入的色散计入结果。泵浦探测系统还需独立测量两束光在样品处的互相关。",
+      "tags": [
+        "研究论文"
+      ],
+      "rank": 1,
+      "reported": "2026-12-15（期刊在线发表）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "opt-timing",
+      "section": "opt",
+      "date": "2026-12-15",
+      "source": "Review of Scientific Instruments",
+      "url": "https://doi.org/10.1063/5.0351568",
+      "title": "光电子到达时间测量中，触发方式会带来多大误差？",
+      "fact": "研究者以 355 nm 激光比较四种同步方案。外触发相对实测脉冲的延时呈约 20 ns 宽的平顶分布，光电子到达时间分布中也出现 20.32 ns 的平顶。",
+      "analysis": "分配后的两通道相对时间差半高宽为 0.04 ns，完整系统响应仍约 2.6 ns。评价仪器时间分辨率要计入整条测量链。",
+      "tags": [
+        "研究论文"
+      ],
+      "rank": 2,
+      "reported": "2026-12-15（期刊在线发表）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "opt-flame",
+      "section": "opt",
+      "date": "2026-12-15",
+      "source": "Optics Express",
+      "url": "https://doi.org/10.1364/oe.620602",
+      "title": "飞秒激光诱导光栅用于常压火焰测温",
+      "fact": "作者在管式炉中校准飞秒激光诱导光栅散射法，再用于常压甲烷与空气火焰。研究报告与相干反斯托克斯拉曼测温参考数据的偏差在 12.56% 以内。",
+      "analysis": "与参考方法的一致性和单次测量的重复性是不同指标。比较温度场时还应考虑燃烧器散热。",
+      "tags": [
+        "研究论文"
+      ],
+      "rank": 3,
+      "reported": "2026-12-15（期刊在线发表）",
+      "opinions": [],
+      "moreSources": []
     }
   ]
 };
@@ -7807,7 +7988,7 @@ const editions = {
     "showinway": true
   },
   "2026-12-16": {
-    "cutoff": "11:26",
+    "cutoff": "11:41",
     "tzLabel": "北京时间（UTC+8）",
     "referencePending": true,
     "sectors": [
@@ -7816,42 +7997,57 @@ const editions = {
         "num": "01",
         "name": "AI 发展",
         "en": "AI DEVELOPMENT",
-        "core": "原站当期清单暂未上线，晚间复查。"
+        "core": "企业 AI 使用差距扩大，音乐生成工具开始支持分轨修改。"
       },
       {
         "id": "semi",
         "num": "02",
         "name": "半导体",
         "en": "SEMICONDUCTORS",
-        "core": "原站当期清单暂未上线，晚间复查。"
+        "core": "关注封装键合设备和移动存储的进展。"
       },
       {
         "id": "fin",
         "num": "03",
         "name": "世界金融市场",
         "en": "GLOBAL MARKETS",
-        "core": "美股周二继续下跌，纽约证交所多数股票收低。"
+        "core": "美股收跌，国内关注隔夜逆回购和人民币中间价。"
       },
       {
         "id": "opt",
         "num": "04",
         "name": "超快光学",
         "en": "ULTRAFAST OPTICS",
-        "core": "原站当期清单暂未上线，晚间复查。"
+        "core": "显微焦点脉冲表征、光电子同步和飞秒光栅测温。"
       }
     ],
     "researchNotes": {
-      "peem": "回顾 2025 年三篇实验论文，分别用 PEEM 观察超薄切片、反铁磁序和氧空位相关缺陷。",
-      "solar": "空间研究回顾 2026 年 1 至 4 月的辐照实验、模拟和综述。器件栏收录 12 月发表的两篇叠层研究和一篇模组研究。"
+      "peem": "四篇研究覆盖磁畴、石墨电子发射、亚飞秒近场和低温仪器设计。",
+      "solar": "太空光伏从地影降温、分子退化和重离子实验切入。器件与模组比较两种硅叠层电池及 96 cm² 模组。"
     },
     "cover": [
-      "从 1.04 到 96 平方厘米，光伏器件放大后如何评价性能？",
-      "两项硅叠层实验采用不同的面积和老化测试方法。另一项研究追踪分子添加剂如何影响大面积模组的均匀性。",
-      "solar-yb",
-      "solar-contact",
-      "solar-module96"
+      "用 PEEM 读出磁畴和近场，追踪低轨电池进入地影后的应力",
+      "本期还比较显微焦点的脉冲表征与光电子计时，并关注从单结电池到大面积模组的效率变化。",
+      "peem-oxide",
+      "peem-spiral",
+      "space-eclipse",
+      "opt-phase"
     ],
     "signals": [
+      {
+        "title": "测量磁畴时也要核对电阻变化",
+        "text": "在模型氧化物薄膜中，磁畴变化不足以解释电流增强。需要将磁畴图和磁阻数据对照。",
+        "refs": [
+          "peem-oxide"
+        ]
+      },
+      {
+        "title": "低轨热循环应覆盖降温段",
+        "text": "模型提示，进入地影后传输层和电极附近可能出现局部应变能峰值。",
+        "refs": [
+          "space-eclipse"
+        ]
+      },
       {
         "title": "同样运行千小时，测试条件有何差别？",
         "text": "一组器件在 85 °C 下跟踪最大功率点，另一组约 50 °C 下固定电压。比较保持率前还要核对面积和初始输出。",
@@ -7859,17 +8055,19 @@ const editions = {
           "solar-yb",
           "solar-contact"
         ]
-      },
-      {
-        "title": "质子损伤与表面处理有关",
-        "text": "相同吸收材料采用不同表面处理，辐照后的表面电势也会不同。应把界面结构与粒子能量一起记录。",
-        "refs": [
-          "space-oai",
-          "space-defect"
-        ]
       }
     ],
     "trends": [
+      {
+        "title": "从光源到探测器分别校准时间响应",
+        "basis": "显微焦点测量能反映光路色散，光电子实验则揭示外触发抖动可能进入到达时间分布。",
+        "counter": "优化单个同步通道后，样品处的脉冲展宽仍可能限制测量。",
+        "watch": "同时记录焦点脉冲、互相关及完整探测系统的响应。",
+        "refs": [
+          "opt-phase",
+          "opt-timing"
+        ]
+      },
       {
         "title": "从局部电流分布追踪模组放大损失",
         "watch": "在同批样品上比较局部电流图、发光图与串联子电池输出，定位限制整片功率的区域。",
@@ -7881,6 +8079,6 @@ const editions = {
         "counter": "两项实验的器件结构与面积不同，局部均匀性也无法单独解释互连和封装损耗。"
       }
     ],
-    "disclaimer": "Showinway 当期清单暂未上线，晚间复查。研究选读按期刊在线日期标注。"
+    "disclaimer": "本期由本站独立采编，研究日期按在线记录标注。文中区分实测结果、数值模拟和仪器设计值。"
   }
 };
