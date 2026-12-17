@@ -6223,6 +6223,373 @@ const issues = {
       "opinions": [],
       "moreSources": []
     }
+  ],
+  "2026-12-17": [
+    {
+      "id": "peem-res2",
+      "section": "peem",
+      "date": "2026-09-11",
+      "source": "2D Materials",
+      "url": "https://doi.org/10.1088/2053-1583/ae977b",
+      "title": "紫外 PEEM 能看见哪些 ReS₂ 静电畴？",
+      "fact": "研究者在剥离的 ReS₂ 薄片上对照开尔文探针力显微镜、暗场低能电子显微镜、紫外 PEEM 和拉曼图像。开尔文探针显示多种表面电势图案，其中一部分也出现在电子显微图像中，且与地形起伏和片层厚度没有明显对应。",
+      "analysis": "多种成像结果支持层间滑移诱导极化的解释。PEEM 仅显示部分电势畴，统计畴面积时应考虑探测方式的差异。",
+      "tags": [
+        "实验研究",
+        "UV-PEEM",
+        "二维材料"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "peem-nio",
+      "section": "peem",
+      "date": "2026-09-08",
+      "source": "Angewandte Chemie International Edition",
+      "url": "https://doi.org/10.1002/anie.8933772",
+      "title": "XPEEM 追踪铜覆盖层下氧化镍的还原与再分布",
+      "fact": "在 Cu(100) 上，研究者用约 3 nm 铜层覆盖氧化镍岛，并结合原位低能电子显微镜、XPEEM 和微区吸收谱观察二氧化碳加氢。被覆盖的氧化镍仍逐渐还原，混合气体中是否含一氧化碳会改变镍的空间分布。",
+      "analysis": "形貌图帮助跟踪岛的变化，元素选择性成像和局部谱线帮助判断化学状态。三者结合才能区分还原与迁移。",
+      "tags": [
+        "实验研究",
+        "XPEEM",
+        "原位催化"
+      ],
+      "rank": 2
+    },
+    {
+      "id": "peem-q",
+      "section": "peem",
+      "date": "2026-09-02",
+      "source": "Physical Review Letters",
+      "url": "https://doi.org/10.1103/zkdb-qhps",
+      "title": "100 fs 激发下，混合纳米腔的近场增强在 Q 约为 20 时达到峰值",
+      "fact": "研究者耦合金纳米盘和二氧化钛超表面的共振，用四光子 PEEM 成像热点，并以时间分辨 PEEM 测量动力学。光电子产额随品质因子 Q 先升后降，峰值约为未耦合结构的 15 倍。",
+      "analysis": "15 倍对应非线性光电子产额。要换算局部电场增强，还需考虑多光子过程的阶数和脉冲形状。",
+      "tags": [
+        "实验研究",
+        "四光子PEEM",
+        "时间分辨"
+      ],
+      "rank": 3
+    },
+    {
+      "id": "space-geo",
+      "section": "solar",
+      "date": "2026-12-01",
+      "source": "Space Solar Power and Wireless Transmission",
+      "url": "https://doi.org/10.1016/j.sspwt.2026.12.004",
+      "title": "超薄钙钛矿与 CIGS 叠层在模拟地球同步轨道环境中的效率变化",
+      "fact": "作者用 1 MeV 电子和 3 MeV 质子模拟地球同步轨道辐射，结合深能级瞬态谱与电学表征研究两端叠层器件。论文报告初始 AM0 效率为 29.8%，在等效质子注量 10¹³ cm⁻² 时为 26.4%。",
+      "analysis": "相对初始值保留约 88.6%。长期任务表现来自模型推算。期刊元数据仅列 2026 年 12 月，页面日期按 OpenAlex 收录的发表日显示，未核实具体首发日。",
+      "tags": [
+        "地面实验",
+        "轨道模拟",
+        "叠层"
+      ],
+      "rank": 1,
+      "topic": "space"
+    },
+    {
+      "id": "space-mapbi",
+      "section": "solar",
+      "date": "2026-11-21",
+      "source": "Radiation Physics and Chemistry",
+      "url": "https://doi.org/10.1016/j.radphyschem.2026.114650",
+      "title": "同一配方的 MAPbI₃ 薄膜对伽马射线和电子束的响应有何差别？",
+      "fact": "研究比较钴源伽马射线与 3 MeV 电子束处理的旋涂薄膜，标称剂量为 3.5 至 20 kGy。两组估算带隙均接近 1.60 eV，电子束组在部分剂量下出现额外的衍射特征。",
+      "analysis": "每个条件仅分析一片代表性薄膜。结果适合提出后续验证问题，无法据此推断整套太阳电池的功率保持率。",
+      "tags": [
+        "薄膜实验",
+        "电子束",
+        "空间辐照"
+      ],
+      "rank": 2,
+      "topic": "space"
+    },
+    {
+      "id": "space-additive",
+      "section": "solar",
+      "date": "2026-09-22",
+      "source": "Chimica Techno Acta",
+      "url": "https://doi.org/10.15826/chimtech.10319",
+      "title": "54 种有机添加剂筛查：哪些官能团与辐照后金属铅减少相关？",
+      "fact": "研究人员对混合阳离子钙钛矿薄膜施加 8.2 MeV 电子辐照，累计注量按低轨十年等效条件设置。X 射线光电子能谱与相关性分析显示，部分含芳香铵基的添加剂与较少的金属铅形成相关。",
+      "analysis": "高通量地面试验压缩了受照时间。筛选中的相关性还需在完整器件上验证，并考察轨道温度循环和恢复过程。",
+      "tags": [
+        "薄膜实验",
+        "低轨模拟",
+        "添加剂"
+      ],
+      "rank": 3,
+      "topic": "space"
+    },
+    {
+      "id": "solar-his",
+      "section": "solar",
+      "date": "2026-12-14",
+      "source": "Advanced Energy Materials",
+      "url": "https://doi.org/10.1002/aenm.71965",
+      "title": "组氨酸改性从单结电池扩展到 65 cm² 模组",
+      "fact": "研究团队用 L-组氨酸限制离子迁移，单结电池最高效率为 26.60%，认证值为 26.28%。面积 65 cm² 的模组效率为 22.55%，认证值为 21.90%。",
+      "analysis": "未封装模组在 85 °C 热应力下经 1400 小时后保留初始效率的 90%。单结电池的最大功率点跟踪结果应另行比较。",
+      "tags": [
+        "实验研究",
+        "单结",
+        "大面积模组"
+      ],
+      "rank": 1,
+      "topic": "devices"
+    },
+    {
+      "id": "solar-bridge",
+      "section": "solar",
+      "date": "2026-12-14",
+      "source": "Advanced Materials",
+      "url": "https://doi.org/10.1002/adma.76139",
+      "title": "改善埋底界面后，钙钛矿与有机叠层认证效率达 27.01%",
+      "fact": "研究者在氧化镍和自组装层界面引入分子桥，调节碘、溴组分的结晶过程。1.85 eV 单结效率由 17.52% 升至 19.53%，单片叠层最高效率为 27.19%。",
+      "analysis": "吸收层组分均匀性和接触质量同时改善。要区分各自贡献，可对照光照下的卤素分布与非辐射复合损失。",
+      "tags": [
+        "实验研究",
+        "有机叠层",
+        "宽带隙"
+      ],
+      "rank": 2,
+      "topic": "devices"
+    },
+    {
+      "id": "solar-aza",
+      "section": "solar",
+      "date": "2026-12-11",
+      "source": "Angewandte Chemie International Edition",
+      "url": "https://doi.org/10.1002/anie.1683319",
+      "title": "钙钛矿硅叠层完成千次冷热循环后保留 93% 初始效率",
+      "fact": "团队比较氯取代位置不同的 7-氮杂吲哚异构体，4C7A 组宽带隙顶电池效率达到 24.01%。约 1 cm² 的叠层器件认证效率为 33.55%，研究还报告了 −40 至 85 °C 之间的千次热循环测试。",
+      "analysis": "冷热循环考察反复热应力的影响。评价长期发电表现还需对照光照负载与户外跟踪数据。",
+      "tags": [
+        "实验研究",
+        "硅叠层",
+        "热循环"
+      ],
+      "rank": 3,
+      "topic": "devices"
+    },
+    {
+      "id": "ai-live",
+      "section": "ai",
+      "date": "2026-12-16",
+      "source": "Google DeepMind",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "title": "谷歌发布可同时听、看和说的实时对话模型",
+      "fact": "谷歌介绍了 Gemini Live 1 和 Live Duplex 1。后者支持全双工视听对话，两款模型输出的音频流均包含 SynthID 水印。",
+      "analysis": "连续对话中，用户中途插话后模型能否及时停止并保留语境，比单轮答复速度更能反映体验。",
+      "tags": [
+        "实时语音",
+        "多模态"
+      ],
+      "rank": 1,
+      "reported": "2026-12-16（来源发布日）",
+      "opinions": [
+        {
+          "who": "Slav Petrov 与 Tara Sainath（Google DeepMind）",
+          "when": "2026-12-16",
+          "quote": "两款模型共用低延迟视听对话基础，分别面向规模化服务和全双工交互。",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+        }
+      ],
+      "moreSources": []
+    },
+    {
+      "id": "ai-labor",
+      "section": "ai",
+      "date": "2026-12-17",
+      "source": "美联社",
+      "url": "https://apnews.com/article/278819ecc55d96fa621cc0d75a5e80cc",
+      "title": "美国启动 AI 对就业影响的追踪项目",
+      "fact": "美联社报道，美国劳工部和白宫相关团队将结合政府数据与企业信息，追踪人工智能对就业的影响。参与企业包括微软、谷歌、英伟达和沃尔玛。",
+      "analysis": "任务内容改变、岗位空缺和实际就业人数是不同指标，需分别追踪才有助于判断人员需求。",
+      "tags": [
+        "就业"
+      ],
+      "rank": 2,
+      "reported": "2026-12-17 00:00（北京时间）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "ai-titanium",
+      "section": "ai",
+      "date": "2026-12-16",
+      "source": "Google DeepMind",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "谷歌向获批机构开放 Gemini Titanium 防御模型",
+      "fact": "谷歌公布面向网络防御的 Gemini Titanium，开放对象包括通过审核的关键基础设施运营方、政府部门与安全研究机构。",
+      "analysis": "谷歌使用模拟企业环境评估告警处置。实际部署还要观察误报、漏报和人工复核工作量。",
+      "tags": [
+        "安全防御"
+      ],
+      "rank": 3,
+      "reported": "2026-12-16（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "semi-micron",
+      "section": "semi",
+      "date": "2026-12-16",
+      "source": "Micron",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
+      "title": "美光与苹果扩大存储合作，涉及约 85 亿美元直接资金承诺",
+      "fact": "美光公告称，两家公司将合作生产苹果蜂窝调制解调器所用的存储产品，相关采购来自美光位于美国弗吉尼亚州马纳萨斯的工厂。",
+      "analysis": "资金承诺涉及后续采购，季度收入仍取决于交付节奏与产品验收。",
+      "tags": [
+        "存储芯片"
+      ],
+      "rank": 1,
+      "reported": "2026-12-16（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "semi-texas",
+      "section": "semi",
+      "date": "2026-12-16",
+      "source": "路透社（经 TrendForce）",
+      "url": "https://www.trendforce.com/news/2026/12/16/news-tsmc-accelerates-u-s-buildout-with-22-6-billion-texas-campus-for-2nm-or-beyond-eyes-2031-launch/",
+      "title": "台积电据报选定得州布拉索斯县建设先进制程园区",
+      "fact": "TrendForce 转述路透社消息，台积电拟在当地建设投资约 226 亿美元的园区，面向 2 nm 或更先进制程，目标于 2031 年启动。",
+      "analysis": "规划投资和产能投放之间还有建设、设备安装与客户验证等阶段。",
+      "tags": [
+        "晶圆制造"
+      ],
+      "rank": 2,
+      "reported": "2026-12-16（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "semi-memory",
+      "section": "semi",
+      "date": "2026-12-16",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com/news/2026/12/16/insights-memory-spot-price-update-ddr5-prices-fall-5-28-nand-price-declines-expected-to-moderate/",
+      "title": "存储现货周报显示 DDR4 与 DDR5 报价回落",
+      "fact": "TrendForce 报告称，DDR5 现货报价下跌 5.28%，DDR4 1G×8 3200 MT/s 颗粒本周下跌 1.36% 至 40.14 美元。",
+      "analysis": "不同规格跌幅有别。评估采购成本时还需对照合约价及实际成交量。",
+      "tags": [
+        "DRAM"
+      ],
+      "rank": 3,
+      "reported": "2026-12-16（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "fin-us",
+      "section": "fin",
+      "date": "2026-12-17",
+      "source": "美联社",
+      "url": "https://apnews.com/article/06c2cab741b294aee574c10ebe5e6073",
+      "title": "芯片股带动美股反弹，纳指年内涨幅重回正值",
+      "fact": "美东时间周三，标普 500 上涨 1.2% 至 6974.08 点，纳指涨 1.5%，道指涨 0.4%。美光与英伟达等芯片股领涨，航空股受到油价上行压力。",
+      "analysis": "三大指数涨幅相差较大。判断市场回升是否广泛，可继续观察等权指数和行业涨跌分布。",
+      "tags": [
+        "美股"
+      ],
+      "rank": 1,
+      "reported": "2026-12-17 05:20（北京时间）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "fin-gold",
+      "section": "fin",
+      "date": "2026-12-17",
+      "source": "新华财经",
+      "url": "https://www.cnfin.com/dz-lb/detail/20261217/4510131_1.html",
+      "title": "纽约黄金期货下跌 1.65%，白银期货同步走低",
+      "fact": "纽约时间 16 日，交投最活跃的 2027 年 2 月黄金合约收于每盎司 3676.5 美元，较前日下跌 61.6 美元。白银期货跌 1.81%，收于每盎司 42.55 美元。",
+      "analysis": "比较不同市场报价时需核对交割月份与结算时点，尤其要区分期货结算价和现货报价。",
+      "tags": [
+        "贵金属"
+      ],
+      "rank": 2,
+      "reported": "2026-12-17（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "fin-retail",
+      "section": "fin",
+      "date": "2026-12-16",
+      "source": "美联社",
+      "url": "https://apnews.com/article/0af8eb936993c334f83d380ce24efb1c",
+      "title": "美国 11 月零售额环比持平",
+      "fact": "据美联社转述美国商务部数据，10 月零售额环比增幅修订为 0.3%，11 月与上月持平。汽油降价压低了部分名义销售额。",
+      "analysis": "判断实际消费量的变化，需要将加油站销售和其他零售类别拆开，并考虑各类商品价格。",
+      "tags": [
+        "美国经济"
+      ],
+      "rank": 3,
+      "reported": "2026-12-16 21:37（北京时间）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "opt-ivs",
+      "section": "opt",
+      "date": "2026-12-16",
+      "source": "The Journal of Chemical Physics",
+      "url": "https://doi.org/10.1063/5.0358909",
+      "title": "飞秒瞬态吸收与受激拉曼追踪电荷分离前的分子振动",
+      "fact": "研究者对热活化延迟荧光分子 BNO 联用宽带飞秒瞬态吸收与受激拉曼光谱。约 1581 cm⁻¹ 的振动模式快速蓝移，提示给体环趋向平面化，随后出现电荷分离产物。",
+      "analysis": "研究把振动频率变化与电子态动力学对齐。对其他材料做类似分析时，需先校准两路光谱的时间零点。",
+      "tags": [
+        "相干振动",
+        "瞬态吸收"
+      ],
+      "rank": 1,
+      "reported": "2026-12-16（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "opt-halide",
+      "section": "opt",
+      "date": "2026-12-16",
+      "source": "Optics Letters",
+      "url": "https://doi.org/10.1364/ol.622934",
+      "title": "飞秒激光在钙钛矿中直接写出 2 μm 多色图案",
+      "fact": "研究者通过改变激光功率与扫描速度控制局部卤素交换，发光峰可在 485 至 640 nm 间调节。反转供体与接收层后，还能在不发光的氯化铅背景上写出微结构。",
+      "analysis": "2 μm 是论文报告的最小图案线宽。器件应用还需要核对相邻像素的光谱串扰及长期颜色稳定性。",
+      "tags": [
+        "飞秒激光",
+        "钙钛矿"
+      ],
+      "rank": 2,
+      "reported": "2026-12-16（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "opt-heat",
+      "section": "opt",
+      "date": "2026-12-16",
+      "source": "The Journal of Physical Chemistry C",
+      "url": "https://doi.org/10.1021/acs.jpcc.6c05986",
+      "title": "金属纳米颗粒受飞秒激发后，散热瓶颈随尺寸和介质改变",
+      "fact": "研究通过尺度分析比较颗粒尺寸、表面配体和周围介质如何改变局域等离激元激发后的热传递。计算显示，冷却过程可从受界面限制转向受介质热扩散限制。",
+      "analysis": "解释瞬态信号时，若只依据衰减时间判断界面热阻，可能忽略介质与尺寸的共同作用。",
+      "tags": [
+        "理论研究",
+        "超快热传输"
+      ],
+      "rank": 3,
+      "reported": "2026-12-16（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    }
   ]
 };
 
@@ -8080,5 +8447,101 @@ const editions = {
       }
     ],
     "disclaimer": "本期由本站独立采编，研究日期按在线记录标注。文中区分实测结果、数值模拟和仪器设计值。"
+  },
+  "2026-12-17": {
+    "referencePending": true,
+    "cutoff": "09:08",
+    "tzLabel": "北京时间（UTC+8）",
+    "sectors": [
+      {
+        "id": "ai",
+        "num": "01",
+        "name": "AI 发展",
+        "en": "AI DEVELOPMENT",
+        "core": "实时对话模型、就业追踪和防御工具的开放范围。"
+      },
+      {
+        "id": "semi",
+        "num": "02",
+        "name": "半导体",
+        "en": "SEMICONDUCTORS",
+        "core": "美光与苹果扩大采购合作，台积电海外布局与存储现货价格受到关注。"
+      },
+      {
+        "id": "fin",
+        "num": "03",
+        "name": "世界金融市场",
+        "en": "GLOBAL MARKETS",
+        "core": "美股反弹，金银期货走低，美国零售额环比持平。"
+      },
+      {
+        "id": "opt",
+        "num": "04",
+        "name": "超快光学",
+        "en": "ULTRAFAST OPTICS",
+        "core": "相干振动、电荷分离和飞秒激光材料加工。"
+      }
+    ],
+    "cover": [
+      "从相干振动到电荷分离，如何捕捉分子变形的瞬间？",
+      "本期还关注四光子 PEEM 的近场增强、超薄叠层电池的空间辐照表现，以及美光与苹果的存储合作。",
+      "opt-ivs",
+      "peem-q",
+      "space-geo",
+      "semi-micron"
+    ],
+    "researchNotes": {
+      "peem": "近三个月可核验且未刊的直接相关研究不足，回溯至 9 月上旬，选读静电畴、催化表面和飞秒近场三项实验。",
+      "solar": "空间选读区分器件、薄膜及添加剂筛选，器件栏比较 65 cm² 模组、有机叠层和硅叠层。"
+    },
+    "signals": [
+      {
+        "title": "非线性信号峰值取决于激发条件",
+        "text": "在 100 fs 激发下，光电子产额随腔品质因子先升后降，比较实验时需要同时记录脉宽。",
+        "refs": [
+          "peem-q"
+        ]
+      },
+      {
+        "title": "对照辐照结果要先看测量对象",
+        "text": "功率、薄膜吸收和金属铅比例分别反映不同层面的变化。",
+        "refs": [
+          "space-geo",
+          "space-mapbi",
+          "space-additive"
+        ]
+      },
+      {
+        "title": "存储采购与现货行情分化",
+        "text": "长期采购承诺扩大之际，部分 DRAM 现货报价仍在下降。",
+        "refs": [
+          "semi-micron",
+          "semi-memory"
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "title": "从单结效率走向模组可靠性",
+        "basis": "组氨酸研究比较单结和模组，硅叠层研究报告冷热循环后的性能。",
+        "counter": "恒温热应力与反复冷热循环对应的失效路径可能不同。",
+        "watch": "对比认证面积、封装条件和工作点跟踪时间。",
+        "refs": [
+          "solar-his",
+          "solar-aza"
+        ]
+      },
+      {
+        "title": "不同时间尺度的光谱需要交叉验证",
+        "basis": "分子振动和电荷分离可通过两类光谱追踪，纳米颗粒冷却还受界面影响。",
+        "counter": "不同材料的振动与热响应可能重叠，单一时间常数难以区分机制。",
+        "watch": "比较激发强度依赖和不同探测波段的响应。",
+        "refs": [
+          "opt-ivs",
+          "opt-heat"
+        ]
+      }
+    ],
+    "disclaimer": "本期独立采编。空间辐照等效时间为地面试验条件，不能直接当作在轨寿命。PEEM 选读为 9 月上旬补录。"
   }
 };
