@@ -6590,6 +6590,421 @@ const issues = {
       "opinions": [],
       "moreSources": []
     }
+  ],
+  "2026-12-18": [
+    {
+      "id": "peem-grain",
+      "section": "peem",
+      "date": "2026-11-16",
+      "source": "Journal of the American Chemical Society",
+      "url": "https://doi.org/10.1021/jacs.6c19847",
+      "title": "720 nm 光照后，怎样用 PEEM 比较钙钛矿晶粒的带隙内态？",
+      "fact": "研究团队在铅卤钙钛矿薄膜上选择光照区域和未照区域，分能量采集 PEEM 图像。光照后分别观察结合能 2.1 eV 和 0.6 eV 附近的信号，再将不同晶粒的光电子谱按 1.9 eV 附近的峰强归一化。",
+      "analysis": "这种处理便于比较带隙内信号与价带信号的相对强度。若要判断缺陷态的绝对变化，还应保留原始计数并核对各晶粒的归一化分母。",
+      "tags": [
+        "实验研究",
+        "能量过滤PEEM",
+        "钙钛矿"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "peem-termination",
+      "section": "peem",
+      "date": "2026-10-19",
+      "source": "Nano Letters",
+      "url": "https://doi.org/10.1021/acs.nanolett.6c01819",
+      "title": "用 XPS-PEEM 区分 CoNb₄Se₈ 解理面的两种终止区域",
+      "fact": "作者结合光电子能谱显微成像、低能电子衍射和微区角分辨光电子能谱，对照钴终止与硒终止表面。两种区域呈现不同的表面电子态，补充材料给出了 XPS-PEEM 和衍射测量。",
+      "analysis": "先确定终止层的空间分布，有助于判断微区能谱是否混入另一种表面贡献。解释费米面差异时需要把表面态纳入分析。",
+      "tags": [
+        "实验研究",
+        "XPS-PEEM",
+        "微区能谱"
+      ],
+      "rank": 2
+    },
+    {
+      "id": "peem-titania",
+      "section": "peem",
+      "date": "2026-08-24",
+      "source": "Applied Surface Science",
+      "url": "https://doi.org/10.1016/j.apsusc.2026.168148",
+      "title": "用 C 1s 信号绘制二氧化钛两相界面附近的光催化活性",
+      "fact": "研究者先让乙酸吸附在锐钛矿与金红石表面，再用 XPEEM 记录紫外照射下的 C 1s 谱变化。结合局部衍射与拉曼测量定位界面后，作者发现界面附近活性较高，向两侧晶相内部逐渐降低。",
+      "analysis": "C 1s 信号会随乙酸分解和脱附改变。将光电子图像与独立测得的相界位置叠加，才能分析活性如何随距离变化。",
+      "tags": [
+        "实验研究",
+        "XPEEM",
+        "光催化"
+      ],
+      "rank": 3
+    },
+    {
+      "id": "space-cadence",
+      "section": "solar",
+      "date": "2026-10-05",
+      "source": "Solar Energy",
+      "url": "https://doi.org/10.1016/j.solener.2026.115190",
+      "title": "模拟轨道明暗交替时，只记录累计光照时间会遗漏什么？",
+      "fact": "研究重新分析两组公开数据。在光照与黑暗各累计 10 小时的实验中，把半周期从 30 秒到 120 秒分组，归一化效率保持率的最大差距达到 19.50 个百分点。加入 25 至 55 °C 的同步温度变化后，原有明暗切换模型失效。",
+      "analysis": "这项分析可用于设计地面筛选方案。报告热循环时应同时列出明暗顺序、周期和温度幅度，现有模型无法直接推算轨道寿命。",
+      "tags": [
+        "数据再分析",
+        "明暗循环",
+        "热疲劳"
+      ],
+      "rank": 1,
+      "topic": "space"
+    },
+    {
+      "id": "space-ga",
+      "section": "solar",
+      "date": "2026-09-15",
+      "source": "ACS Applied Energy Materials",
+      "url": "https://doi.org/10.1021/acsaem.6c02575",
+      "title": "胍离子加入碘化铅钙钛矿后，辐照稳定性与晶体结构如何关联？",
+      "fact": "作者结合超快瞬态吸收、开路电压衰减和 X 射线衍射，比较不同胍离子含量和电子传输层，并开展质子、电子与紫外辐照测试。低胍含量配合氧化锡的优选样品保留三维晶格，未检出准二维相特征。",
+      "analysis": "研究报告含胍器件在电离辐照下有较好的电压保持能力。比较配方时还需控制传输层和相组成，才能分辨添加剂的作用。",
+      "tags": [
+        "实验研究",
+        "电离辐照",
+        "空间光伏"
+      ],
+      "rank": 2,
+      "topic": "space"
+    },
+    {
+      "id": "space-proton15",
+      "section": "solar",
+      "date": "2026-08-25",
+      "source": "Materials Letters",
+      "url": "https://doi.org/10.1016/j.matlet.2026.141513",
+      "title": "15.5 MeV 质子辐照后，混合阳离子电池的电流和填充因子下降",
+      "fact": "实验将质子注量从 5×10¹⁴ 扩展至 5×10¹⁵ cm⁻²。论文报告器件初始效率为 18.4%，辐照后仍有 5.8% 的转换效率，损失主要来自短路电流密度与填充因子下降。",
+      "analysis": "5.8% 是辐照后的绝对效率，约为初始效率的 32%。比较不同辐照论文时还要确认质子能量和器件覆盖层。",
+      "tags": [
+        "实验研究",
+        "质子辐照",
+        "器件损伤"
+      ],
+      "rank": 3,
+      "topic": "space"
+    },
+    {
+      "id": "space-am0",
+      "section": "solar",
+      "date": "2026-07-28",
+      "source": "ACS Energy Letters",
+      "url": "https://doi.org/10.1021/acsenergylett.6c00992",
+      "title": "全钙钛矿叠层在低轨温度循环中，哪一结先出现损失？",
+      "fact": "研究在 AM0 光照条件下跟踪最大功率点，测试温区覆盖 −100 至 100 °C。宽带隙子电池在 50 °C 以上出现明显相分离，45 分钟暗态冷却只能部分恢复。低温下，窄带隙铅锡子电池的载流子提取受到限制。",
+      "analysis": "两结在不同温区受到不同机制限制。只在室温测循环前后效率，可能漏掉升温时出现、冷却后部分恢复的损失。",
+      "tags": [
+        "实验研究",
+        "AM0",
+        "全钙钛矿叠层"
+      ],
+      "rank": 4,
+      "topic": "space"
+    },
+    {
+      "id": "solar-shuttle",
+      "section": "solar",
+      "date": "2026-12-17",
+      "source": "ACS Energy Letters",
+      "url": "https://doi.org/10.1021/acsenergylett.6c02715",
+      "title": "多路径氧化还原循环用于修复倒置电池缺陷",
+      "fact": "研究者把巯基乙酸异丙酯引入钙钛矿，构建可通过多条路径再生的氧化还原体系。单结器件最高效率为 26.74%，认证效率为 26.3%。未封装器件在连续光照运行 1000 小时后保留初始效率的 91%。",
+      "analysis": "实验同时观察到残余应力降低和非辐射复合减弱。判断长期修复能力还需要追踪添加剂及反应产物随运行时间的变化。",
+      "tags": [
+        "实验研究",
+        "倒置单结",
+        "缺陷修复"
+      ],
+      "rank": 1,
+      "topic": "devices"
+    },
+    {
+      "id": "solar-orientation",
+      "section": "solar",
+      "date": "2026-12-14",
+      "source": "Small",
+      "url": "https://doi.org/10.1002/smll.77169",
+      "title": "调节准二维薄膜取向，硅叠层效率达到 26.75%",
+      "fact": "团队通过水分辅助热处理改变晶体取向，让载流子有机会绕过局部传输势垒。1.60 eV 准二维单结效率为 21.27%，连续光照 2300 小时后保留初始性能的 83%。与绒面硅集成的单片叠层效率为 26.75%。",
+      "analysis": "2300 小时测试对应准二维单结。评价叠层运行寿命，还需跟踪互连层和两结电流匹配的变化。",
+      "tags": [
+        "实验研究",
+        "准二维",
+        "硅叠层"
+      ],
+      "rank": 2,
+      "topic": "devices"
+    },
+    {
+      "id": "solar-printed",
+      "section": "solar",
+      "date": "2026-11-23",
+      "source": "Advanced Materials",
+      "url": "https://doi.org/10.1002/adma.75783",
+      "title": "30 cm 见方全印刷模组的认证效率为 18.04%",
+      "fact": "研究用金属螯合分子改善埋底界面。碳电极模组按 563.78 cm² 有效面积测得效率 19.26%，按 487.6 cm² 掩膜面积认证为 18.04%。未封装模组在 65 °C 最大功率点跟踪 1130 小时后，效率保持率超过 90%。",
+      "analysis": "两组效率使用的面积定义不同。对照其他模组时应分别列出外形尺寸、有效面积和认证掩膜面积。",
+      "tags": [
+        "实验研究",
+        "大面积模组",
+        "全印刷"
+      ],
+      "rank": 3,
+      "topic": "devices"
+    },
+    {
+      "id": "ai-research",
+      "section": "ai",
+      "date": "2026-12-17",
+      "source": "Google.org",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+      "title": "谷歌资助九家科研机构验证 AI 提出的假设",
+      "fact": "Google.org 宣布与 Google DeepMind 合作，为九家科研机构提供经费、算力与模型访问权限，支持癌症治疗、作物病害防治和罕见病等方向的实验。",
+      "analysis": "衡量此类计划的成效，可以记录从提出假设到完成实验的时间、被证伪的方案比例和独立复现结果。",
+      "tags": [
+        "科研AI"
+      ],
+      "rank": 1,
+      "reported": "2026-12-17（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "ai-traffic",
+      "section": "ai",
+      "date": "2026-12-17",
+      "source": "Google Research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
+      "title": "谷歌披露超过百座城市采用交通信号优化项目",
+      "fact": "Google Green Light 根据地图交通趋势分析车辆启停，并向城市提出信号灯配时建议。公司称这一项目已在全球超过 100 座城市运行。",
+      "analysis": "公司发布的是部分路口的改善上限。评估全城效果还需对照周边路口的排队长度和通行时间。",
+      "tags": [
+        "交通优化"
+      ],
+      "rank": 2,
+      "reported": "2026-12-17（来源发布日）",
+      "opinions": [
+        {
+          "who": "Google Research（Green Light 团队）",
+          "when": "2026-12-17",
+          "quote": "谷歌称，调整信号灯配时后，路口车辆停车次数最多可减少 30%，排放最多可降低 10%。",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/"
+        }
+      ],
+      "moreSources": []
+    },
+    {
+      "id": "ai-finance",
+      "section": "ai",
+      "date": "2026-12-17",
+      "source": "Google",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "title": "Google Finance 在 iOS 推出带来源链接的 AI 问答",
+      "fact": "谷歌在 iOS 全球推出 Google Finance 应用，提供自选列表、行情图表、跨设备投资组合和带网页链接的 AI 回答。",
+      "analysis": "用户核对行情解释时，可以先检查引用页面的发布时间与交易时段是否一致。",
+      "tags": [
+        "金融信息"
+      ],
+      "rank": 3,
+      "reported": "2026-12-17（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "semi-micron",
+      "section": "semi",
+      "date": "2026-12-17",
+      "source": "Micron",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+      "title": "美光季度收入升至 636.1 亿美元",
+      "fact": "美光公布截至 12 月 3 日的 2027 财年第一季度业绩，收入由上一季度的 542.3 亿美元增加至 636.1 亿美元，按美国通用会计准则计算的净利润为 472.1 亿美元。",
+      "analysis": "分析收入增长的来源，还需分别比较存储产品售价、按比特计的出货量与产品组合。",
+      "tags": [
+        "存储",
+        "财报"
+      ],
+      "rank": 1,
+      "reported": "2026-12-17（来源发布日）",
+      "opinions": [
+        {
+          "who": "Sanjay Mehrotra（美光董事长兼首席执行官）",
+          "when": "2026-12-17",
+          "quote": "他表示本季度收入和每股收益均超出此前指引上限，并预计下一季度仍有望刷新纪录。",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+        }
+      ],
+      "moreSources": []
+    },
+    {
+      "id": "semi-zte",
+      "section": "semi",
+      "date": "2026-12-17",
+      "source": "日经（经 TrendForce）",
+      "url": "https://www.trendforce.com/news/2026/12/17/news-cxmt-to-take-us340-million-stake-in-telecom-giant-zte-deepening-chinas-ai-supply-chain-ties/",
+      "title": "长鑫存储据报拟入股中兴通讯",
+      "fact": "TrendForce 转引日经报道，长鑫存储拟以约 3.4 亿美元取得中兴通讯 3% 股份，涉及存储芯片与通信设备厂商之间的股权合作。",
+      "analysis": "股权比例不能直接换算为采购份额，具体合作安排仍需查看公司披露。",
+      "tags": [
+        "股权合作"
+      ],
+      "rank": 2,
+      "reported": "2026-12-17（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "semi-lp",
+      "section": "semi",
+      "date": "2026-12-17",
+      "source": "The Elec（经 TrendForce）",
+      "url": "https://www.trendforce.com/news/2026/12/17/news-samsung-expects-ai-servers-to-lead-lpddr6-adoption-in-2027-as-high-costs-slow-mobile-transition/",
+      "title": "三星预计 AI 服务器将率先采用 LPDDR6",
+      "fact": "据 TrendForce 转述 The Elec，三星存储产品规划负责人讨论了下一代低功耗内存的导入节奏。较高的成本可能减慢手机市场升级速度。",
+      "analysis": "可跟踪服务器平台验证进度和终端采购报价，判断成本何时允许更广泛采用。",
+      "tags": [
+        "LPDDR6"
+      ],
+      "rank": 3,
+      "reported": "2026-12-17（来源发布日）",
+      "opinions": [
+        {
+          "who": "Choi Jang-seok（三星电子存储产品规划负责人）",
+          "when": "12 月 17 日报道转述",
+          "quote": "他预计 2027 年 AI 服务器有望先于手机市场导入 LPDDR6。",
+          "url": "https://www.trendforce.com/news/2026/12/17/news-samsung-expects-ai-servers-to-lead-lpddr6-adoption-in-2027-as-high-costs-slow-mobile-transition/"
+        }
+      ],
+      "moreSources": []
+    },
+    {
+      "id": "semi-inp",
+      "section": "semi",
+      "date": "2026-12-18",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com/news/2026/12/18/news-daqing-yitai-semiconductor-begins-volume-inp-shipments-targets-750k-wafer-capacity-in-2027/",
+      "title": "大庆磷化铟项目进入批量出货阶段",
+      "fact": "据 TrendForce 报道，大庆 Yitai Semiconductor 的磷化铟项目已开始批量交付，企业提出 2027 年达到 75 万片产能的目标。",
+      "analysis": "规划产能和实际交付量需分开统计，尤其要关注晶圆尺寸、成品率与客户验证。",
+      "tags": [
+        "磷化铟"
+      ],
+      "rank": 4,
+      "reported": "2026-12-18（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "fin-us",
+      "section": "fin",
+      "date": "2026-12-18",
+      "source": "美联社",
+      "url": "https://apnews.com/article/b2472dc7c7411c261a8b7c7834f58d33",
+      "title": "美股周四大涨，纳指涨 4.1%，道指涨逾千点",
+      "fact": "美国当地时间 17 日，标普 500 涨 3.2% 至 7196.60 点，道指涨 1057.37 点至 48973.79 点，纳指收于 24420.18 点。英伟达是推动标普上涨的主要个股。",
+      "analysis": "美光股价在财报公布前已上涨。解释当日指数变化时，需要把盘中预期和盘后财报分开。",
+      "tags": [
+        "美股"
+      ],
+      "rank": 1,
+      "reported": "2026-12-18 05:40（北京时间）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "fin-oil",
+      "section": "fin",
+      "date": "2026-12-18",
+      "source": "新华社",
+      "url": "https://www.xinhuanet.com/fortune/20261218/1f28f264478249bd9d64541694203d48/c.html",
+      "title": "纽约与伦敦原油期货均上涨约 4%",
+      "fact": "17 日收盘，纽约 1 月交货的轻质原油上涨 3.17 美元至每桶 81.51 美元，伦敦 2 月交货的布伦特原油上涨 3.48 美元至每桶 89.66 美元。",
+      "analysis": "两份合约的交割月份不同，比较油种价差时还要考虑期限结构。",
+      "tags": [
+        "原油"
+      ],
+      "rank": 2,
+      "reported": "2026-12-18 04:46（北京时间）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "fin-claims",
+      "section": "fin",
+      "date": "2026-12-17",
+      "source": "美联社",
+      "url": "https://apnews.com/article/5580b6db038c91dcd77b3406cb38111a",
+      "title": "美国首次申请失业救济人数降至 18.1 万",
+      "fact": "据美联社转引美国劳工部数据，首次申请人数较前一周减少 1.4 万人，与年内最低水平持平。持续领取救济人数增加 3 万人至 168 万人。",
+      "analysis": "两项统计覆盖的人群与观察周次不同，判断就业市场变化可结合首次申请人数的四周移动平均值。",
+      "tags": [
+        "就业"
+      ],
+      "rank": 3,
+      "reported": "2026-12-17 21:33（北京时间）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "opt-switch",
+      "section": "opt",
+      "date": "2026-12-17",
+      "source": "ACS Photonics",
+      "url": "https://doi.org/10.1021/acsphotonics.6c02802",
+      "title": "准二维钙钛矿纳米片在皮秒内改变发光偏振",
+      "fact": "研究团队发现，取向排列的纳米片薄膜在低激发下以 p 偏振边缘发光为主，超过 6.47 μJ/cm² 的放大自发辐射阈值后转为 s 偏振，线偏振度达 91.39%。",
+      "analysis": "超快光谱与光学模型提示，不对称波导限制有利于 s 偏振模式。核对阈值时需记录泵浦光斑和薄膜取向。",
+      "tags": [
+        "实验研究",
+        "超快光谱"
+      ],
+      "rank": 1,
+      "reported": "2026-12-17（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "opt-amp",
+      "section": "opt",
+      "date": "2026-12-17",
+      "source": "Instruments and Experimental Techniques",
+      "url": "https://doi.org/10.1134/s0020441226701149",
+      "title": "铬掺杂镁橄榄石激光系统在 1240 nm 输出约 3 mJ 脉冲",
+      "fact": "实验用 1064 nm、约 10 ns、10 Hz 的泵浦源驱动放大系统。泵浦能量约 12 mJ 时，再生放大输出 670 μJ。后续多程放大经过六程后，脉冲能量约 3 mJ。",
+      "analysis": "两组能量对应不同放大级。评估样品处峰值强度还需测量压缩后的脉宽与焦斑。",
+      "tags": [
+        "实验研究",
+        "飞秒放大"
+      ],
+      "rank": 2,
+      "reported": "2026-12-17（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "opt-at",
+      "section": "opt",
+      "date": "2026-12-17",
+      "source": "The Journal of Physical Chemistry Letters",
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03408",
+      "title": "介质极性如何改变腺嘌呤与胸腺嘧啶碱基对的超快弛豫？",
+      "fact": "研究以多层多组态含时 Hartree 方法模拟碱基对受紫外激发后的非绝热动力学。提高连续介质极性会增加从腺嘌呤到胸腺嘧啶的电子密度转移，但电荷转移态布居依旧很低。",
+      "analysis": "电子密度偏移和独立电荷转移态的形成是两个可区分的量。实验对照需说明光谱信号对应哪一个量。",
+      "tags": [
+        "理论研究",
+        "超快动力学"
+      ],
+      "rank": 3,
+      "reported": "2026-12-17（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    }
   ]
 };
 
@@ -8543,5 +8958,101 @@ const editions = {
       }
     ],
     "disclaimer": "本期独立采编。空间辐照等效时间为地面试验条件，不能直接当作在轨寿命。PEEM 选读为 9 月上旬补录。"
+  },
+  "2026-12-18": {
+    "referencePending": true,
+    "cutoff": "09:04",
+    "tzLabel": "北京时间（UTC+8）",
+    "sectors": [
+      {
+        "id": "ai",
+        "num": "01",
+        "name": "AI 发展",
+        "en": "AI DEVELOPMENT",
+        "core": "AI 资助计划进入实验验证，交通配时与金融问答扩大应用。"
+      },
+      {
+        "id": "semi",
+        "num": "02",
+        "name": "半导体",
+        "en": "SEMICONDUCTORS",
+        "core": "美光发布季报，低功耗存储与磷化铟供应出现新动向。"
+      },
+      {
+        "id": "fin",
+        "num": "03",
+        "name": "世界金融市场",
+        "en": "GLOBAL MARKETS",
+        "core": "美股和油价走高，美国初请失业救济人数回落。"
+      },
+      {
+        "id": "opt",
+        "num": "04",
+        "name": "超快光学",
+        "en": "ULTRAFAST OPTICS",
+        "core": "钙钛矿偏振切换、飞秒激光放大和碱基对弛豫。"
+      }
+    ],
+    "cover": [
+      "用 PEEM 比较钙钛矿晶粒光照前后的变化",
+      "本期还关注准二维纳米片的皮秒偏振切换、空间电池的温度循环和美光季度业绩。",
+      "peem-grain",
+      "opt-switch",
+      "space-am0",
+      "semi-micron"
+    ],
+    "researchNotes": {
+      "peem": "近三个月内筛得两篇未刊且可核验的相关论文，另补录 8 月 24 日的光催化成像实验。",
+      "solar": "近期未重复的空间研究不足，补录 7 至 9 月的辐照和 AM0 测试。器件栏覆盖倒置单结、硅叠层与印刷模组。"
+    },
+    "signals": [
+      {
+        "title": "归一化改变图谱的读法",
+        "text": "比较晶粒的带隙内态时，需要同时保留价带峰强和原始计数。",
+        "refs": [
+          "peem-grain"
+        ]
+      },
+      {
+        "title": "明暗顺序影响效率保持率",
+        "text": "累计光照相同也可能得到不同结果，宽带隙电池在暗态恢复的时间值得单独记录。",
+        "refs": [
+          "space-cadence",
+          "space-am0"
+        ]
+      },
+      {
+        "title": "区分交易时点与业绩披露",
+        "text": "美光股价在业绩发布前上涨，盘后公布的收入应与此前预期对照。",
+        "refs": [
+          "fin-us",
+          "semi-micron"
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "title": "局部成分与电子态需要同一区域的证据",
+        "basis": "晶粒光电子谱、解理面终止层和两相界面的研究都依赖空间定位。",
+        "counter": "测量深度与能量窗口不同，邻近区域的信号也可能重叠。",
+        "watch": "保存扫描位置、能量窗口和光照历史，比较重复测量。",
+        "refs": [
+          "peem-grain",
+          "peem-termination",
+          "peem-titania"
+        ]
+      },
+      {
+        "title": "空间试验逐步纳入器件运行过程",
+        "basis": "质子辐照提供电流损失信息，带负载温度循环又显示两结的不同限制。",
+        "counter": "地面单项实验不能完整反映轨道环境。",
+        "watch": "核对注量、覆盖层、温度范围和最大功率点跟踪条件。",
+        "refs": [
+          "space-proton15",
+          "space-am0"
+        ]
+      }
+    ],
+    "disclaimer": "本期独立采编。研究选读标明在线日期，地面试验与模型结果均按各自条件解读。"
   }
 };
