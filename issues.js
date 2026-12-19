@@ -7005,6 +7005,403 @@ const issues = {
       "opinions": [],
       "moreSources": []
     }
+  ],
+  "2026-12-19": [
+    {
+      "id": "peem-trspv",
+      "section": "peem",
+      "date": "2026-09-09",
+      "source": "Advanced Energy Materials",
+      "url": "https://doi.org/10.1002/aenm.71531",
+      "title": "时间分辨 PEEM 怎样补充光催化颗粒的电荷分离测量？",
+      "fact": "这篇综述对照颗粒光催化剂的时空表征手段，讨论表面光电压和时间分辨 PEEM 在二维二硫化钼薄片上的应用。已有研究观察到多条超快弛豫通道，并分析了缺陷的影响。",
+      "analysis": "比较局部光电子信号与空间平均光电压之前，应核对两者的探测面积与激发条件。文中薄片结果来自被综述的工作。",
+      "tags": [
+        "方法综述",
+        "TR-PEEM",
+        "表面光电压"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "peem-lsmo",
+      "section": "peem",
+      "date": "2026-08-14",
+      "source": "Physical Review Materials",
+      "url": "https://doi.org/10.1103/29ql-nkgl",
+      "title": "锰氧化物薄膜变厚，反铁磁畴先变大再缩小",
+      "fact": "研究团队用 XPEEM 比较厚度为 5 至 50 个晶胞的外延锰氧化物薄膜。10 个晶胞厚的样品中，特征畴尺寸约为 0.3 μm，15 至 16 个晶胞时为 3 至 5 μm，50 个晶胞时回落至约 1 μm。",
+      "analysis": "同一厚度下，基底台阶也会改变畴结构。作者从界面和体内两类缺陷对畴壁的钉扎作用解释这一变化。",
+      "tags": [
+        "实验研究",
+        "XPEEM",
+        "反铁磁畴"
+      ],
+      "rank": 2
+    },
+    {
+      "id": "peem-euv",
+      "section": "peem",
+      "date": "2026-08-10",
+      "source": "Applied Optics",
+      "url": "https://doi.org/10.1364/ao.603679",
+      "title": "利用 PEEM 图像估计极紫外光刻掩模的相位缺陷形貌",
+      "fact": "作者把含吸收体图案的掩模图像输入采用迁移学习的残差网络，区分凸起和凹坑，并估计位置与三维形貌。研究报告的缺陷高度与半高全宽重建均方根误差分别约 0.34 和 0.6 nm。",
+      "analysis": "重建误差描述模型在测试数据上的预测表现。评价仪器本身的空间分辨率还需单独的标定实验。",
+      "tags": [
+        "方法研究",
+        "PEEM图像",
+        "掩模检测"
+      ],
+      "rank": 3
+    },
+    {
+      "id": "peem-sm",
+      "section": "peem",
+      "date": "2026-07-29",
+      "source": "Chemistry of Materials",
+      "url": "https://doi.org/10.1021/acs.chemmater.6c00161",
+      "title": "XAS-PEEM 定位氧化铈岛上的钐掺杂",
+      "fact": "团队在 Ru(0001) 上制备掺钐氧化铈岛，利用钐 M₅ 吸收边的空间分辨谱确认钐主要分布在氧化铈岛上。实时低能电子显微镜与微区衍射进一步追踪还原过程。",
+      "analysis": "作者结合计算提出，掺杂引入的氧空位与晶格膨胀有利于进一步还原。元素分布图提供掺杂位置证据，空位演化还需价态和结构数据支撑。",
+      "tags": [
+        "实验研究",
+        "XAS-PEEM",
+        "氧空位"
+      ],
+      "rank": 4
+    },
+    {
+      "id": "space-run",
+      "section": "solar",
+      "date": "2026-12-15",
+      "source": "Joule",
+      "url": "https://doi.org/10.1016/j.joule.2026.102785",
+      "title": "极端热循环后重新带载，宽带隙电池的潜在损伤才显现",
+      "fact": "研究者将热循环与循环后的光照和载流子提取分开，结合工作状态光谱、深能级瞬态谱与二次离子质谱比较界面结构。采用稳定接触层的叠层电池在累计 100 次循环中先出现光电流损失，随后衰减放缓。",
+      "analysis": "只记录温度循环结束时的效率，可能漏掉重新运行后才显现的退化。复测时要记录光照、负载及恢复时长。",
+      "tags": [
+        "实验研究",
+        "空间热循环",
+        "叠层"
+      ],
+      "rank": 1,
+      "topic": "space"
+    },
+    {
+      "id": "space-flight",
+      "section": "solar",
+      "date": "2026-09-01",
+      "source": "Advanced Energy Materials",
+      "url": "https://doi.org/10.1002/aenm.71515",
+      "title": "钙钛矿硅叠层在 37.29 km 高度开展近空间飞行测试",
+      "fact": "团队调整烷基氯化铵添加剂的链长，减慢挥发过程，改善绒面硅上的钙钛矿覆盖。研究报告叠层效率达 31.1%，并在最高 37.29 km 的飞行中开展测量与校准。",
+      "analysis": "31.1% 是论文报告的器件效率，不能直接当作高空实测值。近空间飞行也无法覆盖长期在轨辐照。",
+      "tags": [
+        "实验研究",
+        "近空间飞行",
+        "硅叠层"
+      ],
+      "rank": 2,
+      "topic": "space"
+    },
+    {
+      "id": "space-iodine",
+      "section": "solar",
+      "date": "2026-08-14",
+      "source": "Advanced Functional Materials",
+      "url": "https://doi.org/10.1002/adfm.77692",
+      "title": "纯碘宽带隙电池在 135 次模拟低轨循环后保留八成效率",
+      "fact": "作者比较三种卤代萘分子，利用卤键限制碘离子迁移。2-碘萘处理器件在 240 至 330 K 的模拟低轨光热循环中完成 135 次循环后，效率保持率为 80%。",
+      "analysis": "循环次数与实际轨道运行天数之间还需考虑明暗时长、温度变化速度与辐射条件。",
+      "tags": [
+        "实验研究",
+        "低轨模拟",
+        "光热循环"
+      ],
+      "rank": 3,
+      "topic": "space"
+    },
+    {
+      "id": "solar-fluorine",
+      "section": "solar",
+      "date": "2026-12-18",
+      "source": "Advanced Energy Materials",
+      "url": "https://doi.org/10.1002/aenm.71997",
+      "title": "改变自组装分子的氟化位置，倒置单结认证效率达 26.39%",
+      "fact": "研究者在氧化镍表面对照三种结构相近的分子，受体侧氟化的 EPA-2FBT-BA 形成更紧密的堆积。最高效率为 27.05%，孔径面积 1 cm² 的器件效率为 25.86%。",
+      "analysis": "未封装器件在 ISOS-L-1 条件下运行 1000 小时后保留初始效率的 96%。比较面积放大损失时需区分最高值与独立认证值。",
+      "tags": [
+        "实验研究",
+        "倒置单结",
+        "自组装层"
+      ],
+      "rank": 1,
+      "topic": "devices"
+    },
+    {
+      "id": "solar-rpd",
+      "section": "solar",
+      "date": "2026-12-18",
+      "source": "Advanced Functional Materials",
+      "url": "https://doi.org/10.1002/adfm.80336",
+      "title": "室温反应等离子体沉积氧化锡用于单片硅叠层",
+      "fact": "作者将室温沉积的氧化锡用作顶电池窗口结构中的缓冲层，与原子层沉积工艺对照。钙钛矿硅叠层效率达到 31.54%，连续光照 500 小时后保留初始效率的 93.5%。",
+      "analysis": "窗口层同时影响透光、导电和后续溅射损伤。评估工艺放大时还需比较片内均匀性和沉积速率。",
+      "tags": [
+        "实验研究",
+        "硅叠层",
+        "窗口层"
+      ],
+      "rank": 2,
+      "topic": "devices"
+    },
+    {
+      "id": "solar-atau",
+      "section": "solar",
+      "date": "2026-12-18",
+      "source": "Small",
+      "url": "https://doi.org/10.1002/smll.77280",
+      "title": "可印刷碳电极小模组按孔径面积计算效率为 18.7%",
+      "fact": "团队在二氧化钛、氧化锆和碳组成的多孔骨架中引入乙酰牛磺酸调节结晶。单电池效率达到 22.1%。小模组按 52.7 cm² 有效面积计算为 20.4%，按 57.3 cm² 孔径面积计算为 18.7%。",
+      "analysis": "两组面积与效率相乘后非常接近。同一模组采用不同面积口径，效率可相差 1.7 个百分点。",
+      "tags": [
+        "实验研究",
+        "印刷模组",
+        "碳电极"
+      ],
+      "rank": 3,
+      "topic": "devices"
+    },
+    {
+      "id": "ai-helium",
+      "section": "ai",
+      "date": "2026-12-18",
+      "source": "Google DeepMind",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "title": "谷歌推出面向高频调用的 Gemini Helium",
+      "fact": "谷歌宣布通过 Gemini API、Google AI Studio、Gemini 应用和搜索提供 Helium，主打多步骤任务的响应速度与成本。",
+      "analysis": "输出长度减少能降低部分费用。批量部署还要对照任务成功率、输入长度和重试次数。",
+      "tags": [
+        "推理成本"
+      ],
+      "rank": 1,
+      "reported": "2026-12-18（来源发布日）",
+      "opinions": [
+        {
+          "who": "Koray Kavukcuoglu（谷歌首席 AI 架构师）",
+          "when": "2026-12-18",
+          "quote": "他在发布文中称，Helium 相比 Gemini Hydrogen 使用的输出 token 减少超过 40%。",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        }
+      ],
+      "moreSources": []
+    },
+    {
+      "id": "ai-video",
+      "section": "ai",
+      "date": "2026-12-18T15:30:35+08:00",
+      "source": "南华早报（经 TrendForce）",
+      "url": "https://www.trendforce.com/news/2026/12/18/news-bytedance-reportedly-runs-ai-video-models-on-five-year-old-chips-says-video-accounts-for-just-1-4-of-inference-tokens/",
+      "title": "字节跳动将部分旧款芯片用于视频生成",
+      "fact": "据 TrendForce 转引《南华早报》，字节跳动董事长兼首席执行官梁汝波介绍，公司将已有约五年历史的芯片重新用于视频生成，视频业务约占公司推理 token 消耗的 1.4%。",
+      "analysis": "不同模态每个 token 对应的计算量不同。要估算视频的算力成本，还需要每秒生成帧数、分辨率和设备功耗。",
+      "tags": [
+        "视频生成"
+      ],
+      "rank": 2,
+      "reported": "2026-12-18 15:30（北京时间）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "ai-wind",
+      "section": "ai",
+      "date": "2026-12-18T22:02:05+08:00",
+      "source": "美联社",
+      "url": "https://apnews.com/article/890be6683b01f580bd3e483c4ff93b82",
+      "title": "挪威沿海将试验海上风电驱动的浮式数据中心",
+      "fact": "据美联社，Aikido Technologies 计划将原型设备运往挪威，明年初安装后在近海试运行约两年。项目拟以海风发电、海水冷却。",
+      "analysis": "两年的试运行可检验风力变化与持续计算负荷之间的匹配程度，重点还包括海上维护停机时间。",
+      "tags": [
+        "数据中心"
+      ],
+      "rank": 3,
+      "reported": "2026-12-18 22:02（北京时间）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "semi-cis",
+      "section": "semi",
+      "date": "2026-12-18T23:05:00+08:00",
+      "source": "格科微（美通社发布）",
+      "url": "https://www.prnewswire.com/news-releases/galaxycore-presents-adti-at-iedm-2026-302971736.html",
+      "title": "格科微展示 0.64 μm 像素的图像传感器隔离结构",
+      "fact": "格科微与上海交通大学团队于 16 日在 IEDM 展示五千万像素 CMOS 图像传感器研究，采用先进深沟槽隔离结构及单片集成方案。",
+      "analysis": "像素缩小会同时影响串扰、电荷存储和晶体管布局。应在同一像素尺寸下比较这些指标。",
+      "tags": [
+        "图像传感器"
+      ],
+      "rank": 1,
+      "reported": "2026-12-18 23:05（北京时间）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "semi-hbm",
+      "section": "semi",
+      "date": "2026-12-18",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com/news/2026/12/18/news-micron-flags-near-term-nand-risks-and-elevated-consumer-inventories-in-china-lands-first-custom-hbm5-program/",
+      "title": "美光披露首个定制 HBM5 项目，消费 NAND 面临库存压力",
+      "fact": "TrendForce 根据美光业绩说明与电话会报道，公司已取得首个大型客户定制 HBM5 项目，正在向多家客户送样 HBM4E。",
+      "analysis": "送样、项目立项和批量交付是不同阶段。观察收入贡献要跟踪客户验证及实际出货。",
+      "tags": [
+        "HBM",
+        "NAND"
+      ],
+      "rank": 2,
+      "reported": "2026-12-18（来源发布日）",
+      "opinions": [
+        {
+          "who": "Sanjay Mehrotra（美光首席执行官）",
+          "when": "12 月 18 日报道转述电话会",
+          "quote": "他指出部分消费领域库存偏高，尤其是中国客户的 NAND 库存。",
+          "url": "https://www.trendforce.com/news/2026/12/18/news-micron-flags-near-term-nand-risks-and-elevated-consumer-inventories-in-china-lands-first-custom-hbm5-program/"
+        }
+      ],
+      "moreSources": []
+    },
+    {
+      "id": "semi-mlcc",
+      "section": "semi",
+      "date": "2026-12-18T22:08:48+08:00",
+      "source": "日经（经工商时报、TrendForce 转述）",
+      "url": "https://www.trendforce.com/news/2026/12/18/news-murata-reportedly-plans-jpy-1t-mlcc-expansion-on-ai-boom-but-inventory-concerns-and-softer-spot-prices-cloud-outlook/",
+      "title": "村田据报考虑五年投入一万亿日元扩大电容产能",
+      "fact": "据媒体报道，村田拟在截至 2030 财年的五年内投入约一万亿日元扩充多层陶瓷电容产能。报道同时提到库存和现货价格压力。",
+      "analysis": "这一数字是多年计划。判断扩产速度还要看各财年的设备采购以及高端产品订单。",
+      "tags": [
+        "电子元件"
+      ],
+      "rank": 3,
+      "reported": "2026-12-18 22:08（北京时间）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "fin-us",
+      "section": "fin",
+      "date": "2026-12-19T05:20:32+08:00",
+      "source": "美联社",
+      "url": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac",
+      "title": "美股周五继续反弹，纳指收涨 1.9%",
+      "fact": "美东时间 18 日，标普 500 上涨 1.5%，道指上涨 1.2%，纳指上涨 468 点至 24888.18 点。标普距历史高位仍约有 6.6% 的差距。",
+      "analysis": "三日反弹修复了部分跌幅。衡量反弹覆盖面还需对照等权指数与各行业表现。",
+      "tags": [
+        "美股"
+      ],
+      "rank": 1,
+      "reported": "2026-12-19 05:20（北京时间）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "fin-oil",
+      "section": "fin",
+      "date": "2026-12-19T05:36:30+08:00",
+      "source": "新华社",
+      "url": "https://www.xinhuanet.com/fortune/20261219/cc26cf94a70f421a84ac43a480ff6015/c.html",
+      "title": "布伦特收于 90 美元上方，纽约轻质原油微跌",
+      "fact": "18 日纽约 1 月轻质原油合约下跌 0.32%，收于每桶 81.25 美元。伦敦 2 月布伦特合约上涨 0.4%，收于每桶 90.02 美元。",
+      "analysis": "两份合约相差一个交割月。比较区域供需时可另查同月合约价差。",
+      "tags": [
+        "原油"
+      ],
+      "rank": 2,
+      "reported": "2026-12-19 05:36（北京时间）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "fin-boj",
+      "section": "fin",
+      "date": "2026-12-18T11:01:06+08:00",
+      "source": "美联社",
+      "url": "https://apnews.com/article/655a56fd3df89ad97fb37e604f8f859c",
+      "title": "日本央行将政策利率上调至约 1.5%",
+      "fact": "美联社报道，日本央行周五将隔夜拆借利率目标调至约 1.5%，达到约 31 年来的高位。",
+      "analysis": "企业融资条件的变化取决于银行贷款重定价速度，以及企业原有借款的固定利率占比。",
+      "tags": [
+        "日本央行"
+      ],
+      "rank": 3,
+      "reported": "2026-12-18 11:01（北京时间）",
+      "opinions": [
+        {
+          "who": "日本央行（美联社转述）",
+          "when": "2026-12-18",
+          "quote": "央行提到，人工智能投资和政府推动增长的措施对需求形成支持。",
+          "url": "https://apnews.com/article/655a56fd3df89ad97fb37e604f8f859c"
+        }
+      ],
+      "moreSources": []
+    },
+    {
+      "id": "opt-inas",
+      "section": "opt",
+      "date": "2026-12-18",
+      "source": "Physical Review Research",
+      "url": "https://doi.org/10.1103/rcqx-wt82",
+      "title": "同一探测窗口，砷化铟的载流子寿命为何相差两个数量级？",
+      "fact": "研究者对亚微米 InAs 颗粒采用低注量异步干涉瞬态吸收和二维电子光谱。0.38 eV 共振激发下可辨认 300 至 600 ps 的复合过程。改用 1.7 eV 激发后，1 至 1.5 ps 的热载流子冷却与 20 至 40 ps 的子带动力学掩盖了慢过程。",
+      "analysis": "比较不同实验拟合出的寿命时，要同时列明泵浦能量、探测窗口和表面能带弯曲情况。",
+      "tags": [
+        "瞬态吸收",
+        "二维电子光谱"
+      ],
+      "rank": 1,
+      "reported": "2026-12-18（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "opt-ge",
+      "section": "opt",
+      "date": "2026-12-18",
+      "source": "Communications Materials",
+      "url": "https://doi.org/10.1038/s43246-026-01436-y",
+      "title": "锑掺杂锗的瞬态透射随中红外激发波长反号",
+      "fact": "团队在 3.28、4.45 和 7.15 μm 开展简并飞秒泵浦探测实验。3.28 μm 时透射变化达到 −64%，7.15 μm 时转为 +27%。",
+      "analysis": "作者用双温模型和速率方程讨论带内加热与谷间散射的竞争。模型给出的介电常数变化与直接测得的透射信号应分别解释。",
+      "tags": [
+        "中红外",
+        "飞秒泵浦探测"
+      ],
+      "rank": 2,
+      "reported": "2026-12-18（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "opt-comb",
+      "section": "opt",
+      "date": "2026-12-18",
+      "source": "Japanese Journal of Applied Physics",
+      "url": "https://doi.org/10.35848/1347-4065/aed0c4",
+      "title": "非对称碰撞脉冲锁模器件实现约 100 GHz 纵模间隔",
+      "fact": "研究者制作了腔长 1600 μm、采用 15 层 InAs 量子点的对称和非对称激光二极管。两种器件的纵模间隔均约为 100 GHz，非对称结构的阈值电流更低，斜率效率更高。",
+      "analysis": "非对称器件在低注入电流下出现额外纵模。评价多波长光源时，还要核对目标工作电流范围内的模式纯度。",
+      "tags": [
+        "锁模激光",
+        "量子点"
+      ],
+      "rank": 3,
+      "reported": "2026-12-18（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    }
   ]
 };
 
@@ -9054,5 +9451,98 @@ const editions = {
       }
     ],
     "disclaimer": "本期独立采编。研究选读标明在线日期，地面试验与模型结果均按各自条件解读。"
+  },
+  "2026-12-19": {
+    "referencePending": true,
+    "cutoff": "09:06",
+    "tzLabel": "北京时间（UTC+8）",
+    "sectors": [
+      {
+        "id": "ai",
+        "num": "01",
+        "name": "AI 发展",
+        "en": "AI DEVELOPMENT",
+        "core": "模型推理成本、旧芯片利用与浮式数据中心试验。"
+      },
+      {
+        "id": "semi",
+        "num": "02",
+        "name": "半导体",
+        "en": "SEMICONDUCTORS",
+        "core": "关注深沟槽隔离、定制存储和电容扩产计划。"
+      },
+      {
+        "id": "fin",
+        "num": "03",
+        "name": "世界金融市场",
+        "en": "GLOBAL MARKETS",
+        "core": "美股继续反弹，日本央行加息，国际油价分化。"
+      },
+      {
+        "id": "opt",
+        "num": "04",
+        "name": "超快光学",
+        "en": "ULTRAFAST OPTICS",
+        "core": "泵浦能量如何改变瞬态信号，以及锁模结构的取舍。"
+      }
+    ],
+    "cover": [
+      "改变泵浦能量后，载流子寿命还可直接比较吗？",
+      "从砷化铟的长短时间分量到锑掺杂锗的透射反号，本期还关注空间电池热循环后的带载表现。",
+      "opt-inas",
+      "opt-ge",
+      "space-run"
+    ],
+    "researchNotes": {
+      "peem": "近三个月可核验且未刊的论文不足，回溯至 7 月底至 9 月上旬。包括一篇涉及 TR-PEEM 的方法综述和三篇研究。",
+      "solar": "空间方向收录 12 月的极端热循环研究，近三个月去重后不足，补录 9 月近空间飞行和 8 月低轨模拟。器件与模组三篇均于 12 月 18 日上线。"
+    },
+    "signals": [
+      {
+        "title": "激发条件能改变可见的弛豫通道",
+        "text": "砷化铟实验在相同探测窗口改变激发能量后，慢复合分量被更快的过程掩盖。",
+        "refs": [
+          "opt-inas"
+        ]
+      },
+      {
+        "title": "热循环结束后还要复测工作状态",
+        "text": "宽带隙电池在重新光照和提取电荷后，潜在损伤可能进一步显现。",
+        "refs": [
+          "space-run"
+        ]
+      },
+      {
+        "title": "高带宽内存与消费闪存的节奏分化",
+        "text": "美光推进定制 HBM 项目，同时提示部分消费 NAND 库存偏高。",
+        "refs": [
+          "semi-hbm"
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "title": "超快实验开始区分激发与观测条件",
+        "basis": "砷化铟的拟合时间和掺锑锗的信号符号都随激发改变。",
+        "counter": "简并实验同时改变泵浦与探测波长，无法仅凭信号反号锁定单一机制。",
+        "watch": "对照固定探测能量下的激发扫描、吸收光子密度和表面态。",
+        "refs": [
+          "opt-inas",
+          "opt-ge"
+        ]
+      },
+      {
+        "title": "空间光伏验证从单项效率扩展到运行过程",
+        "basis": "高空飞行校准、明暗热循环与循环后带载复测提供不同证据。",
+        "counter": "飞行高度、辐照和温度历程各不相同，三者无法直接换算寿命。",
+        "watch": "同时追踪最大功率、暗态恢复时间和子电池电流。",
+        "refs": [
+          "space-run",
+          "space-flight",
+          "space-iodine"
+        ]
+      }
+    ],
+    "disclaimer": "本期由本站独立采编。论文按在线记录标注日期，计划项目和媒体转述均注明来源。"
   }
 };
