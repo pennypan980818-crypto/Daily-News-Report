@@ -7402,6 +7402,461 @@ const issues = {
       "opinions": [],
       "moreSources": []
     }
+  ],
+  "2026-12-20": [
+    {
+      "id": "peem-nickel",
+      "section": "peem",
+      "date": "2026-12-09",
+      "source": "Catalysis Science & Technology",
+      "url": "https://doi.org/10.1039/d6cy01492e",
+      "title": "氧化锆藏在下层，也能改变镍颗粒的还原程度",
+      "fact": "研究人员在同一基片上布置不同氧化物载体，利用原位 XPEEM 逐颗粒采集软 X 射线吸收谱。在所测组合中，只有含氧化锆的载体使镍在预还原和甲烷干重整期间仍未完全还原，氧化锆位于下层时也有影响。",
+      "analysis": "单颗粒吸收谱可以区分颗粒所在位置和裸露载体区域。比较催化剂时，需把下层材料也列入对照条件。",
+      "tags": [
+        "原位XPEEM",
+        "单颗粒",
+        "催化"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "peem-facets",
+      "section": "peem",
+      "date": "2026-11-23",
+      "source": "Molecules",
+      "url": "https://doi.org/10.3390/molecules31234261",
+      "title": "氧化亚铜不同晶面的亮暗变化，如何对应电子和空穴运动？",
+      "fact": "综述图 14 以单颗缺陷工程 Cu₂O 为例，比较 {001} 和 {111} 晶面的光发射强度与能谱位移。原研究将飞秒至纳秒 TR-PEEM 与更长时间尺度的表面光电压测量结合，提出电子先在晶面之间快速转移，随后出现较慢的空穴迁移。",
+      "analysis": "判断电荷极性要结合能谱位移与光电压模型。单张强度差分图无法独立给出电子和空穴的分布。",
+      "tags": [
+        "综述",
+        "TR-PEEM",
+        "Cu₂O"
+      ],
+      "rank": 2
+    },
+    {
+      "id": "peem-ice",
+      "section": "peem",
+      "date": "2026-09-21",
+      "source": "Entropy",
+      "url": "https://doi.org/10.3390/e28091039",
+      "title": "人工自旋冰中的磁单极子缺陷如何成像？",
+      "fact": "综述回顾了同步辐射 XMCD-PEEM 对 kagome 人工自旋冰的观测。研究人员从纳米磁岛的磁化取向识别成对缺陷，并追踪连接两端的翻转磁岛链。",
+      "analysis": "读图时可沿链逐个核对磁岛方向。文中的磁单极子指自旋构型产生的集体激发。",
+      "tags": [
+        "综述",
+        "XMCD-PEEM",
+        "自旋冰"
+      ],
+      "rank": 3
+    },
+    {
+      "id": "space-strain",
+      "section": "solar",
+      "date": "2026-12-14",
+      "source": "Advanced Energy Materials",
+      "url": "https://doi.org/10.1002/aenm.71925",
+      "title": "热循环中，钙钛矿薄膜为何会在不同温区失稳？",
+      "fact": "富甲脒三阳离子薄膜的同步辐射衍射显示，少加 MABr 时低温容易出现 δ 相，多加时高温下更易生成 PbI₂。MACl 辅助结晶的薄膜则在循环中保持较低的内应变和较稳定的晶相。",
+      "analysis": "薄膜测试能定位失效温区。要判断空间电池的实际功率损失，还需测量封装器件在循环中的电输出。",
+      "tags": [
+        "地面热循环",
+        "应变",
+        "晶相"
+      ],
+      "rank": 1,
+      "topic": "space"
+    },
+    {
+      "id": "space-lunar",
+      "section": "solar",
+      "date": "2026-12-08",
+      "source": "Sci",
+      "url": "https://doi.org/10.3390/sci8120413",
+      "title": "把太阳电池模型用到月面低温，需要重测哪些参数？",
+      "fact": "这篇综述将多尺度建模流程扩展到 15–100 K，讨论深空和月面应用中的相变、离子迁移停滞、传输层载流子冻结及热膨胀失配，并区分实测、外推和假设参数。",
+      "analysis": "低温输入缺失会影响输出预测。论文的温度区间描述建模范围，不能当作整机通过低温试验的记录。",
+      "tags": [
+        "综述",
+        "深空",
+        "月面",
+        "低温建模"
+      ],
+      "rank": 2,
+      "topic": "space"
+    },
+    {
+      "id": "space-flex",
+      "section": "solar",
+      "date": "2026-12-07",
+      "source": "Photochem",
+      "url": "https://doi.org/10.3390/photochem6040048",
+      "title": "柔性钙钛矿从近空间飞向外层空间，模组设计要考虑什么？",
+      "fact": "综述分别讨论低空、近空间和外层空间的环境要求，并把柔性基底、封装与组件电路结合起来分析。针对小功率负载，作者还讨论了直流变换、最大功率点跟踪和负载的匹配。",
+      "analysis": "比较飞行平台的单位质量输出时，应说明是否计入封装和电源管理电路的质量。该文汇总应用条件，未报告新的在轨试验。",
+      "tags": [
+        "综述",
+        "柔性模组",
+        "空间供电"
+      ],
+      "rank": 3,
+      "topic": "space"
+    },
+    {
+      "id": "space-cesium",
+      "section": "solar",
+      "date": "2026-11-17",
+      "source": "Advanced Materials Technologies",
+      "url": "https://doi.org/10.1002/admt.71477",
+      "title": "未封装 CsPbBr₃ 电池在 120 °C 放置 900 小时后保留 94% 初始效率",
+      "fact": "顺序真空沉积通过界面模板作用维持有利晶体取向，所得无添加剂器件效率约 9%。团队还制成面积 21.9 cm²、效率 4.43% 的柔性单片模组。",
+      "analysis": "高温保持率来自小器件的地面恒温试验。柔性模组的效率是另一项结果，尚不能据此推算在轨寿命。",
+      "tags": [
+        "高温耐久",
+        "地面测试",
+        "柔性模组"
+      ],
+      "rank": 4,
+      "topic": "space"
+    },
+    {
+      "id": "devices-bond",
+      "section": "solar",
+      "date": "2026-12-19",
+      "source": "Angewandte Chemie International Edition",
+      "url": "https://doi.org/10.1002/anie.7529418",
+      "title": "双层免掺杂空穴传输材料使正置电池效率达到 25.76%",
+      "fact": "适度分子内氢键改善分子平面性，过强的分子间氢键则促使分子沿面内堆积。BT-NHC8 单层器件效率为 24.54%，依次沉积 BT-NCOC8 和 BT-NHC8 后，最佳效率达到 25.76%。",
+      "analysis": "比较两种结构时要同时检查界面缺陷与垂直输运。双层设计改变了接触条件，效率提升不能全部归于迁移率。",
+      "tags": [
+        "单结",
+        "正置",
+        "空穴传输"
+      ],
+      "rank": 1,
+      "topic": "devices"
+    },
+    {
+      "id": "devices-cellulose",
+      "section": "solar",
+      "date": "2026-12-18",
+      "source": "Advanced Energy Materials",
+      "url": "https://doi.org/10.1002/aenm.71987",
+      "title": "柔性电池中，两种纤维素取代基分别改善成膜和耐弯折性",
+      "fact": "醋酸纤维素调节前驱液流变并改善薄膜均匀性，最佳器件效率达 24.46%。季铵化纤维素延缓成核，对应器件在 2 mm 半径下向外弯折 1500 次后保留 83.77% 初始效率。",
+      "analysis": "两项指标来自不同配方。筛选可弯折电源时，要在同一配方上比较初始功率和弯折后的绝对输出。",
+      "tags": [
+        "柔性单结",
+        "弯折",
+        "纤维素"
+      ],
+      "rank": 2,
+      "topic": "devices"
+    },
+    {
+      "id": "devices-series",
+      "section": "solar",
+      "date": "2026-12-18",
+      "source": "Solar RRL",
+      "url": "https://doi.org/10.1002/solr.70575",
+      "title": "钙钛矿硅叠层电池填充因子下降，怎样区分输运与复合损失？",
+      "fact": "团队对欧姆接触硅基底上的钙钛矿电池进行变光照测试，并用漂移扩散模型分析。模拟显示，受限的垂直输运与界面复合相互影响，改变照明光谱也会改变填充因子。",
+      "analysis": "光谱改变了载流子的产生位置。若只用固定串联电阻拟合，可能漏掉电子传输层界面附近的复合。",
+      "tags": [
+        "叠层",
+        "填充因子",
+        "器件模拟"
+      ],
+      "rank": 3,
+      "topic": "devices"
+    },
+    {
+      "id": "ai-workbuddy",
+      "section": "ai",
+      "date": "2026-12-19",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/423.htm",
+      "title": "腾讯 WorkBuddy 接入阿里 Qwen4-Max",
+      "fact": "WorkBuddy 宣布将 Qwen4-Max 纳入内置模型，并计划逐步向全体用户开放。",
+      "analysis": "团队切换模型时，可用同一组跨文件任务测试工具调用、上下文保留和实际费用。",
+      "tags": [
+        "办公智能体"
+      ],
+      "rank": 1,
+      "reported": "2026-12-19 12:06:28 北京时间",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "ai-robot",
+      "section": "ai",
+      "date": "2026-12-19",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/595.htm",
+      "title": "北京人形发布轮式人形机器人天轶 3.0",
+      "fact": "北京人形在亦庄举行的生态伙伴大会上展示新品，公布的平均无故障工作时间达到千小时级。",
+      "analysis": "平均无故障工作时间取决于负载和故障定义。实际部署还需看单次充电时长和维护停机记录。",
+      "tags": [
+        "机器人"
+      ],
+      "rank": 2,
+      "reported": "2026-12-19 20:04:19 北京时间",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "ai-opus",
+      "section": "ai",
+      "date": "2026-12-18",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Anthropic 拟从下一代 Opus 起限制大模型预训练研究",
+      "fact": "Anthropic 公告称，下一代 Opus 将拦截大语言模型预训练相关研究请求。公司还披露，自 Claude Fable 5.2 发布以来，已调整面向公众模型的训练方式。",
+      "analysis": "评估使用范围时应分别测试预训练、微调和推理任务，记录触发限制的具体环节。",
+      "tags": [
+        "模型治理"
+      ],
+      "rank": 3,
+      "reported": "2026-12-18（来源发布日）",
+      "opinions": [
+        {
+          "who": "Sam McCandlish（Anthropic 联合创始人）",
+          "when": "2026-12-18",
+          "quote": "他在公告中解释，训练调整旨在放慢公开模型在大语言模型研发任务上的能力提升速度。",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ],
+      "moreSources": [
+        {
+          "name": "IT之家 12 月 19 日报道",
+          "url": "https://www.ithome.com/1/044/408.htm"
+        }
+      ]
+    },
+    {
+      "id": "ai-oversight",
+      "section": "ai",
+      "date": "2026-12-18",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "title": "研究人员能否复述 Codex 在实验中作出的关键选择？",
+      "fact": "OpenAI 公布内部研究，跟踪 Codex 设计实验时所作的决定，再检验研究人员能否识别这些决定。即使是被研究者视为重要的选择，也可能在监督中遗漏。",
+      "analysis": "科研记录中可单列样本筛选、评价指标和对照组变动，让复核者直接追查关键选择。",
+      "tags": [
+        "科研智能体"
+      ],
+      "rank": 4,
+      "reported": "2026-12-18（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "ai-grok",
+      "section": "ai",
+      "date": "2026-12-18",
+      "source": "IT之家",
+      "url": "https://m.ithome.com/html/1043981.htm",
+      "title": "马斯克预告 Grok 4.8，称模型仍在强化学习阶段",
+      "fact": "据 IT之家转述，马斯克在 X 上提及一款约 1.7 万亿参数的模型，计划下一周以 Grok 4.8 的名称发布。",
+      "analysis": "发布时间来自个人预告。模型可用范围和推理成本仍待正式公布。",
+      "tags": [
+        "发布预告"
+      ],
+      "rank": 5,
+      "reported": "2026-12-18 13:10 北京时间",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "semi-tgv",
+      "section": "semi",
+      "date": "2026-12-19",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/528.htm",
+      "title": "TCL 华星展示超过 500 万个玻璃通孔的样品",
+      "fact": "12 月 18 日广州技术创新大会上，TCL 华星展示高密度玻璃通孔样品，还披露在 510 mm × 515 mm 面板级玻璃芯基板上堆叠 12 层再布线层的进展。",
+      "analysis": "大面板能否降低封装成本，取决于通孔缺陷、翘曲和多层对准造成的整板损失。",
+      "tags": [
+        "先进封装",
+        "玻璃基板"
+      ],
+      "rank": 1,
+      "reported": "2026-12-19 16:39:28 北京时间",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "semi-taylor",
+      "section": "semi",
+      "date": "2026-12-18",
+      "source": "Tom’s Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support",
+      "title": "三星得州泰勒园区扩建计划涉及五座晶圆厂",
+      "fact": "据报道，三星考虑将泰勒园区扩至五座晶圆厂，投资方案上限约 1330 亿美元。规划产品包括 2 nm 及以下逻辑芯片和高带宽内存底部逻辑裸片。",
+      "analysis": "五座是规划总数。区分厂房建设、设备搬入与客户验证，才能判断新增产能何时供应。",
+      "tags": [
+        "晶圆制造",
+        "HBM"
+      ],
+      "rank": 2,
+      "reported": "2026-12-18（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "semi-brazos",
+      "section": "semi",
+      "date": "2026-12-18",
+      "source": "Tom’s Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab",
+      "title": "台积电得州新厂披露约 226 亿美元投资规模",
+      "fact": "继选址消息后，媒体披露得州新晶圆厂造价约 226 亿美元，按可支持 2 nm 级制程规划。",
+      "analysis": "建设和设备安装耗时数年，投产时实际使用的制程仍有调整空间。",
+      "tags": [
+        "先进制程"
+      ],
+      "rank": 3,
+      "reported": "2026-12-18（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "semi-marcy",
+      "section": "semi",
+      "date": "2026-12-17",
+      "source": "Micron",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+      "title": "美光拟在纽约州马西投资 250 亿美元建设 HBM 封装基地",
+      "fact": "美光宣布建设公司在美国的首个 HBM 先进封装基地。纽约州支持方案包括项目期内 12 亿美元税收抵免和 2 亿美元基础设施资金。",
+      "analysis": "晶圆完成后仍需堆叠、互连和测试。封装设备到厂进度将影响最终交付节奏。",
+      "tags": [
+        "HBM",
+        "先进封装"
+      ],
+      "rank": 4,
+      "reported": "2026-12-17（来源发布日）",
+      "opinions": [],
+      "moreSources": [
+        {
+          "name": "Tom’s Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs"
+        }
+      ]
+    },
+    {
+      "id": "fin-gold",
+      "section": "fin",
+      "date": "2026-12-18",
+      "source": "Investing.com",
+      "url": "https://ca.investing.com/news/commodities-news/gold-heads-for-second-weekly-loss-as-fed-rate-hike-bets-weigh-on-bullion-5020403",
+      "title": "现货金周五盘中跌至每盎司 3651 美元附近",
+      "fact": "截至美东时间 15:52，现货黄金下跌 1.2% 至每盎司 3651.32 美元，当周累计跌幅约 2%。报道将金价承压与美元走强和美联储加息预期联系起来。",
+      "analysis": "这是盘中报价。对比期货结算价时，要对齐交易时点和合约期限。",
+      "tags": [
+        "黄金",
+        "美元"
+      ],
+      "rank": 1,
+      "reported": "2026-12-18 15:52 美东时间（报价）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "fin-stoxx",
+      "section": "fin",
+      "date": "2026-12-18",
+      "source": "Investing.com",
+      "url": "https://ca.investing.com/news/stock-market-news/european-stocks-rebound-from-threeweek-lows-as-tech-banks-lead-gains-5020591",
+      "title": "科技和银行股带动欧洲股市从三周低点回升",
+      "fact": "报道时欧洲斯托克 600 指数涨 1.2%，欧元区斯托克 50 指数涨 1.7%。科技、银行和资源板块领涨，此前市场已连续五个交易日承压。",
+      "analysis": "大盘股指数涨幅较高，需结合行业覆盖面和后续成交量判断反弹能否延续。",
+      "tags": [
+        "欧洲股市"
+      ],
+      "rank": 2,
+      "reported": "2026-12-18 03:22（来源页面时间）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "fin-retail",
+      "section": "fin",
+      "date": "2026-12-18",
+      "source": "Investing.com",
+      "url": "https://ng.investing.com/news/economic-indicators/uk-retail-sales-rebound-in-november-beating-forecasts-despite-cautious-consumers-2867821",
+      "title": "英国 11 月零售量环比增加 0.3%，超出预期",
+      "fact": "市场原预计环比下降 0.3%。燃油采购和部分非食品商品需求支撑销量，实际增幅低于 10 月的 0.6%。",
+      "analysis": "数据好于预期，但月度增速放缓。观察节日消费时还要区分促销提前和持续需求。",
+      "tags": [
+        "英国",
+        "零售"
+      ],
+      "rank": 3,
+      "reported": "2026-12-18 08:22（来源页面时间）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "opt-photons",
+      "section": "opt",
+      "date": "2026-12-19",
+      "source": "Laser & Photonics Reviews",
+      "url": "https://doi.org/10.1002/lpor.72390",
+      "title": "用双光子关联追踪 CsPbBr₃ 超晶格的超荧光演化",
+      "fact": "研究人员把共焦显微光谱与条纹相机单光子探测结合，测量腔增强超荧光的二阶光子关联。包含时变驱动和耗散的 Tavis–Cummings 模型再现了超快类相变过程。",
+      "analysis": "强度突增可能受泵浦波动影响，关联测量补充了发光偶极子如何协同辐射的信息。",
+      "tags": [
+        "光子关联",
+        "超荧光"
+      ],
+      "rank": 1,
+      "reported": "2026-12-19（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "opt-water",
+      "section": "opt",
+      "date": "2026-12-18",
+      "source": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-026-80052-3",
+      "title": "皮秒质子脉冲照射水，电子水合最多推迟约 173 ps",
+      "fact": "团队用激光加速质子照射液态水，剂量率最高达 10¹³ Gy/s。相较低剂量率条件，电子水合延迟最多达 173 ± 4 ps，水合电子寿命缩短至 21 ± 3 ns。",
+      "analysis": "作者将变化与相邻粒子径迹间的相互作用及复合增强联系起来。水中的动力学数据不能直接推断组织响应。",
+      "tags": [
+        "激光加速",
+        "水合电子"
+      ],
+      "rank": 2,
+      "reported": "2026-12-18（来源发布日）",
+      "opinions": [],
+      "moreSources": [
+        {
+          "name": "慕尼黑大学研究介绍",
+          "url": "https://phys.org/news/2026-12-ultrashort-proton-pulses-reveal-electrons.html"
+        }
+      ]
+    },
+    {
+      "id": "opt-copper",
+      "section": "opt",
+      "date": "2026-12-18",
+      "source": "Modelling and Simulation in Materials Science and Engineering",
+      "url": "https://doi.org/10.1088/1361-651x/aecd05",
+      "title": "超快激光烧蚀铜，电子声子耦合模型能让预测深度相差多少？",
+      "fact": "在脉宽 0.3–1.0 ps、能量密度 1500–2000 mJ/cm² 的模拟中，选用不同电子声子耦合模型，烧蚀深度预测相差约 2%–11%。研究还对照了 1 ps 激光的实验数据。",
+      "analysis": "比较拟合结果时应同时报告光吸收模型。能量沉积深度不同也会改变表面升温。",
+      "tags": [
+        "激光加工",
+        "双温模型"
+      ],
+      "rank": 3,
+      "reported": "2026-12-18（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    }
   ]
 };
 
@@ -9544,5 +9999,99 @@ const editions = {
       }
     ],
     "disclaimer": "本期由本站独立采编。论文按在线记录标注日期，计划项目和媒体转述均注明来源。"
+  },
+  "2026-12-20": {
+    "referencePending": true,
+    "cutoff": "09:08",
+    "tzLabel": "北京时间（UTC+8）",
+    "sectors": [
+      {
+        "id": "ai",
+        "num": "01",
+        "name": "AI 发展",
+        "en": "AI DEVELOPMENT",
+        "core": "模型接入与科研监督同步推进，实验设计中的关键选择能否被复核？"
+      },
+      {
+        "id": "semi",
+        "num": "02",
+        "name": "半导体",
+        "en": "SEMICONDUCTORS",
+        "core": "从玻璃通孔到 HBM 封装，分清技术样品、投资计划和实际产能。"
+      },
+      {
+        "id": "fin",
+        "num": "03",
+        "name": "世界金融市场",
+        "en": "GLOBAL MARKETS",
+        "core": "欧洲股票反弹，黄金周线承压，英国零售量高于预期。"
+      },
+      {
+        "id": "opt",
+        "num": "04",
+        "name": "超快光学",
+        "en": "ULTRAFAST OPTICS",
+        "core": "光子关联、水合电子和铜烧蚀分别展示了相关性、时间延迟和模型参数的作用。"
+      }
+    ],
+    "cover": [
+      "热循环如何改变钙钛矿晶相？",
+      "从薄膜在不同温区的失效路径，到深空模型所需的低温参数，再看镍颗粒下方的氧化物如何改变还原过程。",
+      "space-strain",
+      "space-lunar",
+      "peem-nickel"
+    ],
+    "researchNotes": {
+      "peem": "近三个月内收录一篇原位 XPEEM 实验及两篇综述，分别关注镍颗粒氧化态、氧化亚铜晶面电荷与人工自旋冰。",
+      "solar": "太空光伏收录四篇 12 月和 11 月上线的文章，区分地面实验和综述。器件与模组聚焦免掺杂传输层、柔性器件与硅叠层。"
+    },
+    "signals": [
+      {
+        "title": "载体下层也能改变颗粒状态",
+        "text": "原位 XPEEM 发现，下层含氧化锆时，镍在还原和反应阶段仍会保留氧化组分。",
+        "refs": [
+          "peem-nickel"
+        ]
+      },
+      {
+        "title": "低温和高温下的失效路径不同",
+        "text": "调整 MABr 用量可抑制低温 δ 相，却可能增加高温下生成 PbI₂ 的风险。",
+        "refs": [
+          "space-strain"
+        ]
+      },
+      {
+        "title": "高带宽内存需要两类产能配合",
+        "text": "三星泰勒规划涉及底部逻辑裸片，美光马西项目聚焦堆叠封装。",
+        "refs": [
+          "semi-taylor",
+          "semi-marcy"
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "title": "评估空间电源需要记录温度历程",
+        "basis": "热循环会改变晶相，恒温老化记录的是固定温度下的性能保持率。",
+        "counter": "各研究的吸收层配方和样品尺度不同，不能直接比较寿命。",
+        "watch": "关注同一封装模组在低温、升降温和持续带载下的功率变化。",
+        "refs": [
+          "space-strain",
+          "space-cesium",
+          "space-lunar"
+        ]
+      },
+      {
+        "title": "局域成像需要独立的光谱证据",
+        "basis": "镍颗粒的价态由吸收谱判断，氧化亚铜晶面电荷迁移的解释结合了光电子能谱和光电压。",
+        "counter": "局部强度也会随表面结构及发射条件改变。",
+        "watch": "核对同一位置的能谱、参照区域和延时曲线。",
+        "refs": [
+          "peem-nickel",
+          "peem-facets"
+        ]
+      }
+    ],
+    "disclaimer": "本站独立采编。论文按首次在线日期排列，综述与实验分别标注。市场行情保留来源时点，投资规划及发布预告仍可能调整。"
   }
 };
