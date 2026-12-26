@@ -9383,6 +9383,443 @@ const issues = {
       "opinions": [],
       "moreSources": []
     }
+  ],
+  "2026-12-26": [
+    {
+      "id": "peem-gold",
+      "section": "peem",
+      "date": "2026-04-22",
+      "source": "The Journal of Chemical Physics",
+      "url": "https://doi.org/10.1063/5.0318924",
+      "title": "T 形金纳米棒二聚体的两个共振模式为何呈现相反手性？",
+      "fact": "研究在斜入射下考察两个杂化等离激元模式，短波与长波共振对应的手性信号分别为 0.46 和 −0.39。研究人员用圆偏振光激发，并通过时间分辨 PEEM 提取两个模式的退相干时间。",
+      "analysis": "比较两幅圆二色性图时，需先确认激发波长与共振模式。信号随模式变号，不能仅凭单波长的亮暗判断结构手性。",
+      "tags": [
+        "TR-PEEM",
+        "等离激元",
+        "圆二色性"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "peem-copper",
+      "section": "peem",
+      "date": "2026-03-21",
+      "source": "Nano Letters",
+      "url": "https://doi.org/10.1021/acs.nanolett.6c00133",
+      "title": "紫外光照射二维铜卤钙钛矿，沟槽为什么沿特定方向出现？",
+      "fact": "在超高真空紫外照射下，含 PEA 和 iBuA 的两种铜氯钙钛矿分别形成四重和八重对称沟槽，含 MA 的样品没有出现有序图案。团队综合 PEEM、原子力显微镜和扫描透射电镜结果，将图案形成与定向铜氯键断裂、金属铜颗粒生成联系起来。",
+      "analysis": "电子发射对比与表面高度来自不同测量。把两类图像配准，有助于判断信号变化是先于沟槽形成，还是伴随形貌变化出现。",
+      "tags": [
+        "PEEM",
+        "光诱导图案",
+        "二维材料"
+      ],
+      "rank": 2
+    },
+    {
+      "id": "peem-wall",
+      "section": "peem",
+      "date": "2026-03-09",
+      "source": "Advanced Functional Materials",
+      "url": "https://doi.org/10.1002/adfm.202525734",
+      "title": "提高电流后，圆柱纳米线的畴壁从端部反弹",
+      "fact": "研究用 XMCD-PEEM 观察纳秒电流脉冲下的磁畴演化。约 4×10¹¹ A/m² 的电流密度可驱动畴壁移动并使纳米线饱和。进一步提高电流时，畴壁在端部反弹，脉冲越长，反弹距离越大。",
+      "analysis": "模型将反弹归因于自旋转移力矩与热梯度的竞争。比较驱动效率时，电流密度和脉宽需同时记录。",
+      "tags": [
+        "XMCD-PEEM",
+        "畴壁",
+        "纳米线"
+      ],
+      "rank": 3
+    },
+    {
+      "id": "space-test",
+      "section": "solar",
+      "date": "2026-03-12",
+      "source": "Energies",
+      "url": "https://doi.org/10.3390/en19061432",
+      "title": "空间光伏测试中，单项耐辐照数据还能说明什么？",
+      "fact": "这篇观点文章汇总钙钛矿电池在电子、质子、伽马射线、中子、紫外光、冷热循环和超高真空下的研究，讨论缺陷恢复、封装与器件结构的作用，并指出大面积器件的复合环境测试仍缺统一规范。",
+      "analysis": "整理不同实验的效率保持率时，可以先按粒子种类、注量、照后恢复时间与封装状态分组，避免直接比较条件相差很大的结果。",
+      "tags": [
+        "观点文章",
+        "空间环境",
+        "可靠性"
+      ],
+      "rank": 1,
+      "topic": "space"
+    },
+    {
+      "id": "space-orbit",
+      "section": "solar",
+      "date": "2026-02-12",
+      "source": "Advanced Materials",
+      "url": "https://doi.org/10.1002/adma.202520433",
+      "title": "低轨实测中，刚性准二维电池在 44 天测量期内维持约八成初始效率",
+      "fact": "团队报告，表现最好的刚性电池在 44 天的在轨测量期内，效率维持在初始值约 80%。测量结束时距发射已近 100 天，经历约 1600 次轨道明暗交替。团队另用地面质子辐照和变温测试评估超薄柔性器件。",
+      "analysis": "发射至测量结束的时间长于实际记录窗口。引用在轨稳定性时，应将 44 天测量区间与近百天任务历程分开。",
+      "tags": [
+        "在轨实验",
+        "低地球轨道",
+        "准二维"
+      ],
+      "rank": 2,
+      "topic": "space"
+    },
+    {
+      "id": "space-cspbi",
+      "section": "solar",
+      "date": "2026-01-20",
+      "source": "Nano Letters",
+      "url": "https://doi.org/10.1021/acs.nanolett.5c05407",
+      "title": "同一剂量质子照射后，CsPbI₃ 电池的表面处理为何重要？",
+      "fact": "研究用辛基碘化铵（OAI）在 CsPbI₃ 表面形成准二维结构，并以苯乙基碘化铵（PEAI）形成的分子层作对照。经 0.05 MeV、注量 2×10¹⁴ 个质子/cm² 的辐照，OAI 组效率下降约 19%，PEAI 处理的表面则出现明显电势偏移。",
+      "analysis": "效率和表面电势是两种不同指标。判断界面退化是否主导输出损失，还需结合电压、电流与填充因子的变化。",
+      "tags": [
+        "地面辐照",
+        "全无机",
+        "界面处理"
+      ],
+      "rank": 3,
+      "topic": "space"
+    },
+    {
+      "id": "devices-pet",
+      "section": "solar",
+      "date": "2026-12-25",
+      "source": "ACS Materials Au",
+      "url": "https://doi.org/10.1021/acsmaterialsau.6c00363",
+      "title": "塑料微沟槽电池如何把开路电压推到 100 V 以上？",
+      "fact": "团队在压印微沟槽的 PET 基底上沉积电子与空穴传输层，每条沟槽构成一枚电池。串联后开路电压超过 100 V。在比较的三种配方中，铯与甲脒双阳离子薄膜可在低于 100 °C 的条件下成膜，针孔较少，空气稳定性也更好。",
+      "analysis": "高电压主要来自串联单元数。比较这种结构与平面模组时，还要看有效面积、串联电阻和最大功率。",
+      "tags": [
+        "柔性模组",
+        "微沟槽",
+        "低温成膜"
+      ],
+      "rank": 1,
+      "topic": "devices"
+    },
+    {
+      "id": "devices-ir",
+      "section": "solar",
+      "date": "2026-12-24",
+      "source": "ACS Applied Energy Materials",
+      "url": "https://doi.org/10.1021/acsaem.6c02284",
+      "title": "刮涂柔性钙钛矿时，红外与热风怎样配合干燥？",
+      "fact": "研究在 8 cm × 8 cm 的 PET 基底上刮涂，随后切成 2.5 cm × 2.5 cm 的基片制备器件。红外加速溶剂挥发与成核，热风带走蒸气。在 70 °C 热风条件下，最佳器件效率从未处理组的 13.75% 提高到 14.74%。",
+      "analysis": "8 cm × 8 cm 指涂膜范围。论文报告的是裁切后制成的器件效率，不能用作整片模组效率。",
+      "tags": [
+        "刮涂",
+        "大面积成膜",
+        "柔性器件"
+      ],
+      "rank": 2,
+      "topic": "devices"
+    },
+    {
+      "id": "devices-diselenide",
+      "section": "solar",
+      "date": "2026-12-24",
+      "source": "Advanced Materials",
+      "url": "https://doi.org/10.1002/adma.76242",
+      "title": "多氟二硒化物调节结晶，最佳电池效率达到 26.62%",
+      "fact": "团队引入具有疏水性和动态成键能力的 MFDSe 分子。器件分别在 65 °C 和 85 °C 下测试 1000 小时，保留初始效率的 94.9% 和 83.8%。另一次最大功率点跟踪持续 1170 小时，效率保持率为 94.73%。",
+      "analysis": "同样时长的变温结果显示温度对衰减影响明显。跟踪最大功率点的实验另有负载条件，应单独比较。",
+      "tags": [
+        "单结",
+        "结晶",
+        "稳定性"
+      ],
+      "rank": 3,
+      "topic": "devices"
+    },
+    {
+      "id": "ai-scene",
+      "section": "ai",
+      "date": "2026-12-26",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/775.htm",
+      "title": "英伟达研究人员开源用代码生成三维场景的智能体",
+      "fact": "据 IT之家报道，英伟达研究人员 25 日介绍了 nano-code2video。它用代码构建可编辑的三维场景，团队还发布了配套的 nano-skill。",
+      "analysis": "评估这类工具时，可以要求它只改动一个物体的位置，再检查其余物体、材质和相机设置能否保持一致。",
+      "tags": [
+        "开源智能体",
+        "三维生成"
+      ],
+      "rank": 1,
+      "reported": "2026-12-26 07:45:18 北京时间",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "ai-loop",
+      "section": "ai",
+      "date": "2026-12-25",
+      "source": "IT之家",
+      "url": "https://m.ithome.com/html/1047273.htm",
+      "title": "马斯克调整 Grok 4.8 计划，改用循环模型",
+      "fact": "据 IT之家转述，原拟留给 4.9 的 1.8 万亿参数循环模型将提前作为 4.8 推出，取代此前预告的 1.7 万亿参数非循环方案。25 日披露时模型仍在强化学习阶段。",
+      "analysis": "循环执行会改变单次请求的计算量，评估服务成本还需看推理轮次和实际延迟。",
+      "tags": [
+        "模型预告"
+      ],
+      "rank": 2,
+      "reported": "2026-12-25 09:09 北京时间",
+      "opinions": [
+        {
+          "who": "埃隆·马斯克（IT之家转述）",
+          "when": "2026-12-25",
+          "quote": "他预计圣诞节后不久至少会推出一个测试版本。",
+          "url": "https://m.ithome.com/html/1047273.htm"
+        }
+      ],
+      "moreSources": []
+    },
+    {
+      "id": "ai-zcode",
+      "section": "ai",
+      "date": "2026-12-25",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/736.htm",
+      "title": "智谱 ZCode 公布 GLM-5.4 限时额度发放安排",
+      "fact": "智谱宣布分两轮发放每账号 1 亿 token 的限量额度，第二轮计划于北京时间 12 月 27 日零时开启。每个账号和设备限领一次，额度仅限 ZCode 的 Start Plan 使用，12 月 28 日 9 时到期。",
+      "analysis": "若用短期额度测算日常开发支出，需剔除活动补贴并记录正常计费下的输入、输出和缓存用量。",
+      "tags": [
+        "开发工具"
+      ],
+      "rank": 3,
+      "reported": "2026-12-25 20:59:29 北京时间",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "semi-exynos",
+      "section": "semi",
+      "date": "2026-12-25",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/304.htm",
+      "title": "三星 Exynos 2700 进入量产，处理器和内存改为并排封装",
+      "fact": "据 IT之家援引 The Elec 和三星资料报道，Exynos 2700 采用第二代 2 nm 环绕栅极工艺。处理器与 DRAM 从上下堆叠改为并排布置。三星内部测试称热阻最高降低 20%。",
+      "analysis": "热阻变化还需结合整机散热设计解读。可比较持续负载下的温度、频率和功耗，检验峰值能维持多久。",
+      "tags": [
+        "移动芯片",
+        "封装"
+      ],
+      "rank": 1,
+      "reported": "2026-12-25 10:12:46 北京时间",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "semi-contract",
+      "section": "semi",
+      "date": "2026-12-25",
+      "source": "Tom’s Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
+      "title": "部分 AI 企业据报寻求七年期存储芯片供货协议",
+      "fact": "报道指部分客户提出签订七年协议，或将现有五年合同延长两年。三星与 SK 海力士均已披露长期供货安排，报道未确认所有延长期限的要求均已签约。",
+      "analysis": "合同期限之外，定价调整条款和最低采购量会影响供需变化时双方各自承担的成本。",
+      "tags": [
+        "存储",
+        "长期合同"
+      ],
+      "rank": 2,
+      "reported": "2026-12-25 05:00 北京时间",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "semi-supply",
+      "section": "semi",
+      "date": "2026-12-25",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/741.htm",
+      "title": "沐曦谈国产推理部署，关注整机零部件供应",
+      "fact": "据 IT之家转述科创板日报采访，沐曦高级副总裁孙国梁介绍，国产芯片与模型厂商正在联合研发和优化，部署工作覆盖互联网企业、科研单位及行业客户。",
+      "analysis": "交付进度还受网卡、交换芯片、硬盘和散热部件影响。单看 GPU 到货量难以判断整机可交付数量。",
+      "tags": [
+        "推理硬件",
+        "供应链"
+      ],
+      "rank": 3,
+      "reported": "2026-12-25 21:35:02 北京时间",
+      "opinions": [
+        {
+          "who": "孙国梁（沐曦高级副总裁）",
+          "when": "2026-12-25",
+          "quote": "他预计 2027 年半导体供应链会非常紧张，整机厂商需要同时保障多类零部件供应。",
+          "url": "https://www.ithome.com/1/047/741.htm"
+        }
+      ],
+      "moreSources": []
+    },
+    {
+      "id": "semi-import",
+      "section": "semi",
+      "date": "2026-12-24",
+      "source": "Tom’s Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys",
+      "title": "中国前 11 个月晶圆制造设备进口额达 315 亿美元",
+      "fact": "据 Tom’s Hardware 引用 SemiAnalysis 整理的海关数据，2026 年前 11 个月中国晶圆制造设备进口额为 315 亿美元，去年同期约 305 亿美元，同比增长约 3.3%。",
+      "analysis": "进口金额同时受设备组合与单价影响。用它估算新增产能时，还需对照设备安装和产线投产时间。",
+      "tags": [
+        "晶圆设备"
+      ],
+      "rank": 4,
+      "reported": "2026-12-24 22:30 北京时间",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "fin-ashare",
+      "section": "fin",
+      "date": "2026-12-25",
+      "source": "澎湃新闻（东方财富转载）",
+      "url": "https://finance.eastmoney.com/a/202612253964323135.html",
+      "title": "创业板指跌 2.18%，沪深北三市逾 4700 股下跌",
+      "fact": "上证综指收于 3557.74 点，深证成指跌 1.60% 至 10310.05 点，创业板指收于 2189.33 点。据澎湃新闻引用 Wind 统计，三市 734 家上涨、4786 家下跌，银行和保险相对走强。",
+      "analysis": "金融权重股较强时，上证综指波动可能小于多数个股。可将涨跌家数和等权指数与市值加权指数对照。",
+      "tags": [
+        "A股",
+        "市场广度"
+      ],
+      "rank": 1,
+      "reported": "2026-12-25 15:24 北京时间",
+      "opinions": [],
+      "moreSources": [
+        {
+          "name": "证券时报网（新浪转载）",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfirci6548715.shtml"
+        }
+      ]
+    },
+    {
+      "id": "fin-tokyo",
+      "section": "fin",
+      "date": "2026-12-25",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfirau0877078.shtml",
+      "title": "东京 12 月核心 CPI 同比涨幅扩大至 3.1%",
+      "fact": "据新浪财经，东京都区部剔除生鲜食品后的 CPI 同比增幅从 11 月的 2.9% 升至 3.1%。再剔除能源后，12 月同比增幅为 2.6%。",
+      "analysis": "两个口径相差 0.5 个百分点。判断价格压力是否扩散，还需比较服务价格及随后发布的全国数据。",
+      "tags": [
+        "日本",
+        "通胀"
+      ],
+      "rank": 2,
+      "reported": "2026-12-25 14:23 北京时间",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "fin-yuan",
+      "section": "fin",
+      "date": "2026-12-25",
+      "source": "中国经济网（新浪转载）",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfikvm6601726.shtml",
+      "title": "人民币对美元中间价调升 36 个基点",
+      "fact": "中国外汇交易中心公布，12 月 25 日人民币汇率中间价为 1 美元兑 6.7004 元人民币，1 欧元兑 7.1619 元人民币，100 日元兑 4.1342 元人民币。",
+      "analysis": "中间价是当日参考价。衡量交易时段内的波动还需对照在岸即期成交和离岸报价。",
+      "tags": [
+        "外汇"
+      ],
+      "rank": 3,
+      "reported": "2026-12-25 12:23 北京时间",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "fin-us",
+      "section": "fin",
+      "date": "2026-12-24",
+      "source": "美联社",
+      "url": "https://apnews.com/article/ceabc709c06e206927e661735bf34927",
+      "title": "美股节前缩短交易日收高，连续第二周上涨",
+      "fact": "据美联社，圣诞节前的周四交易时段缩短，标普 500 指数上涨约 0.7%。美股连续两周收涨，周五因圣诞节休市。",
+      "analysis": "节假日前后的可交易时长不同，比较成交活跃度时宜同时查看单位时间成交额。",
+      "tags": [
+        "美股",
+        "假期"
+      ],
+      "rank": 4,
+      "reported": "2026-12-24（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "opt-spacer",
+      "section": "opt",
+      "date": "2026-12-25",
+      "source": "Nano Letters",
+      "url": "https://doi.org/10.1021/acs.nanolett.6c05320",
+      "title": "六方氮化硼从两层增至三层，WS₂ 发光从淬灭转向增强",
+      "fact": "团队用稳态发光和瞬态吸收研究 WS₂/hBN/MoS₂ 异质结构。间隔层不超过两层时 WS₂ 发光明显淬灭，达到三层后转为增强。即使间隔厚度超过约 5 nm，仍能观测到超快层间空穴转移。",
+      "analysis": "研究把发光变化与能量转移和电荷转移引起的光掺杂联系起来。单看发光增强不足以判定层间转移已经停止。",
+      "tags": [
+        "瞬态吸收",
+        "二维异质结"
+      ],
+      "rank": 1,
+      "reported": "2026-12-25（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "opt-xray",
+      "section": "opt",
+      "date": "2026-12-25",
+      "source": "Chinese Physics B",
+      "url": "https://doi.org/10.1088/1674-1056/aed335",
+      "title": "飞秒激光驱动的超快 X 射线实验站怎样实现泵浦探测？",
+      "fact": "这篇装置介绍梳理综合极端条件实验装置的超快 X 射线动力学实验站。驱动激光与激光打靶产生的 X 射线天然同步，可开展时间分辨衍射、成像和吸收谱测量，研究晶格动力学和相变。",
+      "analysis": "同步方式有助于降低相对时间抖动。判断实验时间分辨率还需核对样品处脉宽和两束光的交叉几何。",
+      "tags": [
+        "泵浦探测",
+        "X射线"
+      ],
+      "rank": 2,
+      "reported": "2026-12-25（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "opt-electron",
+      "section": "opt",
+      "date": "2026-12-24",
+      "source": "Photonics Research",
+      "url": "https://doi.org/10.1364/prj.613039",
+      "title": "光场能否在飞行途中压缩自由电子束？",
+      "fact": "研究人员在光子诱导近场电子显微术模型中计算光子介导的电子相互作用。均匀光学模式下出现有效吸引，有限光场中电子在通过时暂时压缩，离开后再度展开。",
+      "analysis": "这是理论结果。验证时需要在不同传播距离测量电子束宽度，区分短暂的局域压缩和持续束缚。",
+      "tags": [
+        "理论研究",
+        "PINEM"
+      ],
+      "rank": 3,
+      "reported": "2026-12-24（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "opt-delay",
+      "section": "opt",
+      "date": "2026-12-23",
+      "source": "Optics Express",
+      "url": "https://doi.org/10.1364/oe.619259",
+      "title": "全平面镜延时扫描干涉仪实现超过 8 ps 的扫描范围",
+      "fact": "研究人员将扬声器驱动的回射器与位置敏感探测器反馈结合，修正延时扫描非线性，最高扫描频率为 100 Hz。团队以少周期脉冲在 50 Hz 下采集二甲基亚砜瞬态受激拉曼谱，并演示 100 Hz 扫描成像。",
+      "analysis": "全反射设计减少两臂色散失配。判断装置能否适配目标实验，还应分别看延时标定误差、扫描范围与光谱信噪比。",
+      "tags": [
+        "超快光谱",
+        "延时扫描"
+      ],
+      "rank": 4,
+      "reported": "2026-12-23（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    }
   ]
 };
 
@@ -12134,5 +12571,97 @@ const editions = {
       "o1"
     ],
     "disclaimer": "四栏新闻选题参考 Showinway 2026 年 12 月 25 日简报，由本站核实来源并撰写。研究栏目独立采编。金融操作按公告时点区分预告与结果。"
+  },
+  "2026-12-26": {
+    "cutoff": "09:06",
+    "tzLabel": "北京时间（UTC+8）",
+    "sectors": [
+      {
+        "id": "ai",
+        "num": "01",
+        "en": "AI DEVELOPMENT",
+        "name": "AI 发展",
+        "core": "循环模型调整发布计划，开源工具尝试把三维场景变成可编辑代码。"
+      },
+      {
+        "id": "semi",
+        "num": "02",
+        "en": "SEMICONDUCTORS",
+        "name": "半导体",
+        "core": "手机芯片封装调整散热路径，存储客户寻求更长期的供货安排。"
+      },
+      {
+        "id": "fin",
+        "num": "03",
+        "en": "GLOBAL MARKETS",
+        "name": "世界金融市场",
+        "core": "亚洲市场交投受假期影响，关注 A 股涨跌家数与东京通胀数据。"
+      },
+      {
+        "id": "opt",
+        "num": "04",
+        "en": "ULTRAFAST OPTICS",
+        "name": "超快光学",
+        "core": "从瞬态吸收、X 射线探测到延时扫描，区分测到的信号与论文提出的机制。"
+      }
+    ],
+    "signals": [
+      {
+        "title": "延长供货期是采购方的要求",
+        "text": "部分客户提出七年合同，实际锁定的供货量还取决于双方签约和最低采购条款。",
+        "refs": [
+          "semi-contract"
+        ]
+      },
+      {
+        "title": "电池效率要对照实际测试面积",
+        "text": "8 cm 见方的刮涂薄膜被裁切后才用于制备器件，整膜和小器件的测试口径不同。",
+        "refs": [
+          "devices-ir"
+        ]
+      },
+      {
+        "title": "稳态发光和瞬态吸收提供互补信息",
+        "text": "WS₂ 发光增强后，较厚的氮化硼间隔层仍允许超快空穴转移。",
+        "refs": [
+          "opt-spacer"
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "title": "硬件交付受多个环节约束",
+        "basis": "存储长约涉及未来芯片供应，沐曦则强调网卡、交换芯片和散热部件对整机交付的影响。",
+        "counter": "延长协议未必增加年度采购量，零部件供应节奏也可能不同。",
+        "watch": "核对实际签约量、配套部件交期与整机验收时间。",
+        "refs": [
+          "semi-contract",
+          "semi-supply"
+        ]
+      },
+      {
+        "title": "在轨数据与加速试验要分别解读",
+        "basis": "低轨任务记录了 44 天的实际运行表现，受控质子照射则比较表面处理的作用。",
+        "counter": "两项实验采用不同器件与环境，保持率无法直接换算。",
+        "watch": "对齐器件结构、累积注量、温度和恢复时间，再比较最大功率。",
+        "refs": [
+          "space-orbit",
+          "space-cspbi"
+        ]
+      }
+    ],
+    "researchNotes": {
+      "peem": "近三个月内可核实且未刊的正式论文不足，按首发时间补录 4 月和 3 月的三项实验，涵盖手性近场、铜卤薄膜和磁畴壁。",
+      "solar": "空间方向近期论文跨期去重后不足，补录 3 月至 1 月的综述、低轨与地面实验。器件与模组三篇均于 12 月 24–25 日上线。"
+    },
+    "cover": [
+      "隔开两层半导体，发光增强意味着电荷转移停止了吗？",
+      "从三层氮化硼带来的发光变化，到微沟槽塑料电池的百伏输出，本期也回顾一项低轨光伏实验，区分实际测量窗口和卫星任务时长。",
+      "opt-spacer",
+      "devices-pet",
+      "space-orbit"
+    ],
+    "disclaimer": "本站独立采编。新闻保留来源和报道时点，研究选读按正式上线日期标注。模型预告和采购意向以实际发布与签约为准。",
+    "referencePending": true
   }
 };
