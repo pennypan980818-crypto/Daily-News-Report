@@ -9820,6 +9820,443 @@ const issues = {
       "opinions": [],
       "moreSources": []
     }
+  ],
+  "2026-12-27": [
+    {
+      "id": "peem-corner",
+      "section": "peem",
+      "date": "2026-02-28",
+      "source": "ACS Nano",
+      "url": "https://doi.org/10.1021/acsnano.5c15772",
+      "title": "矩形纳米天线的手性热点如何从一个角切换到另一个角？",
+      "fact": "研究者用时间分辨 PEEM 追踪非手性矩形天线的等离激元本征模式。改变偏振与波长，模式干涉在不同角部产生局域手性。干涉式泵浦探测实验通过小于 1.37 fs 的脉冲延时切换热点并反转手性。",
+      "analysis": "这里的延时描述两束脉冲的相对时序。判断热点寿命还要测量各模式的退相干过程。",
+      "tags": [
+        "TR-PEEM",
+        "近场手性",
+        "纳米天线"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "peem-bioi",
+      "section": "peem",
+      "date": "2026-02-11",
+      "source": "Physical Review Materials",
+      "url": "https://doi.org/10.1103/wcq2-gpmz",
+      "title": "BiOI 纳米片中，导带下移与有效质量翻倍同时出现",
+      "fact": "作者使用 50 fs 脉冲开展时间和动量分辨光电子发射显微测量，追踪光激发后的导带色散。拟合显示载流子有效质量增至约两倍，导带能量总体下降 160 meV。作者将这两项变化归因于大极化子形成。",
+      "analysis": "只追踪能带底位置会漏掉曲率的变化。把同一动量范围内的色散曲线逐帧叠加，才能看清两项观测如何相互印证。",
+      "tags": [
+        "动量分辨PEEM",
+        "BiOI",
+        "极化子"
+      ],
+      "rank": 2
+    },
+    {
+      "id": "peem-lithium",
+      "section": "peem",
+      "date": "2026-02-03",
+      "source": "Advanced Materials Interfaces",
+      "url": "https://doi.org/10.1002/admi.202500751",
+      "title": "锂添加后，铜锌锡硫硒薄膜的功函数分布明显展宽",
+      "fact": "研究者在前驱液中改变锂铜比。能量过滤 PEEM 显示，加入 1% 锂后，功函数分布宽度从 85 meV 增至 200 meV。二次离子质谱显示退火后锂分布均匀，同时观察到锡向表面迁移。",
+      "analysis": "元素分布均匀的薄膜仍可有明显的局域电势差异。把功函数图与晶粒、锡富集区域配准，有助于定位分布展宽的来源。",
+      "tags": [
+        "能量过滤PEEM",
+        "功函数",
+        "CZTSSe"
+      ],
+      "rank": 3
+    },
+    {
+      "id": "space-impulse",
+      "section": "solar",
+      "date": "2026-12-24",
+      "source": "Solar Energy Materials and Solar Cells",
+      "url": "https://doi.org/10.1016/j.solmat.2026.114912",
+      "title": "170 keV 脉冲质子照射后，薄膜变化难辨，电池效率却下降 32%",
+      "fact": "倒置 p-i-n 钙钛矿电池在地面辐照后仍有光伏响应，但填充因子和短路电流密度分别下降 22% 和 9%。玻璃上的独立薄膜未检出明显结构或光学变化。器件阻抗谱则显示输运阻力增加，界面电荷积累增强。",
+      "analysis": "比较空间电池耐受性时，单测吸收层容易遗漏接触损失。短脉冲实验还需结合粒子通量与注量，才能与轨道长期暴露比较。",
+      "tags": [
+        "质子辐照",
+        "倒置电池",
+        "阻抗谱"
+      ],
+      "rank": 1,
+      "topic": "space"
+    },
+    {
+      "id": "space-laminate",
+      "section": "solar",
+      "date": "2026-01-14",
+      "source": "Advanced Sustainable Systems",
+      "url": "https://doi.org/10.1002/adsu.202501343",
+      "title": "从单结到太空叠层，综述将柔性层压纳入电池选型",
+      "fact": "作者梳理钙钛矿单结和叠层器件的材料与结构进展，并对照地面与空间使用条件，评述辐射耐受性、稳定性测试和极端环境中的柔性层压方法。",
+      "analysis": "比较可展开阵列时，加入封装和支撑层后再计算单位质量功率，更能反映电池集成后的收益。文中汇总多项研究，没有给出统一的在轨寿命。",
+      "tags": [
+        "综述",
+        "空间叠层",
+        "柔性封装"
+      ],
+      "rank": 2,
+      "topic": "space"
+    },
+    {
+      "id": "space-buffer",
+      "section": "solar",
+      "date": "2026-01-10",
+      "source": "Solar RRL",
+      "url": "https://doi.org/10.1002/solr.202500762",
+      "title": "模拟低轨质子辐照实验考察氧化镁缓冲层",
+      "fact": "团队在 ZnO 与 CsPbI₂Br 之间加入溶液法制备的 MgO。质子辐照实验中，改性器件在 11 周后维持初始效率，对照组降至初值的 47%。另一项 10000 秒最大功率点偏压测试中，两组稳定效率分别为 15.3% 与 10.4%。",
+      "analysis": "11 周对应地面研究的观察周期。对照不同文献时还要区分辐照后的恢复、持续工作与存放条件。",
+      "tags": [
+        "模拟低轨",
+        "MgO",
+        "界面工程"
+      ],
+      "rank": 3,
+      "topic": "space"
+    },
+    {
+      "id": "devices-scint",
+      "section": "solar",
+      "date": "2026-12-26",
+      "source": "ACS Photonics",
+      "url": "https://doi.org/10.1021/acsphotonics.6c02973",
+      "title": "把钙钛矿电池直接做在闪烁体上，X 射线下输出翻倍",
+      "fact": "研究比较了分离与一体化两种结构。用 50 kV、1.0 mA 的 X 射线源激发时，一体化器件最大功率密度为 10.85 μW/cm²，分离结构为 5.03 μW/cm²。模拟中闪烁光子收集比例从 14.73% 升至 18.58%。",
+      "analysis": "闪烁体先将射线转换为可见光，再由电池收集。这里的功率密度取决于辐射源和耦合条件，不能直接与标准太阳光下的效率排名比较。",
+      "tags": [
+        "闪烁体",
+        "弱光",
+        "光学耦合"
+      ],
+      "rank": 1,
+      "topic": "devices"
+    },
+    {
+      "id": "devices-anchor",
+      "section": "solar",
+      "date": "2026-12-24",
+      "source": "Advanced Materials",
+      "url": "https://doi.org/10.1002/adma.76223",
+      "title": "界面交联固定 PC₆₁BM 分子，器件效率达到 27.09%",
+      "fact": "研究在钙钛矿与 PC₆₁BM 接触处原位交联，抑制富勒烯分子受热聚集，同时改善薄膜结晶和能级匹配。作者报告最优器件效率为 27.09%，并分别开展 85 °C 热老化、最大功率点跟踪和存储测试。",
+      "analysis": "界面处理同时改变载流子提取与热聚集。比较热老化前后的形貌和填充因子，有助于分辨初始效率提升与长期稳定性的来源。",
+      "tags": [
+        "界面交联",
+        "富勒烯",
+        "热稳定性"
+      ],
+      "rank": 2,
+      "topic": "devices"
+    },
+    {
+      "id": "devices-iodide",
+      "section": "solar",
+      "date": "2026-12-24",
+      "source": "The Journal of Physical Chemistry Letters",
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03867",
+      "title": "电沉积路线分两步优化，器件效率从 13.63% 提至 19.21%",
+      "fact": "团队用过氧化氢预处理氢碘酸，改变二氧化铅转化所得碘化铅的骨架，减少后续钙钛矿膜内的空洞。预处理使最高效率升至 16.60%，加入碘化辛铵表面钝化后进一步升至 19.21%。",
+      "analysis": "两组对照分别量化前驱层结构与表面处理的贡献。约 1000 小时后保持约九成效率的数据来自氮气存储，尚需光照运行验证。",
+      "tags": [
+        "电沉积",
+        "碘化铅",
+        "表面钝化"
+      ],
+      "rank": 3,
+      "topic": "devices"
+    },
+    {
+      "id": "devices-pthree",
+      "section": "solar",
+      "date": "2026-12-24",
+      "source": "Solar RRL",
+      "url": "https://doi.org/10.1002/solr.70584",
+      "title": "无掺杂 P3HT 电池用分子桥改善界面接触",
+      "fact": "研究者引入带乙酰氨基的芳香酸连接界面，将光电转换效率从 13.25% 提高到 21.32%。界面疏水性改善后，未封装样品在低湿空气中存放 2500 小时仍保留初始效率的 92.1%。",
+      "analysis": "低湿环境有利于单独观察接触层变化。判断这种方案能否用于户外模组，还要比较高湿、温度循环和连续负载下的表现。",
+      "tags": [
+        "P3HT",
+        "分子桥",
+        "无掺杂"
+      ],
+      "rank": 4,
+      "topic": "devices"
+    },
+    {
+      "id": "ai-weather",
+      "section": "ai",
+      "date": "2026-12-26",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/897.htm",
+      "title": "英国气象局改进雨带定位，FastNet 新版总体误差下降约 13%",
+      "fact": "英国气象局和艾伦·图灵研究所开发的 FastNet v2.0 使用约 31 公里网格。训练时分解不同尺度的天气特征并保留位置信息。与 10 公里网格业务模型相比，参评气象要素的总体均方根误差降低约 13%。",
+      "analysis": "新版覆盖的要素较少。对于局地强降水预警，还应单列雨带位置偏差和漏报率。",
+      "tags": [
+        "天气预报",
+        "空间尺度"
+      ],
+      "rank": 1,
+      "reported": "2026-12-26 15:35:54 北京时间",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "ai-ling",
+      "section": "ai",
+      "date": "2026-12-26",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/889.htm",
+      "title": "蚂蚁百灵开源 Ling-3.3-flash，支持百万词元上下文",
+      "fact": "百灵团队公布多模态混合专家模型，总参数量 5600 亿，单次激活约 250 亿参数。团队披露其 Artificial Analysis 智能指数从上代的 30 分升至 41 分。",
+      "analysis": "长文档任务可以分别检测跨段引用是否准确、工具调用是否成功，同时记录实际响应时间和费用。",
+      "tags": [
+        "多模态",
+        "开源",
+        "长上下文"
+      ],
+      "rank": 2,
+      "reported": "2026-12-26 15:11:34 北京时间",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "ai-cluster",
+      "section": "ai",
+      "date": "2026-12-26",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/767.htm",
+      "title": "马斯克披露 3.6 万亿参数循环模型的训练周期估算",
+      "fact": "马斯克在 X 上给出 22 万张 GB300 同时参与训练的配置。此次讨论的是更大规模模型的训练能力，与此前披露的 1.8 万亿参数版本发布安排有别。",
+      "analysis": "估算隐含约 440 万个 GPU 日。缺少训练词元量、有效利用率和故障时间，难以据此比较训练效率。",
+      "tags": [
+        "Grok",
+        "集群训练"
+      ],
+      "rank": 3,
+      "reported": "2026-12-26 06:59:49 北京时间",
+      "opinions": [
+        {
+          "who": "埃隆·马斯克",
+          "when": "2026-12-26",
+          "quote": "他估计用上述规模的集群训练 3.6 万亿参数循环模型约需 20 天。",
+          "url": "https://www.ithome.com/1/047/767.htm"
+        }
+      ],
+      "moreSources": []
+    },
+    {
+      "id": "semi-near",
+      "section": "semi",
+      "date": "2026-12-26",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/902.htm",
+      "title": "新紫光公布近存计算芯片“天胜一号”点亮进展",
+      "fact": "新紫光集团宣布，智遨通研发的 GPGPU 于 12 月 23 日在天津点亮，完成预定测试。设计集成计算、存储控制、存储和高速互联四类芯粒，尝试减少对 HBM3 和 HBM4 的依赖。",
+      "analysis": "点亮验证了样片的基本功能。持续访存带宽、功耗和封装良率决定这一设计能否扩大部署。",
+      "tags": [
+        "近存计算",
+        "芯粒",
+        "GPGPU"
+      ],
+      "rank": 1,
+      "reported": "2026-12-26 15:59:12 北京时间",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "semi-wear",
+      "section": "semi",
+      "date": "2026-12-26",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/896.htm",
+      "title": "上海海思发布 Hi3322V，把无线连接交给独立处理核",
+      "fact": "上海海思在武汉开发者大会上推出轻智能终端芯片。其 RISC-V 架构包含 266 MHz 主核和 64 MHz 连接核，主核深睡时仍能维持无线连接，另配 200 MHz Nano NPU。",
+      "analysis": "可穿戴设备的续航取决于主核被唤醒的频率。比较不同设计时，应固定消息到达频率和传感器采样负载。",
+      "tags": [
+        "RISC-V",
+        "可穿戴"
+      ],
+      "rank": 2,
+      "reported": "2026-12-26 15:32:54 北京时间",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "semi-cell",
+      "section": "semi",
+      "date": "2026-12-24",
+      "source": "Tom’s Hardware",
+      "url": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
+      "title": "IEDM 展示两条 DRAM 路线，三星堆叠 16 层，SK 海力士省去电容",
+      "fact": "三星展示在芯片内垂直排列 16 层存储单元的方案，将电容横置。SK 海力士则利用晶体管本体存储电荷，研究无独立电容的单元。",
+      "analysis": "前者需要控制多层制造中的一致性，后者要验证高温下电荷保持能力。两项研究都还需阵列级验证。",
+      "tags": [
+        "IEDM",
+        "DRAM"
+      ],
+      "rank": 3,
+      "reported": "2026-12-24 22:20 北京时间",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "semi-flash",
+      "section": "semi",
+      "date": "2026-12-23",
+      "source": "Tom’s Hardware",
+      "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+      "title": "TrendForce 预计 2027 年 NAND 闪存或小幅过剩",
+      "fact": "据 Tom’s Hardware 报道，TrendForce 下调对部分云服务商支出增长的预期，并预计明年 DRAM 供应紧张程度有所缓解，NAND 供应可能略高于需求。",
+      "analysis": "要判断预测是否兑现，可分别跟踪企业级固态硬盘订单和服务器内存合约价，两种产品的采购周期并不同步。",
+      "tags": [
+        "NAND",
+        "存储预测"
+      ],
+      "rank": 4,
+      "reported": "2026-12-23 20:30 北京时间",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "fin-bond",
+      "section": "fin",
+      "date": "2026-12-26",
+      "source": "财经杂志",
+      "url": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfmykf5884207.shtml",
+      "title": "央行四季度例会关注债市交易行为和流动性",
+      "fact": "12 月 25 日公布的例会通稿提出保持流动性充裕，让社融和货币供应增长与经济增长、价格目标相匹配，并提示关注债市非理性交易。",
+      "analysis": "观察跨年资金面时，可对照短端回购利率和长期国债收益率，区分短期资金需求与长期利率预期。",
+      "tags": [
+        "货币政策",
+        "债券"
+      ],
+      "rank": 1,
+      "reported": "2026-12-26 14:26 北京时间",
+      "opinions": [
+        {
+          "who": "赵诣（中信证券固定收益分析师）",
+          "when": "2026-12-26",
+          "quote": "他认为例会明确了政策利率与存款准备金率的综合运用，具体操作窗口仍需观察。",
+          "url": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfmykf5884207.shtml"
+        }
+      ],
+      "moreSources": []
+    },
+    {
+      "id": "fin-equity",
+      "section": "fin",
+      "date": "2026-12-26",
+      "source": "新华财经",
+      "url": "https://finance.eastmoney.com/a/202612263964893418.html",
+      "title": "证监会与多部门讨论优化中央汇金稳市功能",
+      "fact": "据新华财经，证监会与央行、国务院国资委、金融监管总局等交流稳市安排，涉及中央汇金的流动性保障、保险资金和年金入市政策以及长周期考核。",
+      "analysis": "考核周期影响机构持仓期限。政策讨论尚未给出新增资金规模，后续可核对实施细则与机构持仓披露。",
+      "tags": [
+        "资本市场",
+        "保险资金"
+      ],
+      "rank": 2,
+      "reported": "2026-12-26 08:34 北京时间",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "fin-crude",
+      "section": "fin",
+      "date": "2026-12-26",
+      "source": "国际金融报",
+      "url": "https://finance.eastmoney.com/a/202612263964718556.html",
+      "title": "假期国际油市，布伦特与 WTI 报价相差约 10 美元",
+      "fact": "《国际金融报》周六汇总显示，WTI 报价约每桶 80 美元，布伦特在 90 美元附近，阿联酋穆尔班原油约 87 美元。报道同时关注主要产油国出口进度。",
+      "analysis": "这些是节日期间汇总的参考报价。比较节后价差时，应核对合约月份与结算时点，避免把假期沿用的报价当作新成交。",
+      "tags": [
+        "原油",
+        "国际市场"
+      ],
+      "rank": 3,
+      "reported": "2026-12-26 07:04 北京时间",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "opt-spin",
+      "section": "opt",
+      "date": "2026-12-23",
+      "source": "Physical Review B",
+      "url": "https://doi.org/10.1103/vd92-dvdc",
+      "title": "两种克尔几何分辨 DyCo₅ 的磁化转向",
+      "fact": "研究在钴的 M 边共振处结合极向和横向极紫外磁光克尔测量，分别读取面外与面内分量，并以可见光测量辅助验证。飞秒激发和外场共同作用下，钴子晶格磁化从面外转向面内。",
+      "analysis": "只看面外信号衰减，容易把矢量旋转解释为退磁。同步比较两个分量可以检验方向变化。",
+      "tags": [
+        "超快磁性",
+        "MOKE"
+      ],
+      "rank": 1,
+      "reported": "2026-12-23（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "opt-glass",
+      "section": "opt",
+      "date": "2026-12-23",
+      "source": "Scientific and Technical Journal of Information Technologies, Mechanics and Optics",
+      "url": "https://doi.org/10.17586/2226-1494-2026-26-6-1118-1128",
+      "title": "脉冲累积降低含钙钛矿量子点玻璃的加工阈值",
+      "fact": "团队用 515 nm、224 fs 激光处理含混卤钙钛矿量子点的硼锗酸盐玻璃。样品静止时，增加脉冲数使改性阈值从 3.5 降至 2.4 J/cm²。研究还观察到未发生烧蚀的改性区域。",
+      "analysis": "扫描写入时，速度和重复频率共同决定每个位置收到的脉冲数。复现实验应一并报告光斑尺寸和轨迹重叠率。",
+      "tags": [
+        "飞秒加工",
+        "量子点"
+      ],
+      "rank": 2,
+      "reported": "2026-12-23（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "opt-alloy",
+      "section": "opt",
+      "date": "2026-12-23",
+      "source": "Journal of Manufacturing and Materials Processing",
+      "url": "https://doi.org/10.3390/jmmp0004739089",
+      "title": "电子热导率随温度变化，如何影响镍基合金的飞秒烧蚀？",
+      "fact": "研究以 Inconel 718 为对象，将温度相关的电子热导率引入双温分子动力学模型。模拟显示熔化可在 0.5 ps 内发生，电子与声子的非平衡阶段可持续 0.4 至 1.9 ps。",
+      "analysis": "模型给出的熔化与热平衡时间存在重叠。设计泵浦探测实验时，可结合结构探针检验反射率变化是否伴随晶格失序。",
+      "tags": [
+        "双温模型",
+        "飞秒烧蚀"
+      ],
+      "rank": 3,
+      "reported": "2026-12-23（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    },
+    {
+      "id": "opt-cu",
+      "section": "opt",
+      "date": "2026-12-23",
+      "source": "The Journal of Physical Chemistry A",
+      "url": "https://doi.org/10.1021/acs.jpca.6c07222",
+      "title": "铜配合物配体位阻改变早期激发态弛豫",
+      "fact": "研究比较不同取代基的一价铜菲咯啉配合物。空间位阻最大的一组未发生扁平化畸变，实验数据还提示其内转换快于位阻较小的同类分子。",
+      "analysis": "筛选光敏剂时，除了比较最终激发态寿命，还需检查初始激发后有多少能量进入反应态。",
+      "tags": [
+        "光敏剂",
+        "内转换"
+      ],
+      "rank": 4,
+      "reported": "2026-12-23（来源发布日）",
+      "opinions": [],
+      "moreSources": []
+    }
   ]
 };
 
@@ -12662,6 +13099,98 @@ const editions = {
       "space-orbit"
     ],
     "disclaimer": "本站独立采编。新闻保留来源和报道时点，研究选读按正式上线日期标注。模型预告和采购意向以实际发布与签约为准。",
+    "referencePending": true
+  },
+  "2026-12-27": {
+    "cutoff": "09:05",
+    "tzLabel": "北京时间（UTC+8）",
+    "sectors": [
+      {
+        "id": "ai",
+        "num": "01",
+        "en": "AI DEVELOPMENT",
+        "name": "AI 发展",
+        "core": "从雨带位置预测到百万词元检索，模型指标需要对应具体任务。"
+      },
+      {
+        "id": "semi",
+        "num": "02",
+        "en": "SEMICONDUCTORS",
+        "name": "半导体",
+        "core": "近存芯片完成点亮，DRAM 研究探索立体堆叠与无电容单元。"
+      },
+      {
+        "id": "fin",
+        "num": "03",
+        "en": "GLOBAL MARKETS",
+        "name": "世界金融市场",
+        "core": "央行关注债市交易，多部门讨论中长期资金入市安排，国际油市进入假期。"
+      },
+      {
+        "id": "opt",
+        "num": "04",
+        "en": "ULTRAFAST OPTICS",
+        "name": "超快光学",
+        "core": "双分量测量追踪磁化转向，飞秒加工实验量化多脉冲累积效应。"
+      }
+    ],
+    "signals": [
+      {
+        "title": "独立薄膜与完整器件给出不同信号",
+        "text": "质子照射后，填充因子的相对降幅超过短路电流密度，界面输运值得单独检查。",
+        "refs": [
+          "space-impulse"
+        ]
+      },
+      {
+        "title": "存储单元向两个方向缩小",
+        "text": "三星把更多单元堆到垂直方向，SK 海力士尝试省去独立电容。",
+        "refs": [
+          "semi-cell"
+        ]
+      },
+      {
+        "title": "气象模型保留多尺度位置特征",
+        "text": "FastNet 的评估结果表明，预报误差还受训练方法影响，比较时应统一参评要素。",
+        "refs": [
+          "ai-weather"
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "title": "空间光伏测试需要覆盖完整接触结构",
+        "basis": "脉冲质子实验显示独立薄膜与整机表现不同，氧化镁缓冲层也改变了另一组器件的辐照后表现。",
+        "counter": "两项实验的材料和辐照条件不同，不能横向比较寿命。",
+        "watch": "关注相同注量下的封装对照、偏压和恢复时间。",
+        "refs": [
+          "space-impulse",
+          "space-buffer"
+        ]
+      },
+      {
+        "title": "超快测量用多个观测量区分机制",
+        "basis": "BiOI 研究同时追踪导带位置和曲率，磁化研究分别测量面内与面外分量。",
+        "counter": "多通道测量仍受不同探测灵敏度与时间响应限制。",
+        "watch": "关注各通道的时间零点标定和拟合不确定度。",
+        "refs": [
+          "peem-bioi",
+          "opt-spin"
+        ]
+      }
+    ],
+    "researchNotes": {
+      "peem": "近三个月可核实的新论文经跨期去重后不足三篇，本期回溯至 2026 年 2 月，选取三项直接采用 PEEM 的实验。",
+      "solar": "太空光伏近三个月检得一篇未刊且可核实的论文，日期按 OpenAlex 收录的发表日列示，与 DOI 注册日一致。另补录 1 月综述和地面模拟实验。器件与模组收录 12 月 24 至 26 日的四篇论文。"
+    },
+    "cover": [
+      "质子照射后，为什么薄膜看似完好，电池效率却下降了 32%？",
+      "从独立薄膜到完整器件，阻抗谱揭示了界面电荷的变化。本期还关注纳米天线的手性切换和飞秒激发后的磁化转向。",
+      "space-impulse",
+      "peem-corner",
+      "opt-spin"
+    ],
+    "disclaimer": "本站独立采编。新闻按来源发布时间列示，研究条目链接至原论文。市场信息仅供参考。",
     "referencePending": true
   }
 };
